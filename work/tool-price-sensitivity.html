@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price sensitivity | Mei Loo</title>
+<meta name="description" content="Reads a Van Westendorp price survey: four price questions in, the acceptable range and optimal price out, with the curves drawn.">
+<meta name="claude:search" content="Reads a Van Westendorp price survey: four price questions in, the acceptable range and optimal price out, with the curves drawn.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#ps{--q-sig:var(--sig,#2446b5);--q-soft:var(--sig-soft,#dfe5f6);--q-ink:var(--ink,#14181a);--q-mute:var(--mute,#566065);--q-line:var(--line,#b4bbbd);--q-plate:var(--plate,#eef1f4);--q-bg:var(--bg,#ffffff);--q-mono:var(--mono,"IBM Plex Mono",monospace);--q-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--q-bad:#b3261e;--q-ok:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);border:1px solid var(--q-ink);background:var(--q-bg);color:var(--q-ink);margin:18px 0 10px}
+#ps *{box-sizing:border-box}
+#ps .ps-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--q-line);background:var(--q-plate);font:500 12.5px var(--q-mono);color:var(--q-mute)}
+#ps .ps-cap b{color:var(--q-sig);font-weight:500}
+#ps .ps-in{padding:16px;border-right:1px solid var(--q-line);background:var(--q-plate);min-width:0}
+#ps .ps-lab{display:block;font:600 14px var(--q-cond);margin:0 0 5px}
+#ps .ps-hint{display:block;font-weight:400;font-size:12.5px;line-height:1.35;color:var(--q-mute);margin-top:1px}
+#ps .ps-f{margin:0 0 12px}
+#ps input,#ps textarea{width:100%;font-size:14px;line-height:1.4;font-family:inherit;padding:7px 9px;border:1px solid var(--q-line);background:var(--q-bg);color:var(--q-ink)}
+#ps textarea{min-height:230px;resize:vertical;font:13px/1.5 var(--q-mono)}
+#ps input:focus,#ps textarea:focus{outline:2px solid var(--q-sig);outline-offset:-1px;border-color:var(--q-sig)}
+#ps .ps-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+#ps .ps-qs{margin:0 0 12px;padding:0 0 0 18px;font-size:13px;color:var(--q-mute)}
+#ps .ps-qs li{margin:0 0 3px}
+#ps .ps-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#ps button{font:600 14px var(--q-cond);padding:8px 14px;min-height:40px;border:1px solid var(--q-ink);background:var(--q-bg);color:var(--q-ink);cursor:pointer;transition:transform .2s}
+#ps button.ps-pri{background:var(--q-sig);border-color:var(--q-sig);color:#fff}
+#ps button:hover{transform:translateY(-2px)}
+#ps .ps-out{padding:18px 20px 22px;min-width:0}
+#ps .ps-tb{border-bottom:2px solid var(--q-ink);padding-bottom:10px;margin-bottom:12px}
+#ps .ps-tb small{display:block;font:500 12px var(--q-mono);color:var(--q-sig);letter-spacing:.04em;margin-bottom:4px}
+#ps .ps-tb h3{margin:0;font:600 22px/1.15 var(--q-cond)}
+#ps .ps-tb p{margin:4px 0 0;font-size:14px}
+#ps .ps-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--q-ink);margin:0 0 12px}
+#ps .ps-kpis div{padding:8px 10px;border-right:1px solid var(--q-line)}
+#ps .ps-kpis div:last-child{border-right:0}
+#ps .ps-kpis small{display:block;font:500 11px var(--q-mono);color:var(--q-mute);letter-spacing:.03em}
+#ps .ps-kpis b{display:block;font:600 22px/1.15 var(--q-cond)}
+#ps .ps-kpis div.ps-k1 b{color:var(--q-sig)}
+#ps svg{width:100%;height:auto;display:block}
+#ps svg text{font:500 12px var(--q-mono);fill:var(--q-ink)}
+#ps svg .ps-ax{stroke:var(--q-ink);stroke-width:1.2;fill:none}
+#ps svg .ps-gr{stroke:var(--q-line);stroke-width:.8;stroke-dasharray:2 4}
+#ps svg .ps-band{fill:color-mix(in srgb,var(--q-sig) 12%,transparent)}
+#ps svg .ps-cv{fill:none;stroke-width:2.4}
+#ps svg .ps-cv.c0{stroke:var(--q-sig);stroke-dasharray:7 5}
+#ps svg .ps-cv.c1{stroke:var(--q-sig)}
+#ps svg .ps-cv.c2{stroke:var(--q-ink)}
+#ps svg .ps-cv.c3{stroke:var(--q-ink);stroke-dasharray:7 5}
+#ps svg .ps-clip{transform-box:fill-box;transform-origin:left center;animation:psdraw 1.4s cubic-bezier(.4,.1,.2,1) both}
+#ps svg .ps-mk{stroke:var(--q-ink);stroke-width:1.2;stroke-dasharray:3 3}
+#ps svg .ps-now{stroke:var(--q-bad);stroke-width:2}
+#ps svg .ps-pt{fill:var(--q-bg);stroke:var(--q-ink);stroke-width:2}
+#ps svg .ps-fade{opacity:0;animation:psfade .5s ease 1.1s forwards}
+@keyframes psdraw{from{transform:scaleX(0)}to{transform:none}}
+@keyframes psfade{to{opacity:1}}
+#ps svg.ps-still .ps-clip,#ps svg.ps-still .ps-fade{animation:none;opacity:1}
+#ps .ps-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--q-mute);margin:6px 0 0}
+#ps .ps-leg i{display:inline-block;width:22px;height:0;border-top:2.4px solid;vertical-align:4px;margin-right:5px}
+#ps h4{margin:16px 0 8px;font:600 13px var(--q-cond);text-transform:uppercase;letter-spacing:.03em}
+#ps h4 span{font:500 11.5px var(--q-mono);color:var(--q-sig);margin-right:8px;letter-spacing:0}
+#ps .ps-flags{list-style:none;margin:0;padding:0}
+#ps .ps-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--q-sig);background:var(--q-plate)}
+#ps .ps-flags li.ps-hi{border-left-color:var(--q-bad)}
+#ps .ps-flags li.ps-okf{border-left-color:var(--q-ok)}
+#ps .ps-flags li span{display:inline-block;font:500 11.5px var(--q-mono);margin-right:8px;color:var(--q-mute)}
+#ps .ps-flags li.ps-hi span{color:var(--q-bad)}
+@media(max-width:880px){#ps{grid-template-columns:minmax(0,1fr)}#ps .ps-in{border-right:0;border-bottom:1px solid var(--q-line)}#ps textarea{min-height:150px}}
+@media(max-width:520px){#ps .ps-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}#ps .ps-kpis div:nth-child(2){border-right:0}#ps .ps-kpis div:nth-child(-n+2){border-bottom:1px solid var(--q-line)}}
+@media(prefers-reduced-motion:reduce){#ps svg .ps-clip{animation:none}#ps svg .ps-fade{animation:none;opacity:1}#ps button:hover{transform:none}}
+.psp-tb h1{margin:6px 0 10px}
+.psp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.psp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.psp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.psp-svg{max-width:760px;margin:10px 0 0}
+.psp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.psp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.psp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.psp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.psp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+</style>
+<div class="sh psp-tb" data-reveal><span class="code">TL-25</span><h1>Price sensitivity</h1>
+<p>Before I bring a price to Finance, I want to know what buyers think the product is worth. A Van Westendorp survey asks each buyer four price questions. This tool reads the answers, drops the ones that contradict themselves and draws the four curves. It finds the range buyers accept and the price where the fewest say it is too cheap or too expensive.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-25 · HOW A PRICE READ HAPPENS</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Survey goes out</b><small>Four price questions after a short product description</small></div>
+<div class="st" data-step><b>Answers come in</b><small>One row per buyer, four prices each</small></div>
+<div class="st" data-step><b>Bad rows dropped</b><small>Answers out of order are set aside and counted</small></div>
+<div class="st" data-step><b>Curves drawn</b><small>Range, optimal point and where today's price sits</small></div>
+<div class="st human" data-step="approve"><b>I take it to Finance</b><small>With costs, competitor prices and the packaging plan</small><span class="wait">waits for my yes</span></div>
+<div class="st human" data-step="approve"><b>We set the price</b><small>The survey informs it. Finance and leadership decide it</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The survey tells me what buyers say. The price gets set with Finance, next to cost and the market.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-25.1</span><h2>What it does for a PMM</h2></div>
+<div class="psp-cols" data-reveal>
+<p><b>It cleans the answers first.</b> A buyer whose too cheap price is higher than their expensive price misread a question. Those rows are set aside and counted, so nobody wonders why the totals differ.</p>
+<p><b>It finds the acceptable range.</b> The range runs from the price where too cheap crosses expensive to the price where too expensive crosses cheap. Inside it, most buyers find the price believable.</p>
+<p><b>It places today's price.</b> The tool marks the current or planned price on the chart and says whether it sits below the range, inside it or above it.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-25.2</span><h2>Try it</h2><p>The example is 88 made-up answers about a made-up reporting tool, priced per month. Four of them contradict themselves on purpose. Change the planned price, paste your own answers, or delete rows and watch the range move.</p></div>
+
+<div id="ps" data-reveal>
+<div class="ps-cap"><span>TL-25 · PRICE SENSITIVITY</span><b>sample survey, made-up answers</b></div>
+<form class="ps-in" onsubmit="return false" aria-label="Survey inputs">
+<div class="ps-f"><label class="ps-lab" for="ps-name">Product and plan</label><input id="ps-name"></div>
+<div class="ps-2 ps-f"><div><label class="ps-lab" for="ps-unit">Price per</label><input id="ps-unit"></div><div><label class="ps-lab" for="ps-now">Planned price</label><input id="ps-now" type="number" min="0" step="1"></div></div>
+<span class="ps-lab">The four questions, in order</span>
+<ol class="ps-qs"><li>At what price would it be so cheap you would doubt the quality?</li><li>At what price is it a bargain?</li><li>At what price is it getting expensive, though you would still think about it?</li><li>At what price is it too expensive to consider?</li></ol>
+<div class="ps-f"><label class="ps-lab" for="ps-data">Answers, one buyer per line<span class="ps-hint">Four prices per line in the order above, separated by commas or spaces.</span></label><textarea id="ps-data" spellcheck="false"></textarea></div>
+<div class="ps-btns"><button type="button" id="ps-reset">Load the example</button><button type="button" id="ps-clear">Start blank</button></div>
+</form>
+<div class="ps-out" aria-live="polite">
+<div class="ps-tb"><small>PRICE SENSITIVITY READOUT</small><h3 id="ps-title"></h3><p id="ps-res"></p></div>
+<div class="ps-kpis" id="ps-kpis"></div>
+<svg id="ps-svg" viewBox="0 0 640 360" role="img" aria-labelledby="ps-res"></svg>
+<div class="ps-leg"><span><i style="border-color:var(--q-sig);border-top-style:dashed"></i>Too cheap</span><span><i style="border-color:var(--q-sig)"></i>Bargain</span><span><i style="border-color:var(--q-ink)"></i>Expensive</span><span><i style="border-color:var(--q-ink);border-top-style:dashed"></i>Too expensive</span><span><i style="border-color:var(--q-bad)"></i>Planned price</span></div>
+<h4><span>01</span>What the curves say</h4>
+<ul class="ps-flags" id="ps-flags"></ul>
+<div class="ps-btns"><button type="button" class="ps-pri" id="ps-copy">Copy the readout</button><button type="button" id="ps-copyai">Copy it with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-25.3</span><h2>Four curves, four crossings</h2><p>Each question becomes a curve. Two fall as the price rises: the share who would still call it too cheap or a bargain. Two climb: the share who call it expensive or too expensive. Where they cross gives the four points on the chart.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag psp-svg" data-draw viewBox="0 0 760 250" role="img" aria-label="Four curves on a price axis. Too cheap and bargain fall from left to right. Expensive and too expensive rise. The acceptable range is the band between the first and last crossings, with the optimal price where too cheap meets too expensive.">
+<rect x="250" y="20" width="300" height="190" style="fill:var(--sig-soft,#dfe5f6);stroke:none;opacity:.7"/>
+<path d="M60 30 C 170 40, 230 170, 330 200 L 700 205" style="stroke:var(--sig,#2446b5);stroke-width:2;stroke-dasharray:6 4"/>
+<path d="M60 30 C 250 30, 330 140, 480 200 L 700 205" style="stroke:var(--sig,#2446b5);stroke-width:2"/>
+<path d="M60 205 L 200 200 C 300 180, 360 60, 600 35 L 700 30" style="stroke:var(--ink,#14181a);stroke-width:2"/>
+<path d="M60 205 L 280 203 C 420 190, 480 70, 700 40" style="stroke:var(--ink,#14181a);stroke-width:2;stroke-dasharray:6 4"/>
+<line x1="60" y1="210" x2="710" y2="210" style="stroke:var(--ink,#14181a)"/>
+<line x1="373" y1="20" x2="373" y2="210" style="stroke:var(--ink,#14181a);stroke-dasharray:3 3"/>
+<text class="fade" x="252" y="232">low end of range</text>
+<text class="fade" x="380" y="16">optimal price</text>
+<text class="fade" x="470" y="232">high end of range</text>
+<text class="fade" x="62" y="246" style="fill:var(--mute,#566065)">price rises to the right; the shaded band is the acceptable range</text>
+</svg>
+<p class="flowcap">The shape of a typical read. Each crossing is worked out from the answers, not drawn by hand.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-25.4</span><h2>Where I approve</h2></div>
+<div class="psp-cols" data-reveal>
+<p><b>The survey design is mine.</b> I write the product description buyers read before the questions, and I pick who gets the survey. A vague description gives a vague range.</p>
+<p><b>The range is one input.</b> Finance brings cost and margin. I bring competitor prices and the packaging plan. The price gets set where all three agree.</p>
+<p><b>Segments get read on their own.</b> Small teams and large teams often want different prices. When the range comes out wide, I split the answers by segment before anyone reads the number.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-25.5</span><h2>Where AI helps</h2><p>This step is optional. I copy the readout with the prompt below into Claude, ChatGPT, Gemini or Grok. The prompt asks for a plain summary for Finance and what the range means for each package. It also asks about the risk at each end and for buyer interview questions. It tells the AI to use only the numbers in the readout. I check every number before the summary goes anywhere.</p></div>
+<div class="psp-prompt" data-reveal><div class="psp-ph"><span>THE PROMPT</span><button type="button" id="psp-copyprompt">Copy the prompt</button></div><pre id="ps-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-25.6</span><h2>Where it breaks</h2></div>
+<div class="psp-cols" data-reveal>
+<p><b>Buyers say one thing and pay another.</b> Stated prices run different from what people pay. The range shows what buyers find believable, and a pricing test in market still has the final word.</p>
+<p><b>It reads one product at a time.</b> The survey has no competitor prices in it unless the description adds them. Buyers with a cheaper option in mind answer lower.</p>
+<p><b>Small samples swing.</b> With few answers, one buyer can move a crossing. The tool flags thin samples, and I wait for more answers before the range goes to Finance.</p>
+</div>
+
+<script>
+/* Price sensitivity: Van Westendorp rules. */
+var PS = (function () {
+  function parse(text) {
+    var rows = [], bad = [], lines = String(text || "").split(/\r?\n/);
+    lines.forEach(function (l, i) {
+      var t = l.replace(/[$€£]/g, "").trim(); if (!t) return;
+      var n = t.split(/[\s,;\t]+/).filter(Boolean).map(Number);
+      if (n.length !== 4 || n.some(function (x) { return !isFinite(x) || x <= 0; })) { bad.push({ line: i + 1, why: "not four prices" }); return; }
+      if (!(n[0] <= n[1] && n[1] < n[2] && n[2] <= n[3])) { bad.push({ line: i + 1, why: "out of order" }); return; }
+      rows.push(n);
+    });
+    return { rows: rows, bad: bad };
+  }
+  function cross(prices, a, b) {
+    for (var i = 1; i < prices.length; i++) {
+      var d0 = a[i - 1] - b[i - 1], d1 = a[i] - b[i];
+      if (d0 > 0 && d1 <= 0) { var f = d0 / (d0 - d1); return prices[i - 1] + f * (prices[i] - prices[i - 1]); }
+    }
+    return null;
+  }
+  function analyze(text, now) {
+    var p = parse(text), rows = p.rows, n = rows.length;
+    if (n < 2) return { n: n, bad: p.bad, ok: false };
+    var lo = Infinity, hi = -Infinity;
+    rows.forEach(function (r) { lo = Math.min(lo, r[0]); hi = Math.max(hi, r[3]); });
+    lo = Math.max(0, lo - (hi - lo) * 0.05); hi = hi + (hi - lo) * 0.03;
+    var prices = [], tc = [], ch = [], ex = [], te = [], steps = 400;
+    for (var k = 0; k <= steps; k++) {
+      var x = lo + (hi - lo) * k / steps, a = 0, b = 0, c = 0, d = 0;
+      rows.forEach(function (r) { if (r[0] >= x) a++; if (r[1] >= x) b++; if (r[2] <= x) c++; if (r[3] <= x) d++; });
+      prices.push(x); tc.push(a / n); ch.push(b / n); ex.push(c / n); te.push(d / n);
+    }
+    var pmc = cross(prices, tc, ex), pme = cross(prices, ch, te), opp = cross(prices, tc, te), ipp = cross(prices, ch, ex);
+    var flags = [];
+    if (p.bad.length) flags.push({ sev: "md", tag: "Dropped", text: p.bad.length + " of " + (n + p.bad.length) + " answers set aside: " + p.bad.slice(0, 6).map(function (b) { return "line " + b.line + " (" + b.why + ")"; }).join(", ") + (p.bad.length > 6 ? " and more" : "") + "." });
+    if (n < 30) flags.push({ sev: "hi", tag: "Thin", text: "Only " + n + " usable answers. Read the range as a hint and collect more before it goes to Finance." });
+    else flags.push({ sev: "ok", tag: "Sample", text: n + " usable answers. Enough to read one segment. Split by segment only if each part keeps 30 or more." });
+    if (pmc && pme && pme / pmc > 2.5) flags.push({ sev: "md", tag: "Wide", text: "The range is wide: the top is " + (pme / pmc).toFixed(1) + " times the bottom. Buyers may be picturing different products, or the answers mix segments." });
+    var nowv = parseFloat(now), where = "";
+    if (isFinite(nowv) && nowv > 0 && pmc && pme) {
+      if (nowv < pmc) { where = "below"; flags.push({ sev: "hi", tag: "Planned", text: "The planned price sits below the range. Buyers may doubt the quality at that price." }); }
+      else if (nowv > pme) { where = "above"; flags.push({ sev: "hi", tag: "Planned", text: "The planned price sits above the range. Most buyers would rule it out before a sales call." }); }
+      else {
+        where = "inside";
+        var lowMid = Math.min(opp || pmc, ipp || pme), highMid = Math.max(opp || pmc, ipp || pme);
+        flags.push({ sev: "ok", tag: "Planned", text: "The planned price sits inside the range" + (nowv >= lowMid && nowv <= highMid ? ", between the optimal and indifference points." : nowv > highMid ? ", in its upper part. More buyers will call it expensive, so the packaging has to show the value." : ", in its lower part. There may be room to raise it.") });
+      }
+    }
+    return { ok: !!(pmc && pme && opp), n: n, bad: p.bad, prices: prices, tc: tc, ch: ch, ex: ex, te: te, lo: lo, hi: hi, pmc: pmc, pme: pme, opp: opp, ipp: ipp, flags: flags, where: where, now: nowv };
+  }
+  function money(v) { if (v == null || !isFinite(v)) return "n/a"; return "$" + (v >= 20 ? Math.round(v) : (Math.round(v * 2) / 2).toFixed(v % 1 ? 1 : 0).replace(/\.0$/, "")); }
+  function result(r) {
+    if (!r.ok) return "Not enough consistent answers to find the range";
+    return "Acceptable range " + money(r.pmc) + " to " + money(r.pme) + ", optimal price " + money(r.opp);
+  }
+  function toText(name, unit, r) {
+    var o = ["PRICE SENSITIVITY READOUT: " + (name || "Untitled"), result(r) + (unit ? " per " + unit : "") + ".", ""];
+    if (r.ok) {
+      o.push("Point of marginal cheapness (low end of range): " + money(r.pmc));
+      o.push("Optimal price point (too cheap meets too expensive): " + money(r.opp));
+      o.push("Indifference price point (bargain meets expensive): " + money(r.ipp));
+      o.push("Point of marginal expensiveness (high end of range): " + money(r.pme));
+      if (isFinite(r.now) && r.now > 0) o.push("Planned price: " + money(r.now) + ", " + (r.where || "not placed") + " the range.");
+    }
+    o.push("Answers used: " + r.n + ". Set aside: " + r.bad.length + ".");
+    o.push(""); o.push("NOTES");
+    (r.flags || []).forEach(function (f) { o.push("  [" + f.tag + "] " + f.text); });
+    o.push(""); o.push("Method: Van Westendorp. Low end is where too cheap crosses expensive; high end is where too expensive crosses cheap.");
+    return o.join("\n");
+  }
+  var PROMPT = [
+    "You are helping a product marketing manager read a Van Westendorp price survey.",
+    "Below is the readout. Use only the numbers in it. Do not invent competitor prices, costs or segments.",
+    "",
+    "Return:",
+    "1. A summary for Finance in five sentences or fewer: the range, the optimal point and where the planned price sits.",
+    "2. What the range suggests for an entry package and a higher package, as questions to test, not as decisions.",
+    "3. The risk of pricing near the low end and near the high end of the range.",
+    "4. Five follow-up questions for buyer interviews that would explain the range.",
+    "5. Anything in the readout that makes it less reliable, such as a thin sample or dropped answers.",
+    "",
+    "Plain words, no hype.",
+    "",
+    "READOUT:"
+  ].join("\n");
+  return { parse: parse, analyze: analyze, money: money, result: result, toText: toText, PROMPT: PROMPT };
+})();
+if (typeof module !== "undefined") module.exports = PS;
+
+(function () {
+  var root = document.getElementById("ps");
+  if (!root) return;
+  function sample() {
+    var s = 7, rnd = function () { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+    var norm = function () { var u = rnd() || 1e-9, v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+    var out = [];
+    for (var i = 0; i < 84; i++) {
+      var fair = Math.max(14, 34 + norm() * 8);
+      var a = Math.round(fair * (0.38 + rnd() * 0.2)), b = Math.round(fair * (0.68 + rnd() * 0.2)), c = Math.round(fair * (1.12 + rnd() * 0.25)), d = Math.round(fair * (1.5 + rnd() * 0.45));
+      if (b <= a) b = a + 1; if (c <= b) c = b + 2; if (d < c) d = c + 1;
+      out.push(a + ", " + b + ", " + c + ", " + d);
+    }
+    out.splice(9, 0, "40, 25, 55, 70"); out.splice(31, 0, "15, 30, 22, 60"); out.splice(52, 0, "20, 35, 50, 45"); out.splice(77, 0, "30 45 60");
+    return out.join("\n");
+  }
+  var EXAMPLE = { name: "Kettlewren Reports, Team plan (a made-up company)", unit: "month", now: 35 };
+  var $ = function (s) { return root.querySelector(s); };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var timer;
+
+  function draw(r) {
+    var W = 640, H = 360, L = 52, R = 18, T = 18, B = 50, w = W - L - R, h = H - T - B;
+    var X = function (v) { return L + (v - r.lo) / (r.hi - r.lo) * w; }, Y = function (v) { return T + h - v * h; };
+    var s = "";
+    for (var g = 0; g <= 1.0001; g += 0.25) s += '<line class="ps-gr" x1="' + L + '" y1="' + Y(g) + '" x2="' + (L + w) + '" y2="' + Y(g) + '"/><text x="' + (L - 8) + '" y="' + (Y(g) + 4) + '" text-anchor="end">' + Math.round(g * 100) + "%</text>";
+    var span = r.hi - r.lo, stepv = span > 150 ? 50 : span > 60 ? 20 : span > 25 ? 10 : 5;
+    for (var p = Math.ceil(r.lo / stepv) * stepv; p <= r.hi; p += stepv) s += '<line class="ps-gr" x1="' + X(p) + '" y1="' + T + '" x2="' + X(p) + '" y2="' + (T + h) + '"/><text x="' + X(p) + '" y="' + (T + h + 18) + '" text-anchor="middle">$' + p + "</text>";
+    if (r.pmc && r.pme) s += '<rect class="ps-band ps-fade" x="' + X(r.pmc) + '" y="' + T + '" width="' + (X(r.pme) - X(r.pmc)) + '" height="' + h + '"/>';
+    function line(arr, cls) {
+      var pts = r.prices.map(function (x, i) { return X(x).toFixed(1) + "," + Y(arr[i]).toFixed(1); }).join(" ");
+      return '<polyline class="ps-cv ' + cls + '" points="' + pts + '"/>';
+    }
+    s += '<defs><clipPath id="ps-clipper"><rect class="ps-clip" x="' + (L - 4) + '" y="0" width="' + (w + 8) + '" height="' + H + '"/></clipPath></defs>';
+    s += '<g clip-path="url(#ps-clipper)">' + line(r.tc, "c0") + line(r.ch, "c1") + line(r.ex, "c2") + line(r.te, "c3") + "</g>";
+    s += '<rect class="ps-ax" x="' + L + '" y="' + T + '" width="' + w + '" height="' + h + '"/>';
+    function mark(v, lab, row) { if (!v) return ""; var x = X(v); return '<g class="ps-fade"><line class="ps-mk" x1="' + x + '" y1="' + T + '" x2="' + x + '" y2="' + (T + h) + '"/><text x="' + x + '" y="' + (T + 12 + row * 14) + '" text-anchor="' + (x > L + w - 80 ? "end" : x < L + 80 ? "start" : "middle") + '" style="font-weight:600;paint-order:stroke;stroke:var(--q-bg);stroke-width:4px">' + lab + "</text></g>"; }
+    s += mark(r.pmc, "low " + PS.money(r.pmc), 0) + mark(r.opp, "optimal " + PS.money(r.opp), 1) + mark(r.ipp, "indifference " + PS.money(r.ipp), 2) + mark(r.pme, "high " + PS.money(r.pme), 3);
+    if (isFinite(r.now) && r.now > r.lo && r.now < r.hi) s += '<g class="ps-fade"><line class="ps-now" x1="' + X(r.now) + '" y1="' + T + '" x2="' + X(r.now) + '" y2="' + (T + h) + '"/><text x="' + X(r.now) + '" y="' + (T + h - 8) + '" text-anchor="middle" style="fill:var(--q-bad);font-weight:600;paint-order:stroke;stroke:var(--q-bg);stroke-width:4px">planned ' + PS.money(r.now) + "</text></g>";
+    s += '<text x="' + (L + w / 2) + '" y="' + (H - 8) + '" text-anchor="middle">Price per ' + esc($("#ps-unit").value || "unit") + "</text>";
+    var sv = $("#ps-svg"); sv.innerHTML = s;
+    if (!sv._t) sv._t = setTimeout(function () { sv.classList.add("ps-still"); }, 1800);
+  }
+  function render() {
+    var r = PS.analyze($("#ps-data").value, $("#ps-now").value);
+    var name = $("#ps-name").value;
+    $("#ps-title").textContent = String(name || "Untitled").replace(/\s*\(.*\)$/, "");
+    var unit = $("#ps-unit").value;
+    $("#ps-res").textContent = PS.result(r) + (r.ok && unit ? " per " + unit : "") + ". " + r.n + " answers used, " + r.bad.length + " set aside.";
+    var k = function (lab, v, c) { return '<div class="' + (c || "") + '"><small>' + lab + "</small><b>" + v + "</b></div>"; };
+    $("#ps-kpis").innerHTML = k("LOW END", PS.money(r.pmc)) + k("OPTIMAL", PS.money(r.opp), "ps-k1") + k("INDIFFERENCE", PS.money(r.ipp)) + k("HIGH END", PS.money(r.pme));
+    if (r.prices) draw(r); else $("#ps-svg").innerHTML = '<text x="320" y="180" text-anchor="middle">Add at least two consistent answers to draw the curves.</text>';
+    var fl = (r.flags || []).slice();
+    if (!r.ok && r.n >= 2) fl.unshift({ sev: "hi", tag: "Curves", text: "The curves do not cross where they should. Check that the columns are in the order of the four questions." });
+    if (r.n < 2) fl = [{ sev: "hi", tag: "Empty", text: "Paste at least two answers, four prices per line." }].concat(r.bad.length ? [{ sev: "md", tag: "Dropped", text: r.bad.length + " lines set aside." }] : []);
+    $("#ps-flags").innerHTML = fl.map(function (f) { return '<li class="ps-' + (f.sev === "hi" ? "hi" : f.sev === "ok" ? "okf" : "md") + '"><span>' + esc(f.tag) + "</span>" + esc(f.text) + "</li>"; }).join("");
+    r.flags = fl;
+    root._r = r;
+  }
+  function soon() { clearTimeout(timer); timer = setTimeout(render, 250); }
+  function copyText(txt, btn) {
+    var done = function () { var o = btn.textContent; btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fb = function () { var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; } document.body.removeChild(ta); };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fb); else fb();
+  }
+  function load() { $("#ps-name").value = EXAMPLE.name; $("#ps-unit").value = EXAMPLE.unit; $("#ps-now").value = EXAMPLE.now; $("#ps-data").value = sample(); render(); }
+  root.addEventListener("input", soon);
+  $("#ps-reset").addEventListener("click", load);
+  $("#ps-clear").addEventListener("click", function () { $("#ps-name").value = ""; $("#ps-data").value = ""; $("#ps-now").value = ""; render(); $("#ps-data").focus(); });
+  $("#ps-copy").addEventListener("click", function () { copyText(PS.toText($("#ps-name").value, $("#ps-unit").value, root._r), this); });
+  $("#ps-copyai").addEventListener("click", function () { copyText(PS.PROMPT + "\n\n" + PS.toText($("#ps-name").value, $("#ps-unit").value, root._r), this); });
+  var pr = document.getElementById("ps-prompt"); if (pr) pr.textContent = PS.PROMPT + "\n\n[the readout goes here]";
+  var pb = document.getElementById("psp-copyprompt"); if (pb) pb.addEventListener("click", function () { copyText(PS.PROMPT, this); });
+  load();
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-mystery-shop-scorecard.html"><span>TL-24 previous</span>Mystery shop scorecard</a><a href="tool-discount-guardrails.html" style="text-align:right"><span>TL-26 next</span>Discount guardrails</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

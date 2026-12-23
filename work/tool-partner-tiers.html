@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner tiers | Mei Loo</title>
+<meta name="description" content="Sets partner tiers with requirements and benefits, places each partner and works out co-marketing funds by tier and sourced pipeline.">
+<meta name="claude:search" content="Sets partner tiers with requirements and benefits, places each partner and works out co-marketing funds by tier and sourced pipeline.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#pt{--t-sig:var(--sig,#2446b5);--t-soft:var(--sig-soft,#dfe5f6);--t-ink:var(--ink,#14181a);--t-mute:var(--mute,#566065);--t-line:var(--line,#b4bbbd);--t-plate:var(--plate,#eef1f4);--t-bg:var(--bg,#ffffff);--t-mono:var(--mono,"IBM Plex Mono",monospace);--t-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--t-red:#b3261e;--t-green:#1f6b4a;
+  border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);margin:18px 0 10px;font-size:15px;line-height:1.45}
+#pt *{box-sizing:border-box}
+#pt .pt-cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--t-line);background:var(--t-plate);font:500 12.5px var(--t-mono);color:var(--t-mute)}
+#pt .pt-cap b{color:var(--t-sig);font-weight:500}
+#pt .pt-in{padding:16px;border-bottom:1px solid var(--t-line);background:var(--t-plate)}
+#pt .pt-h4{margin:0 0 6px;font:600 13px/1.3 var(--t-cond);text-transform:uppercase;letter-spacing:.03em}
+#pt .pt-h4 span{font:500 12px var(--t-mono);color:var(--t-mute);text-transform:none;letter-spacing:0;margin-left:6px}
+#pt .pt-blk{margin:0 0 16px}
+#pt input[type=text],#pt input[type=number]{width:100%;font:14px/1.3 inherit;font-family:inherit;padding:7px 8px;border:1px solid var(--t-line);background:var(--t-bg);color:var(--t-ink);min-height:36px}
+#pt input:focus{outline:2px solid var(--t-sig);outline-offset:-1px;border-color:var(--t-sig)}
+#pt .pt-rows{border-top:1px solid var(--t-line)}
+#pt .pt-row{display:grid;gap:8px;align-items:end;padding:8px 0;border-bottom:1px solid var(--t-line)}
+#pt .pt-tier{grid-template-columns:minmax(0,1.1fr) repeat(5,minmax(0,.9fr)) minmax(0,2.4fr)}
+#pt .pt-prt{grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr)) 40px}
+#pt .pt-row label{display:block;font:500 11.5px var(--t-mono);color:var(--t-mute);margin-bottom:3px}
+#pt .pt-bud{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font:600 14px var(--t-cond)}
+#pt .pt-bud input{width:150px}
+#pt button{font:600 14px var(--t-cond);padding:8px 14px;min-height:40px;border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);cursor:pointer;transition:transform .2s,background .2s}
+#pt button.pt-pri{background:var(--t-sig);border-color:var(--t-sig);color:#fff}
+#pt button:hover{transform:translateY(-2px)}
+#pt button:focus-visible{outline:2px solid var(--t-sig);outline-offset:2px}
+#pt .pt-x{min-height:36px;padding:0;width:40px}
+#pt .pt-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#pt .pt-out{padding:18px 20px 22px;min-width:0}
+#pt .pt-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--t-ink);padding-bottom:10px;margin-bottom:14px}
+#pt .pt-tb h3{margin:0;font:600 22px/1.2 var(--t-cond)}
+#pt .pt-tb small{display:block;font:500 12px var(--t-mono);color:var(--t-sig);letter-spacing:.04em;margin-bottom:4px}
+#pt .pt-gc{align-self:start;font:500 12.5px var(--t-mono);padding:3px 8px;border:1px solid var(--t-line);white-space:nowrap}
+#pt .pt-gc.pt-hi{border-color:var(--t-red);color:var(--t-red)}
+#pt .pt-gc.pt-ok{border-color:var(--t-green);color:var(--t-green)}
+#pt .pt-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0 0 16px}
+#pt .pt-kpi{border:1px solid var(--t-line);padding:10px 12px}
+#pt .pt-kpi b{display:block;font:700 28px/1.05 var(--t-cond)}
+#pt .pt-kpi span{display:block;font-size:13px;color:var(--t-mute);margin-top:3px}
+#pt .pt-meter{height:8px;background:var(--t-plate);margin-top:8px;overflow:hidden}
+#pt .pt-meter i{display:block;height:100%;width:0;background:var(--t-sig);transition:width .9s cubic-bezier(.2,.7,.2,1)}
+#pt .pt-meter i.pt-over{background:var(--t-red)}
+#pt .pt-ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:0 0 6px}
+#pt .pt-card{border:1px solid var(--t-line);border-top:4px solid var(--t-line);padding:10px 12px;transition:transform .2s,box-shadow .2s}
+#pt .pt-card:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--t-soft)}
+#pt .pt-card.pt-l1{border-top-color:var(--t-soft)}
+#pt .pt-card.pt-l2{border-top-color:color-mix(in srgb,var(--t-sig) 55%,var(--t-bg))}
+#pt .pt-card.pt-l3{border-top-color:var(--t-sig)}
+#pt .pt-card h5{margin:0;font:600 17px/1.2 var(--t-cond);display:flex;justify-content:space-between;gap:8px}
+#pt .pt-card h5 span{font:500 11.5px var(--t-mono);color:var(--t-sig);white-space:nowrap}
+#pt .pt-card p{margin:6px 0 0;font-size:13.5px}
+#pt .pt-card .pt-req{color:var(--t-mute)}
+#pt .pt-card ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px}
+#pt .pt-card li{font:500 12px var(--t-mono);border:1px solid var(--t-line);padding:1px 6px}
+#pt .pt-sub{margin:18px 0 8px;font:600 13px/1.3 var(--t-cond);text-transform:uppercase;letter-spacing:.03em}
+#pt .pt-tw{overflow-x:auto}
+#pt table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:640px}
+#pt th,#pt td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--t-line);vertical-align:top}
+#pt th:first-child,#pt td:first-child,#pt th.pt-l,#pt td.pt-l{text-align:left}
+#pt th{font:600 12.5px var(--t-cond);text-transform:uppercase;letter-spacing:.02em;border-bottom:2px solid var(--t-ink);vertical-align:bottom;white-space:nowrap}
+#pt td{white-space:nowrap}
+#pt td.pt-l{white-space:normal}
+#pt td .pt-pill{font:500 12px var(--t-mono);border:1px solid var(--t-sig);color:var(--t-sig);padding:1px 6px}
+#pt td .pt-pill.pt-none{border-color:var(--t-red);color:var(--t-red)}
+#pt td small{display:block;color:var(--t-mute);font-size:12px}
+#pt .pt-one{color:var(--t-sig);font-weight:600}
+#pt tr.pt-tot td{font-weight:600;border-top:2px solid var(--t-ink)}
+#pt .pt-bars{list-style:none;margin:0;padding:0}
+#pt .pt-bar{display:grid;grid-template-columns:170px minmax(0,1fr) 92px;gap:4px 14px;align-items:center;padding:6px 0;border-top:1px solid var(--t-line);font-size:14px}
+#pt .pt-bar b{font:600 14.5px/1.2 var(--t-cond)}
+#pt .pt-track{position:relative;height:20px;background:var(--t-plate)}
+#pt .pt-track i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--t-sig);transition:width .9s cubic-bezier(.2,.7,.2,1)}
+#pt .pt-track i.pt-capd{background:repeating-linear-gradient(135deg,var(--t-sig) 0 4px,color-mix(in srgb,var(--t-sig) 70%,var(--t-bg)) 4px 8px)}
+#pt .pt-track s{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--t-ink);text-decoration:none}
+#pt .pt-amt{text-align:right;font:600 14px var(--t-mono)}
+#pt .pt-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0 0;font:500 12px var(--t-mono);color:var(--t-mute)}
+#pt .pt-key i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px;background:var(--t-sig)}
+#pt .pt-key i.pt-k2{background:repeating-linear-gradient(135deg,var(--t-sig) 0 3px,var(--t-soft) 3px 6px)}
+#pt .pt-key i.pt-k3{width:2px;background:var(--t-ink)}
+#pt .pt-flags{list-style:none;margin:0;padding:0}
+#pt .pt-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--t-sig);background:var(--t-plate)}
+#pt .pt-flags li.pt-f-high{border-left-color:var(--t-red)}
+#pt .pt-flags li.pt-f-ok{border-left-color:var(--t-green)}
+#pt .pt-flags li span{display:inline-block;font:500 11.5px var(--t-mono);margin-right:8px;color:var(--t-mute)}
+#pt .pt-flags li.pt-f-high span{color:var(--t-red)}
+@media(max-width:980px){#pt .pt-tier{grid-template-columns:repeat(3,minmax(0,1fr))}#pt .pt-tier .pt-ben{grid-column:1/-1}#pt .pt-tier .pt-nm{grid-column:1/-1}}
+@media(max-width:700px){#pt .pt-tier{grid-template-columns:repeat(3,minmax(0,1fr))}#pt .pt-prt{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row dense}#pt .pt-prt .pt-nm{grid-column:1/3}#pt .pt-prt .pt-x{grid-column:3;grid-row:1;justify-self:end}#pt .pt-bar{grid-template-columns:minmax(0,1fr) 84px}#pt .pt-bar b{grid-column:1/-1}}
+@media(max-width:600px){#pt .pt-tb{grid-template-columns:minmax(0,1fr)}#pt .pt-gc{justify-self:start}}
+@media(prefers-reduced-motion:reduce){#pt .pt-track i,#pt .pt-meter i{transition:none}#pt button:hover,#pt .pt-card:hover{transform:none}}
+.ptp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.ptp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.ptp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.ptp-svg{max-width:760px;margin:10px 0 0;width:100%;height:auto}
+.ptp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.ptp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.ptp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.ptp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.ptp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+</style>
+
+<div class="sh ptp-tb" data-reveal><span class="code">TL-32</span><h1>Partner tiers</h1>
+<p>A partner program works when the tiers reward the partners who bring in business. Every partner should be able to see what it gets and what it takes to move up. This tool sets the tiers, places each partner in one and works out the co-marketing funds each partner earns from the pipeline it sourced. Each tier has its own rate and cap, and the total is checked against the budget.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-32 · HOW TIERING MOVES</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Partner numbers pulled</b><small>Sourced pipeline, certified people and references</small></div>
+<div class="st" data-step><b>Tier rules set</b><small>Requirements, benefits, fund rate and cap per tier</small></div>
+<div class="st" data-step><b>Partners placed</b><small>Tiers, funds and what holds each one back</small></div>
+<div class="st human" data-step="approve"><b>I review with finance</b><small>The partner manager and I settle the edge cases</small><span class="wait">waits for my yes</span></div>
+<div class="st" data-step><b>AI drafts partner notes</b><small>Optional, in Claude, ChatGPT, Gemini or Grok</small></div>
+<div class="st human" data-step="approve"><b>I approve each note</b><small>Nothing reaches a partner before the partner manager reads it</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The tool applies the rules. People decide the exceptions and what each partner hears.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-32.1</span><h2>What it does for a PMM</h2></div>
+<div class="ptp-cols" data-reveal>
+<p><b>It places every partner by the rules.</b> A partner meets every requirement of a tier or it sits in the tier below. The table shows which requirement holds each partner back.</p>
+<p><b>It works out co-marketing funds from sourced pipeline.</b> Each tier has a rate and a cap. The tool applies both, adds up the total and checks it against the budget before anyone promises a partner money.</p>
+<p><b>It shows who is one step from the next tier.</b> A partner short on one requirement is where a partner manager's time pays off most. The table says what that partner needs.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-32.2</span><h2>Try it</h2><p>The example is a made-up software company with three tiers and six made-up partner firms. Every tier rule, partner number and the budget can be edited, and the placements and funds follow each change.</p></div>
+
+<div id="pt" data-reveal>
+<div class="pt-cap"><span>TL-32 · PARTNER TIERS</span><b>sample program, made-up partners</b></div>
+<form class="pt-in" onsubmit="return false" aria-label="Tier rules and partners">
+<div class="pt-blk"><h4 class="pt-h4">Tier rules<span>lowest tier first</span></h4><div class="pt-rows" id="pt-tiers"></div></div>
+<div class="pt-blk"><h4 class="pt-h4">Partners<span>numbers for the last twelve months</span></h4><div class="pt-rows" id="pt-parts"></div>
+<div class="pt-btns"><button type="button" id="pt-add">Add a partner</button></div></div>
+<div class="pt-bud"><label for="pt-budget">Co-marketing fund budget $</label><input type="number" id="pt-budget" min="0" step="1000" inputmode="numeric"></div>
+<div class="pt-btns"><button type="button" id="pt-reset">Load the example</button><button type="button" id="pt-clear">Clear the partners</button></div>
+</form>
+<div class="pt-out" aria-live="polite">
+<div class="pt-tb"><div><small>PARTNER TIERS AND FUNDS</small><h3 id="pt-title"></h3></div><span id="pt-badge" class="pt-gc"></span></div>
+<div class="pt-kpis" id="pt-kpis"></div>
+<h4 class="pt-sub">The tiers</h4>
+<div class="pt-ladder" id="pt-ladder"></div>
+<h4 class="pt-sub">Where each partner sits</h4>
+<div class="pt-tw"><table><thead><tr><th>Partner</th><th>Sourced pipeline</th><th>Certified</th><th>References</th><th class="pt-l">Tier</th><th>Fund</th><th class="pt-l">To reach the next tier</th></tr></thead><tbody id="pt-tbody"></tbody></table></div>
+<h4 class="pt-sub">Co-marketing funds by partner</h4>
+<ul class="pt-bars" id="pt-bars"></ul>
+<div class="pt-key"><span><i></i>Earned fund</span><span><i class="pt-k2"></i>Held at the tier cap</span><span><i class="pt-k3"></i>Tier cap</span></div>
+<h4 class="pt-sub">Flags</h4>
+<ul class="pt-flags" id="pt-flags"></ul>
+<div class="pt-btns"><button type="button" class="pt-pri" id="pt-copy">Copy the tier report</button><button type="button" id="pt-copyai">Copy the report with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-32.3</span><h2>How a partner moves up</h2><p>Each step needs all three requirements met. Pipeline alone does not move a partner up, because certified people and references are what keep its customers happy after the sale.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag ptp-svg" data-draw viewBox="0 0 760 230" role="img" aria-label="Three steps. Registered needs one certified person. Advanced needs $250,000 sourced pipeline, three certified people and two references, and earns 2% up to $15,000. Premier needs $750,000, six certified people and five references, and earns 3% up to $40,000.">
+<polyline class="ln sig" points="0,200 240,200 240,140 490,140 490,80 740,80" style="fill:none;stroke-width:3"/>
+<line class="ln" x1="0" y1="210" x2="740" y2="210" style="stroke:var(--line,#b4bbbd);stroke-width:1"/>
+<text class="fade" x="10" y="188" style="font-weight:600">Registered</text>
+<text class="fade" x="10" y="226" style="fill:var(--mute,#566065)">1 certified · no fund</text>
+<text class="fade" x="252" y="128" style="font-weight:600">Advanced</text>
+<text class="fade" x="252" y="166">$250K · 3 certified · 2 refs</text>
+<text class="fade" x="252" y="186" style="fill:var(--sig,#2446b5)">2% of pipeline, up to $15K</text>
+<text class="fade" x="502" y="68" style="font-weight:600">Premier</text>
+<text class="fade" x="502" y="106">$750K · 6 certified · 5 refs</text>
+<text class="fade" x="502" y="126" style="fill:var(--sig,#2446b5)">3% of pipeline, up to $40K</text>
+<text class="fade" x="502" y="30" style="fill:var(--mute,#566065)">all three, or the step below</text>
+</svg>
+<p class="flowcap">The example's tiers. A partner with $1.4M in pipeline and four certified people stays in Advanced.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-32.4</span><h2>Where I approve</h2></div>
+<div class="ptp-cols" data-reveal>
+<p><b>Finance signs off on the tier rules.</b> Rates and caps come out of the budget, so finance and the partner lead agree them before any partner sees the tiers.</p>
+<p><b>Placements get reviewed before they go out.</b> A partner can have a good reason to stay put for now, such as a new team still getting certified. The partner manager and I decide those cases and write down why.</p>
+<p><b>Funds follow a plan.</b> A partner earns an amount, then spends it on joint activities we approve together, with proof of what ran.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-32.5</span><h2>Where AI helps</h2><p>This step is optional. When the placements are approved, I copy the report with the prompt below into Claude, ChatGPT, Gemini or Grok. The prompt asks for a short note to each partner: its tier, its fund, what it needs next and one joint activity to suggest. It tells the AI to use only the numbers in the report. The partner manager reads every note before it goes out.</p></div>
+<div class="ptp-prompt" data-reveal><div class="ptp-ph"><span>THE PROMPT</span><button type="button" id="ptp-copyprompt">Copy the prompt</button></div><pre id="pt-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-32.6</span><h2>Where it breaks</h2></div>
+<div class="ptp-cols" data-reveal>
+<p><b>Sourced pipeline can be argued over.</b> When a partner and a rep both claim a deal, the number here depends on the rule in the CRM. Deal registration rules have to be settled first.</p>
+<p><b>Pipeline is not revenue.</b> A partner can source large pipeline that never closes. Closed revenue and win rate would make the placement fairer, and this version does not weigh them.</p>
+<p><b>Hard cutoffs feel unfair at the edges.</b> A partner one reference short gets nothing from the higher tier. Some programs add a grace period, which this version does not handle.</p>
+</div>
+
+<script>
+/* Partner tiers: the rules. */
+var PT = (function () {
+  function num(x) { var n = parseFloat(String(x == null ? "" : x).replace(/[^0-9.]/g, "")); return isFinite(n) ? n : 0; }
+  function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+  function plural(n, a, b) { return n + " " + (n === 1 ? a : b); }
+
+  function build(i) {
+    var tiers = (i.tiers || []).map(function (t, k) {
+      return { k: k, name: clean(t.name) || "Tier " + (k + 1), pipe: num(t.pipe), cert: num(t.cert), refs: num(t.refs), rate: num(t.rate), cap: num(t.cap), benefits: clean(t.benefits) };
+    });
+    var budget = num(i.budget);
+    var flags = [];
+    for (var k = 1; k < tiers.length; k++) {
+      var a = tiers[k - 1], b = tiers[k];
+      if (b.pipe < a.pipe || b.cert < a.cert || b.refs < a.refs) flags.push({ sev: "high", text: b.name + " asks for less than " + a.name + " on at least one requirement. Each tier should ask for at least as much as the one below." });
+      if (b.rate < a.rate || b.cap < a.cap) flags.push({ sev: "med", text: b.name + " pays a lower fund rate or cap than " + a.name + ". Partners will ask why moving up pays less." });
+    }
+    function meets(p, t) { return p.pipe >= t.pipe && p.cert >= t.cert && p.refs >= t.refs; }
+    function short(p, t) {
+      var s = [];
+      if (p.pipe < t.pipe) s.push({ what: "pipe", text: money(t.pipe - p.pipe) + " more sourced pipeline" });
+      if (p.cert < t.cert) s.push({ what: "cert", text: plural(t.cert - p.cert, "more certified person", "more certified people") });
+      if (p.refs < t.refs) s.push({ what: "refs", text: plural(t.refs - p.refs, "more customer reference", "more customer references") });
+      return s;
+    }
+    var parts = (i.partners || []).map(function (p, n) {
+      var o = { n: n, name: clean(p.name).split(" (")[0] || "Partner " + (n + 1), pipe: num(p.pipe), cert: num(p.cert), refs: num(p.refs) };
+      o.tier = -1;
+      tiers.forEach(function (t, k) { if (meets(o, t) && (k === 0 || o.tier === k - 1)) o.tier = k; });
+      var t = tiers[o.tier];
+      o.raw = t ? o.pipe * t.rate / 100 : 0;
+      o.fund = t ? Math.min(o.raw, t.cap) : 0;
+      o.capped = t ? o.raw > t.cap && t.cap > 0 : false;
+      o.next = tiers[o.tier + 1] || null;
+      o.short = o.next ? short(o, o.next) : [];
+      o.oneStep = o.short.length === 1;
+      return o;
+    });
+    var total = parts.reduce(function (s, p) { return s + p.fund; }, 0);
+    var scale = budget > 0 && total > budget ? budget / total : 1;
+    parts.forEach(function (p) { p.paid = p.fund * scale; });
+
+    if (budget > 0 && total > budget) flags.push({ sev: "high", text: "Earned funds come to " + money(total) + ", which is " + money(total - budget) + " over the " + money(budget) + " budget. At the current rules every partner would get " + Math.round(scale * 100) + "% of what it earned, so lower a rate or a cap, or raise the budget." });
+    if (!budget) flags.push({ sev: "med", text: "No budget entered, so the total is not checked." });
+    var maxPipe = parts.reduce(function (m, p) { return Math.max(m, p.pipe); }, 0);
+    parts.forEach(function (p) {
+      if (p.tier < 0) flags.push({ sev: "med", text: p.name + " does not meet the lowest tier yet: it needs " + short(p, tiers[0]).map(function (s) { return s.text; }).join(" and ") + "." });
+      if (p.pipe === maxPipe && maxPipe > 0 && p.tier < tiers.length - 1 && p.tier >= 0) flags.push({ sev: "high", text: p.name + " sourced the most pipeline but sits in " + tiers[p.tier].name + ". It needs " + p.short.map(function (s) { return s.text; }).join(" and ") + " to reach " + p.next.name + "." });
+      else if (p.oneStep && p.tier >= 0) flags.push({ sev: "med", text: p.name + " is one step from " + p.next.name + ": " + p.short[0].text + "." });
+      if (p.capped) flags.push({ sev: "med", text: p.name + " earned " + money(p.raw) + " but the " + tiers[p.tier].name + " cap holds it at " + money(p.fund) + "." });
+    });
+    flags.sort(function (x, y) { return (x.sev === "high" ? 0 : 1) - (y.sev === "high" ? 0 : 1); });
+    var counts = tiers.map(function (t, k) { return parts.filter(function (p) { return p.tier === k; }).length; });
+    var none = parts.filter(function (p) { return p.tier < 0; }).length;
+    return { input: i, tiers: tiers, parts: parts, budget: budget, total: total, scale: scale, flags: flags, counts: counts, none: none, oneStep: parts.filter(function (p) { return p.oneStep && p.tier >= 0; }).length };
+  }
+
+  function headline(b) {
+    if (!b.parts.length) return "Add partners to place them in the tiers";
+    var bits = b.tiers.map(function (t, k) { return b.counts[k] ? b.counts[k] + " " + t.name : ""; }).filter(Boolean);
+    if (b.none) bits.push(b.none + " not yet tiered");
+    return plural(b.parts.length, "partner", "partners") + " placed: " + bits.join(", ");
+  }
+
+  function toText(b) {
+    var o = [];
+    o.push("PARTNER TIERS AND CO-MARKETING FUNDS");
+    o.push(headline(b) + ".");
+    o.push("Funds earned: " + money(b.total) + (b.budget ? " of a " + money(b.budget) + " budget" + (b.scale < 1 ? " (over budget, scaled to " + Math.round(b.scale * 100) + "%)" : "") : "") + ".");
+    o.push("");
+    o.push("TIERS (a partner must meet every requirement)");
+    b.tiers.forEach(function (t) {
+      o.push("  " + t.name + ": " + money(t.pipe) + " sourced pipeline, " + plural(t.cert, "certified person", "certified people") + ", " + plural(t.refs, "reference", "references") + ". Fund: " + t.rate + "% of sourced pipeline, up to " + money(t.cap) + ".");
+      if (t.benefits) o.push("    Benefits: " + t.benefits);
+    });
+    o.push("");
+    o.push("PARTNERS");
+    b.parts.forEach(function (p) {
+      o.push("  " + p.name + ": " + (p.tier >= 0 ? b.tiers[p.tier].name : "not yet tiered") + ". Pipeline " + money(p.pipe) + ", " + plural(p.cert, "certified person", "certified people") + ", " + plural(p.refs, "reference", "references") + ".");
+      o.push("    Fund: " + money(p.paid) + (p.capped ? " (held at the tier cap; earned " + money(p.raw) + ")" : "") + ".");
+      if (p.next) o.push("    To reach " + p.next.name + ": " + p.short.map(function (s) { return s.text; }).join(", ") + ".");
+      else if (p.tier >= 0) o.push("    In the top tier.");
+    });
+    o.push("");
+    o.push("FLAGS");
+    if (!b.flags.length) o.push("  None.");
+    b.flags.forEach(function (f) { o.push("  [" + (f.sev === "high" ? "Look first" : "Check") + "] " + f.text); });
+    return o.join("\n");
+  }
+
+  var PROMPT = [
+    "You are helping a product marketing manager write short notes to partner firms about their place in the partner program.",
+    "Below is the tier report. Use only the numbers and names in it, and do not invent benefits, amounts or deadlines.",
+    "",
+    "For each partner, write a note under 120 words that says:",
+    "1. Its tier and the benefits that come with it.",
+    "2. Its co-marketing fund amount and that the fund is spent on joint activities both sides approve.",
+    "3. What it needs to reach the next tier, if there is one, in plain numbers.",
+    "4. One joint activity to suggest, such as a webinar, a customer story or a listing refresh.",
+    "",
+    "Keep the tone warm and direct. No hype. If a partner is held at a tier cap, say so plainly.",
+    "",
+    "REPORT:"
+  ].join("\n");
+
+  return { build: build, toText: toText, headline: headline, money: money, plural: plural, PROMPT: PROMPT };
+})();
+
+(function () {
+  var root = document.getElementById("pt");
+  if (!root) return;
+  var EXAMPLE = {
+    budget: 60000,
+    tiers: [
+      { name: "Registered", pipe: 0, cert: 1, refs: 0, rate: 0, cap: 0, benefits: "Directory listing, partner portal, deal registration" },
+      { name: "Advanced", pipe: 250000, cert: 3, refs: 2, rate: 2, cap: 15000, benefits: "Featured listing, co-marketing funds, two joint campaigns a year" },
+      { name: "Premier", pipe: 750000, cert: 6, refs: 5, rate: 3, cap: 40000, benefits: "Top listing, named partner manager, co-marketing funds, early product previews, joint launch" }
+    ],
+    partners: [
+      { name: "Pellbrook Digital (made-up)", pipe: 920000, cert: 7, refs: 6 },
+      { name: "Saltmarrow Consulting (made-up)", pipe: 610000, cert: 8, refs: 5 },
+      { name: "Drumlin Works (made-up)", pipe: 1400000, cert: 4, refs: 6 },
+      { name: "Vellum Row Advisors (made-up)", pipe: 300000, cert: 3, refs: 1 },
+      { name: "Ombrelle Systems (made-up)", pipe: 180000, cert: 2, refs: 3 },
+      { name: "Corvid Lane IT (made-up)", pipe: 40000, cert: 0, refs: 0 }
+    ]
+  };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var $ = function (s) { return root.querySelector(s); };
+  var uid = 0;
+  function f(id, k, lab, val, type, cls) { return '<div class="' + (cls || "") + '"><label for="' + id + k + '">' + lab + '</label><input type="' + (type || "number") + '" min="0" id="' + id + k + '" data-k="' + k + '" value="' + esc(val) + '"' + (type === "text" ? "" : ' inputmode="decimal"') + "></div>"; }
+  function tierHtml(t) { var id = "pt-t" + (uid++); return '<div class="pt-row pt-tier" data-tier>' + f(id, "name", "Tier", t.name, "text", "pt-nm") + f(id, "pipe", "Pipeline $", t.pipe) + f(id, "cert", "Certified", t.cert) + f(id, "refs", "References", t.refs) + f(id, "rate", "Fund %", t.rate) + f(id, "cap", "Fund cap $", t.cap) + f(id, "benefits", "Benefits", t.benefits, "text", "pt-ben") + "</div>"; }
+  function partHtml(p) { var id = "pt-p" + (uid++); return '<div class="pt-row pt-prt" data-part>' + f(id, "name", "Partner", p.name, "text", "pt-nm") + f(id, "pipe", "Pipeline $", p.pipe) + f(id, "cert", "Certified", p.cert) + f(id, "refs", "References", p.refs) + '<button type="button" class="pt-x" data-del aria-label="Remove this partner">×</button></div>'; }
+  function load(d) {
+    $("#pt-budget").value = d.budget;
+    $("#pt-tiers").innerHTML = d.tiers.map(tierHtml).join("");
+    $("#pt-parts").innerHTML = d.partners.map(partHtml).join("");
+  }
+  function grab(sel) { return Array.prototype.map.call(root.querySelectorAll(sel), function (row) { var o = {}; row.querySelectorAll("[data-k]").forEach(function (el) { o[el.getAttribute("data-k")] = el.value; }); return o; }); }
+  function read() { return { budget: $("#pt-budget").value, tiers: grab("[data-tier]"), partners: grab("[data-part]") }; }
+
+  function render() {
+    var b = PT.build(read()), M = PT.money;
+    $("#pt-title").textContent = PT.headline(b);
+    var high = b.flags.filter(function (x) { return x.sev === "high"; }).length;
+    $("#pt-badge").textContent = b.flags.length ? b.flags.length + (b.flags.length === 1 ? " flag" : " flags") + (high ? ", " + high + " to look at first" : "") : "No flags";
+    $("#pt-badge").className = "pt-gc" + (high ? " pt-hi" : b.flags.length ? "" : " pt-ok");
+    var used = b.budget ? Math.min(100, b.total / b.budget * 100) : 0;
+    $("#pt-kpis").innerHTML =
+      '<div class="pt-kpi"><b>' + M(b.total) + '</b><span>co-marketing funds earned' + (b.budget ? " of a " + M(b.budget) + " budget" : "") + '</span><div class="pt-meter"><i class="' + (b.scale < 1 ? "pt-over" : "") + '" data-w="' + used.toFixed(1) + '%"></i></div></div>' +
+      '<div class="pt-kpi"><b>' + b.oneStep + '</b><span>' + (b.oneStep === 1 ? "partner is" : "partners are") + ' one step from the next tier</span></div>' +
+      '<div class="pt-kpi"><b>' + b.parts.filter(function (p) { return p.capped; }).length + '</b><span>held at a tier cap</span></div>' +
+      '<div class="pt-kpi"><b>' + b.none + '</b><span>not yet in any tier</span></div>';
+    $("#pt-ladder").innerHTML = b.tiers.map(function (t, k) {
+      var who = b.parts.filter(function (p) { return p.tier === k; });
+      return '<div class="pt-card pt-l' + Math.min(3, k + 1) + '"><h5>' + esc(t.name) + "<span>" + (t.rate ? t.rate + "% up to " + M(t.cap) : "no fund") + '</span></h5><p class="pt-req">Needs ' + M(t.pipe) + " pipeline, " + PT.plural(t.cert, "certified person", "certified people") + ", " + PT.plural(t.refs, "reference", "references") + ".</p>" + (t.benefits ? "<p>" + esc(t.benefits) + "</p>" : "") + "<ul>" + (who.length ? who.map(function (p) { return "<li>" + esc(p.name.split(" (")[0]) + "</li>"; }).join("") : "<li>no partners yet</li>") + "</ul></div>";
+    }).join("");
+    $("#pt-tbody").innerHTML = b.parts.map(function (p) {
+      return "<tr><td>" + esc(p.name.split(" (")[0]) + "</td><td>" + M(p.pipe) + "</td><td>" + p.cert + "</td><td>" + p.refs + '</td><td class="pt-l">' + (p.tier >= 0 ? '<span class="pt-pill">' + esc(b.tiers[p.tier].name) + "</span>" : '<span class="pt-pill pt-none">Not tiered</span>') + "</td><td>" + M(p.paid) + (p.capped ? "<small>at cap</small>" : "") + '</td><td class="pt-l' + (p.oneStep ? " pt-one" : "") + '">' + (p.next ? esc(p.next.name) + ": " + esc(p.short.map(function (s) { return s.text; }).join(", ")) : p.tier >= 0 ? "Top tier" : "") + "</td></tr>";
+    }).join("") + '<tr class="pt-tot"><td>All partners</td><td>' + M(b.parts.reduce(function (s, p) { return s + p.pipe; }, 0)) + "</td><td></td><td></td><td></td><td>" + M(b.parts.reduce(function (s, p) { return s + p.paid; }, 0)) + "</td><td></td></tr>";
+    var maxCap = 1; b.tiers.forEach(function (t) { if (t.cap > maxCap) maxCap = t.cap; }); b.parts.forEach(function (p) { if (p.fund > maxCap) maxCap = p.fund; });
+    $("#pt-bars").innerHTML = b.parts.map(function (p) {
+      var t = b.tiers[p.tier], capX = t && t.cap ? (t.cap / maxCap * 100).toFixed(1) : null;
+      return '<li class="pt-bar"><b>' + esc(p.name.split(" (")[0]) + '</b><div class="pt-track"><i class="' + (p.capped ? "pt-capd" : "") + '" data-w="' + (p.paid / maxCap * 100).toFixed(1) + '%"></i>' + (capX ? '<s style="left:' + capX + '%" title="Tier cap"></s>' : "") + '</div><span class="pt-amt">' + M(p.paid) + "</span></li>";
+    }).join("");
+    requestAnimationFrame(function () { requestAnimationFrame(function () { root.querySelectorAll("[data-w]").forEach(function (i) { i.style.width = i.getAttribute("data-w"); }); }); });
+    $("#pt-flags").innerHTML = b.flags.length ? b.flags.map(function (x) { return '<li class="pt-f-' + x.sev + '"><span>' + (x.sev === "high" ? "Look first" : "Check") + "</span>" + esc(x.text) + "</li>"; }).join("") : '<li class="pt-f-ok"><span>Clear</span>Tiers step up cleanly and the funds fit the budget.</li>';
+    root._b = b;
+  }
+
+  function copyText(txt, btn) {
+    var done = function () { var o = btn.textContent; btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fallback = function () {
+      var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+  }
+
+  load(EXAMPLE); render();
+  root.addEventListener("input", render);
+  root.addEventListener("click", function (e) { var d = e.target.closest("[data-del]"); if (!d) return; d.closest("[data-part]").remove(); render(); });
+  $("#pt-add").addEventListener("click", function () { $("#pt-parts").insertAdjacentHTML("beforeend", partHtml({ name: "", pipe: "", cert: "", refs: "" })); render(); });
+  $("#pt-reset").addEventListener("click", function () { load(EXAMPLE); render(); });
+  $("#pt-clear").addEventListener("click", function () { $("#pt-parts").innerHTML = partHtml({ name: "", pipe: "", cert: "", refs: "" }); render(); });
+  $("#pt-copy").addEventListener("click", function () { copyText(PT.toText(root._b), this); });
+  $("#pt-copyai").addEventListener("click", function () { copyText(PT.PROMPT + "\n\n" + PT.toText(root._b), this); });
+  var pr = document.getElementById("pt-prompt"); if (pr) pr.textContent = PT.PROMPT + "\n\n[the report goes here]";
+  var pb = document.getElementById("ptp-copyprompt"); if (pb) pb.addEventListener("click", function () { copyText(PT.PROMPT, this); });
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-co-marketing-plan.html"><span>TL-31 previous</span>Co-marketing plan</a><a href="tool-integration-launch-kit.html" style="text-align:right"><span>TL-33 next</span>Integration launch kit</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch prompt grader | Mei Loo</title>
+<meta name="description" content="Grades several outputs of one launch prompt against my rubric and picks the version to ship, with the reason.">
+<meta name="claude:search" content="Grades several outputs of one launch prompt against my rubric and picks the version to ship, with the reason.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#pg{--t-sig:var(--sig,#2446b5);--t-soft:var(--sig-soft,#dfe5f6);--t-ink:var(--ink,#14181a);--t-mute:var(--mute,#566065);--t-line:var(--line,#b4bbbd);--t-plate:var(--plate,#eef1f4);--t-bg:var(--bg,#ffffff);--t-mono:var(--mono,"IBM Plex Mono",monospace);--t-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--t-red:#b3261e;--t-amb:#8a5a00;--t-grn:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);margin:18px 0 10px}
+#pg.tk-stack{grid-template-columns:minmax(0,1fr)}
+#pg *{box-sizing:border-box}
+#pg .tk-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--t-line);background:var(--t-plate);font:500 12.5px var(--t-mono);color:var(--t-mute)}
+#pg .tk-cap b{color:var(--t-sig);font-weight:500}
+#pg .tk-in{padding:16px;border-right:1px solid var(--t-line);background:var(--t-plate);min-width:0}
+#pg.tk-stack .tk-in{border-right:0;border-bottom:1px solid var(--t-line)}
+#pg fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+#pg legend,#pg .tk-lab{display:block;font:600 14px var(--t-cond);margin:0 0 6px;padding:0}
+#pg .tk-hint{display:block;font-size:12.5px;color:var(--t-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#pg .tk-f{margin:0 0 12px;min-width:0}
+#pg input,#pg textarea,#pg select{font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--t-line);background:var(--t-bg);color:var(--t-ink);border-radius:0;max-width:100%}
+#pg .tk-f input,#pg .tk-f textarea,#pg .tk-f select{width:100%}
+#pg textarea{min-height:62px;resize:vertical}
+#pg input:focus,#pg textarea:focus,#pg select:focus{outline:2px solid var(--t-sig);outline-offset:-1px;border-color:var(--t-sig)}
+#pg input[type=checkbox]{accent-color:var(--t-sig);width:auto;margin:0 6px 0 0}
+#pg .tk-chk{display:flex;align-items:center;font-size:13.5px;margin:0 0 6px;cursor:pointer}
+#pg .tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#pg button{font:600 14px var(--t-cond);padding:8px 14px;min-height:40px;border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);cursor:pointer;transition:transform .2s,background .2s}
+#pg button.tk-pri{background:var(--t-sig);border-color:var(--t-sig);color:#fff}
+#pg button.tk-sm{min-height:32px;padding:4px 10px;font-size:13px}
+#pg button:hover{transform:translateY(-2px)}
+#pg .tk-out{padding:18px 20px 22px;min-width:0}
+#pg .tk-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--t-ink);padding-bottom:10px;margin-bottom:12px}
+#pg .tk-tb h3{margin:0;font:600 22px/1.15 var(--t-cond)}
+#pg .tk-tb small{display:block;font:500 12px var(--t-mono);color:var(--t-sig);letter-spacing:.04em;margin-bottom:4px}
+#pg .tk-sub{font-size:13px;color:var(--t-mute)}
+#pg .tk-badge{align-self:start;font:500 12.5px var(--t-mono);padding:3px 8px;border:1px solid var(--t-line);white-space:nowrap}
+#pg .tk-hi{border-color:var(--t-red);color:var(--t-red)}
+#pg .tk-md{border-color:var(--t-amb);color:var(--t-amb)}
+#pg .tk-ok{border-color:var(--t-grn);color:var(--t-grn)}
+#pg .tk-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+#pg .tk-meta span{font:500 12px var(--t-mono);border:1px solid var(--t-line);padding:2px 7px}
+#pg .tk-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--t-line);padding:10px 0;font-size:14.5px}
+#pg .tk-sec>h4{margin:0;font:600 13px/1.3 var(--t-cond);text-transform:uppercase;letter-spacing:.03em}
+#pg .tk-sec>h4 span{display:block;font:500 11.5px var(--t-mono);color:var(--t-sig);letter-spacing:0;text-transform:none}
+#pg .tk-sec p{margin:0 0 6px}
+#pg .tk-flags{list-style:none;margin:0;padding:0}
+#pg .tk-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--t-sig);background:var(--t-plate)}
+#pg .tk-flags li.f-hi{border-left-color:var(--t-red)}
+#pg .tk-flags li.f-md{border-left-color:var(--t-amb)}
+#pg .tk-flags li.f-ok{border-left-color:var(--t-grn)}
+#pg .tk-flags li>span{display:inline-block;font:500 11.5px var(--t-mono);margin-right:8px;color:var(--t-mute)}
+#pg .tk-flags li.f-hi>span{color:var(--t-red)}
+#pg .tk-flags li.f-md>span{color:var(--t-amb)}
+#pg .tk-flags li small{display:block;color:var(--t-mute);font-size:12.5px;margin-top:2px}
+#pg .tk-pre{margin:0;white-space:pre-wrap;font:14px/1.55 inherit;font-family:inherit;border:1px solid var(--t-line);padding:10px 12px;background:var(--t-bg)}
+#pg .tk-miss{font:500 12px var(--t-mono);color:var(--t-red);border:1px dashed var(--t-red);padding:1px 6px}
+#pg .tk-flash{animation:tkflash 1.1s ease}
+@keyframes tkflash{0%{background:var(--t-soft);transform:translateY(-3px)}100%{background:transparent;transform:none}}
+@media(max-width:880px){#pg{grid-template-columns:minmax(0,1fr)}#pg .tk-in{border-right:0;border-bottom:1px solid var(--t-line)}#pg .tk-sec{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:reduce){#pg .tk-flash{animation:none}#pg button:hover{transform:none}#pg button{transition:none}}
+.pgp-tb h1{margin:6px 0 10px}
+.pgp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.pgp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.pgp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.pgp-svg{max-width:760px;width:100%;height:auto;margin:10px 0 0}
+.pgp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.pgp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.pgp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.pgp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.pgp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+
+#pg .pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+#pg .pg-row{display:grid;grid-template-columns:minmax(0,1fr) 200px 64px auto;gap:6px;align-items:start;border:1px solid var(--t-line);background:var(--t-bg);padding:8px;margin:0 0 6px}
+#pg .pg-row input,#pg .pg-row select{width:100%;font-size:13.5px;padding:6px 7px}
+#pg .pg-row .pg-val{grid-column:1/3}
+#pg .pg-row .pg-must{grid-column:3/5;font-size:12.5px;display:flex;align-items:center;white-space:nowrap}
+#pg .pg-row .pg-n{font:500 11.5px var(--t-mono);color:var(--t-sig)}
+#pg .pg-row button{min-height:32px;padding:4px 8px;font-size:12.5px}
+#pg .pg-rowhd{display:grid;grid-template-columns:minmax(0,1fr) 200px 64px auto;gap:6px;font:500 11.5px var(--t-mono);color:var(--t-mute);padding:0 9px 4px}
+#pg .pg-ver textarea{min-height:150px;font-size:13.5px}
+#pg .pg-scroll{overflow-x:auto;max-width:100%}
+#pg table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:520px}
+#pg th,#pg td{border-bottom:1px solid var(--t-line);padding:6px 8px;text-align:left;vertical-align:top}
+#pg thead th{font:600 13px var(--t-cond);border-bottom:2px solid var(--t-ink)}
+#pg tfoot td{font-weight:600;border-top:2px solid var(--t-ink);border-bottom:0}
+#pg tbody th{font:600 13.5px/1.3 var(--t-cond);letter-spacing:0;text-transform:none}
+#pg td small,#pg th small{display:block;font:400 12px var(--sans,inherit);color:var(--t-mute);font-size:12px}
+#pg .c-pass b{color:var(--t-grn)}
+#pg .c-fail b{color:var(--t-red)}
+#pg .c-fail.c-must{background:color-mix(in srgb,var(--t-red) 7%,transparent)}
+#pg .pg-win{background:color-mix(in srgb,var(--t-sig) 9%,transparent)}
+#pg .pg-tag{font:500 11px var(--t-mono);color:var(--t-red);border:1px solid var(--t-red);padding:0 4px;margin-left:4px;white-space:nowrap}
+#pg .pg-verdict{border:1px solid var(--t-ink);border-left:6px solid var(--t-sig);padding:12px 14px;margin:0 0 4px}
+#pg .pg-verdict.none{border-left-color:var(--t-red)}
+#pg .pg-verdict b{font:600 20px/1.2 var(--t-cond);display:block;margin-bottom:4px}
+#pg .pg-verdict p{margin:4px 0 0;font-size:14px}
+@media(max-width:600px){#pg .pg-row,#pg .pg-rowhd{grid-template-columns:minmax(0,1fr) 64px}#pg .pg-row select{grid-column:1/2}#pg .pg-row .pg-val{grid-column:1/-1}#pg .pg-rowhd span:nth-child(2),#pg .pg-rowhd span:nth-child(4){display:none}}
+</style>
+<div class="sh pgp-tb" data-reveal><span class="code">TL-19</span><h1>Launch prompt grader</h1>
+<p>A launch prompt gives a different answer every time it runs. Before a prompt goes into a launch workflow, I run it a few times. Then I grade the outputs against a rubric I write. The rubric says what the copy must do, what it must never do and which checks are deal breakers. This tool scores each version on every check, rules out versions that fail a deal breaker and picks the one to ship, with the reason.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-19 · HOW A PROMPT EARNS ITS PLACE</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>I write the rubric</b><small>Checks, weights and the deal breakers</small></div>
+<div class="st" data-step><b>The prompt runs a few times</b><small>Same prompt, several outputs</small></div>
+<div class="st" data-step><b>Every output is graded</b><small>Pass or fail on each check, with the evidence</small></div>
+<div class="st" data-step><b>Deal breakers rule versions out</b><small>Highest score among the rest wins</small></div>
+<div class="st human" data-step="approve"><b>I pick and edit</b><small>I read the winner before it ships</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The grade picks a front runner. I decide what ships.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-19.1</span><h2>What it does for a PMM</h2></div>
+<div class="pgp-cols" data-reveal>
+<p><b>It turns taste into checks.</b> Opens with the buyer's problem, uses only the approved numbers, ends with one next step. Each line of the rubric is something I would mark up by hand, written so it can be checked the same way every time.</p>
+<p><b>It separates deal breakers from polish.</b> A made-up number or a missing trust line rules a version out, whatever else it gets right. Length and word choice cost points but do not block a version.</p>
+<p><b>It says why the winner won.</b> The verdict names the checks that separated the versions, so I know what to tighten in the prompt for the next run.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-19.2</span><h2>Try it</h2><p>The example is a made-up restaurant scheduling company, Orrindale, launching a made-up feature to general managers. Three outputs from the same prompt are loaded. Change a check, mark it as a deal breaker or edit an output and the grade updates.</p></div>
+
+<div id="pg" class="tk-stack" data-reveal>
+<div class="tk-cap"><span>TL-19 · LAUNCH PROMPT GRADER</span><b>sample prompt and outputs, made-up company</b></div>
+<form class="tk-in" onsubmit="return false" aria-label="Prompt, rubric and outputs">
+<div class="tk-f"><label class="tk-lab" for="pg-prompt">The launch prompt</label><textarea id="pg-prompt" name="prompt" rows="4"></textarea></div>
+<fieldset><legend>Rubric<span class="tk-hint">Write what to look for, comma separated. Deal breakers rule a version out when they fail.</span></legend>
+<div class="pg-rowhd"><span>Check</span><span>How to test it</span><span>Weight</span><span></span></div>
+<div id="pg-rubric"></div>
+<div class="tk-btns"><button type="button" class="tk-sm" id="pg-add">Add a check</button></div>
+</fieldset>
+<fieldset><legend>Outputs from the same prompt</legend>
+<div class="pg-grid">
+<div class="tk-f pg-ver"><label class="tk-lab" for="pg-v0">Version A</label><textarea id="pg-v0" name="v0"></textarea></div>
+<div class="tk-f pg-ver"><label class="tk-lab" for="pg-v1">Version B</label><textarea id="pg-v1" name="v1"></textarea></div>
+<div class="tk-f pg-ver"><label class="tk-lab" for="pg-v2">Version C</label><textarea id="pg-v2" name="v2"></textarea></div>
+</div></fieldset>
+<div class="tk-btns"><button type="button" id="pg-reset">Load the example</button></div>
+</form>
+<div class="tk-out" aria-live="polite">
+<div class="tk-tb"><div><small>PROMPT GRADE</small><h3 id="pg-title">Which version ships</h3><span class="tk-sub" id="pg-sub"></span></div><span id="pg-badge" class="tk-badge"></span></div>
+<div id="pg-verdict"></div>
+<div class="tk-sec"><h4><span>01</span>Scorecard</h4><div class="pg-scroll"><table id="pg-table"></table></div></div>
+<div class="tk-sec"><h4><span>02</span>Fix the prompt</h4><ul class="tk-flags" id="pg-fixes"></ul></div>
+<div class="tk-btns"><button type="button" class="tk-pri" id="pg-copy">Copy the grade</button><button type="button" id="pg-copywin">Copy the winning version</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-19.3</span><h2>How a version wins</h2><p>Deal breakers go first. Any version that fails one is out, however well it scores on the rest. Among the versions left, the highest weighted score wins. A tie goes to the shorter version, because shorter copy is easier to read and to approve.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag pgp-svg" data-draw viewBox="0 0 760 210" role="img" aria-label="Three versions pass through a deal breaker gate. Version A fails a deal breaker and stops. Versions B and C pass the gate and are compared on weighted score. Version B has the higher score and ships.">
+<rect x="10" y="20" width="120" height="40" style="fill:none;stroke:var(--ink,#14181a)"/><text class="fade" x="24" y="45">Version A</text>
+<rect x="10" y="85" width="120" height="40" style="fill:none;stroke:var(--ink,#14181a)"/><text class="fade" x="24" y="110">Version B</text>
+<rect x="10" y="150" width="120" height="40" style="fill:none;stroke:var(--ink,#14181a)"/><text class="fade" x="24" y="175">Version C</text>
+<line x1="130" y1="40" x2="270" y2="40" style="stroke:var(--line,#b4bbbd);stroke-width:2"/>
+<line x1="130" y1="105" x2="330" y2="105" style="stroke:var(--sig,#2446b5);stroke-width:2"/>
+<line x1="130" y1="170" x2="330" y2="170" style="stroke:var(--sig,#2446b5);stroke-width:2"/>
+<line x1="300" y1="10" x2="300" y2="200" style="stroke:var(--ink,#14181a);stroke-width:3;stroke-dasharray:6 5"/>
+<text class="fade" x="200" y="32" style="fill:#b3261e">fails, out</text>
+<text class="fade" x="308" y="24">deal breaker gate</text>
+<rect x="330" y="85" width="170" height="105" style="fill:none;stroke:var(--ink,#14181a)"/>
+<text class="fade" x="342" y="110">weighted score</text>
+<text class="fade" x="342" y="140">B 100 of 100</text>
+<text class="fade" x="342" y="168">C 70 of 100</text>
+<line x1="500" y1="137" x2="600" y2="137" style="stroke:var(--sig,#2446b5);stroke-width:3"/>
+<rect x="600" y="112" width="150" height="50" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:2"/>
+<text class="fade" x="614" y="142" style="font-weight:600">B ships</text>
+</svg>
+<p class="flowcap">Shown with the example: A fails three deal breakers, B beats C on length and a clear next step.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-19.4</span><h2>Where I approve</h2></div>
+<div class="pgp-cols" data-reveal>
+<p><b>The rubric is my judgment, written down.</b> I choose the checks, the weights and the deal breakers. Product and Legal see the deal breakers before the prompt goes into a workflow.</p>
+<p><b>The winner still gets my edit.</b> Passing every check means the copy broke no rule I wrote. I still read it for tone and for anything the rubric does not cover.</p>
+<p><b>A prompt that keeps failing gets rewritten.</b> If no version passes the deal breakers, nothing ships. I change the prompt and run it again.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-19.5</span><h2>Where AI helps</h2><p>AI writes the outputs, and it can help fix the prompt too. I copy the grade with the prompt below into Claude, ChatGPT, Gemini or Grok. It asks for a revised launch prompt that would pass every deal breaker, based on what the losing versions got wrong. The new prompt then goes back through the grader.</p></div>
+<div class="pgp-prompt" data-reveal><div class="pgp-ph"><span>THE PROMPT</span><button type="button" id="pgp-copyprompt">Copy the prompt with this grade</button></div><pre id="pg-aiprompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-19.6</span><h2>Where it breaks</h2></div>
+<div class="pgp-cols" data-reveal>
+<p><b>It checks words, not quality.</b> A version can pass every check and still be dull or off-brand. The rubric catches what I can name. My read catches the rest.</p>
+<p><b>Three runs is a small sample.</b> A prompt that passes three times can still fail on the tenth run. For a prompt that runs on every launch, I grade more outputs before I trust it.</p>
+<p><b>Word lists miss synonyms.</b> If the rubric looks for approve, a version that says signs off fails the check. When a fail looks wrong, I widen the list.</p>
+</div>
+
+<script>
+
+function tkCopy(txt, btn) {
+  var o = btn.getAttribute("data-label") || btn.textContent; btn.setAttribute("data-label", o);
+  var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+  var fallback = function () {
+    var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+}
+function tkEsc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function tkClean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+function tkLines(s) { return String(s || "").split(/\n/).map(tkClean).filter(Boolean); }
+var PG = (function () {
+  var TYPES = { first: "First sentence names one of", inc: "Must say one of", exc: "Must not say any of", nums: "Only these numbers", max: "At most this many words" };
+  function list(v) { return String(v || "").split(/,/).map(tkClean).filter(Boolean); }
+  function has(text, w) { var t = " " + text.toLowerCase().replace(/[^a-z0-9%'-]+/g, " ") + " "; return t.indexOf(" " + w.toLowerCase().replace(/[^a-z0-9%'-]+/g, " ").trim() + " ") >= 0; }
+  function words(t) { return (t.match(/[A-Za-z0-9][A-Za-z0-9'%-]*/g) || []).length; }
+  function nums(t) { return (t.match(/\d+(?:[.,]\d+)?%?/g) || []); }
+  function test(c, text) {
+    var v = list(c.value);
+    if (c.type === "first") { var f = (text.split(/(?<=[.!?])\s+/)[0] || ""); var hit = v.filter(function (w) { return has(f, w); }); return hit.length ? { pass: true, note: "names " + hit[0] } : { pass: false, note: "first sentence names none" }; }
+    if (c.type === "inc") { var h = v.filter(function (w) { return has(text, w); }); return h.length ? { pass: true, note: "says " + h[0] } : { pass: false, note: "says none of them" }; }
+    if (c.type === "exc") { var x = v.filter(function (w) { return has(text, w); }); return x.length ? { pass: false, note: "says " + x.join(", ") } : { pass: true, note: "none found" }; }
+    if (c.type === "nums") { var ok = v.map(function (n) { return n.replace(/[%,]/g, ""); }); var bad = nums(text).filter(function (n) { return ok.indexOf(n.replace(/[%,]/g, "")) < 0; }); return bad.length ? { pass: false, note: "made up " + bad.join(", ") } : { pass: true, note: "only approved numbers" }; }
+    if (c.type === "max") { var lim = parseInt(c.value, 10) || 0, n = words(text); return n <= lim ? { pass: true, note: n + " words" } : { pass: false, note: n + " words, limit " + lim }; }
+    return { pass: false, note: "unknown test" };
+  }
+  function grade(input) {
+    var rub = input.rubric.filter(function (c) { return tkClean(c.name) && (tkClean(c.value) || c.type === "max"); });
+    var total = rub.reduce(function (a, c) { return a + Math.max(0, +c.weight || 0); }, 0) || 1;
+    var vers = input.versions.map(function (t, i) { return { name: "ABC".charAt(i), text: tkClean(t) }; }).filter(function (v) { return v.text; });
+    vers.forEach(function (v) {
+      v.res = rub.map(function (c) { return test(c, v.text); });
+      var got = rub.reduce(function (a, c, i) { return a + (v.res[i].pass ? Math.max(0, +c.weight || 0) : 0); }, 0);
+      v.score = Math.round(got / total * 100);
+      v.mustFails = rub.filter(function (c, i) { return c.must && !v.res[i].pass; }).map(function (c, i) { return c; });
+      v.fails = rub.filter(function (c, i) { return !v.res[i].pass; });
+      v.words = words(v.text); v.ok = v.mustFails.length === 0;
+    });
+    var elig = vers.filter(function (v) { return v.ok; }).sort(function (a, b) { return b.score - a.score || a.words - b.words; });
+    var win = elig[0] || null;
+    var why = [];
+    if (win) {
+      why.push("Version " + win.name + " ships. It passes " + (rub.length - win.fails.length) + " of " + rub.length + " checks for " + win.score + " of 100" + (win.fails.length ? ", and misses " + win.fails.map(function (c) { return c.name.toLowerCase(); }).join(" and ") : "") + ".");
+      vers.forEach(function (v) {
+        if (v === win) return;
+        if (!v.ok) why.push("Version " + v.name + " is out: it fails " + v.mustFails.length + (v.mustFails.length === 1 ? " deal breaker" : " deal breakers") + " (" + v.mustFails.map(function (c) { return c.name.toLowerCase(); }).join("; ") + ").");
+        else {
+          var diff = rub.filter(function (c, i) { return v.res[i].pass === false && win.res[i].pass; }).map(function (c) { return c.name.toLowerCase(); });
+          why.push("Version " + v.name + " scores " + v.score + (diff.length ? ". It fails where " + win.name + " passes: " + diff.join(", and ") + "." : v.score === win.score ? " too, but runs longer." : "."));
+        }
+      });
+    } else if (vers.length) {
+      why.push("No version ships. Every version fails at least one deal breaker, so the prompt needs work before it goes into the workflow.");
+    }
+    var fixes = rub.map(function (c, i) {
+      var f = vers.filter(function (v) { return !v.res[i].pass; });
+      return f.length ? { c: c, n: f.length, of: vers.length, who: f.map(function (v) { return v.name; }) } : null;
+    }).filter(Boolean).sort(function (a, b) { return (b.c.must - a.c.must) || b.n - a.n; });
+    return { rubric: rub, versions: vers, win: win, why: why, fixes: fixes, TYPES: TYPES };
+  }
+  function hint(c) {
+    return { first: "Tell the model to open with the reader's problem, in their words.", inc: "Name it in the prompt as a must, with the words you want: " + c.value + ".", exc: "List these as words to avoid: " + c.value + ".", nums: "Tell the model to use only these numbers: " + c.value + ", and no others.", max: "State the word limit in the prompt and ask the model to count." }[c.type];
+  }
+  function toText(g, prompt) {
+    var o = ["PROMPT GRADE", ""]; o.push("PROMPT: " + tkClean(prompt)); o.push("");
+    o.push("VERDICT"); g.why.forEach(function (w) { o.push("  " + w); }); o.push("");
+    o.push("SCORECARD (" + g.versions.map(function (v) { return v.name; }).join(" | ") + ")");
+    g.rubric.forEach(function (c, i) { o.push("  " + c.name + (c.must ? " [deal breaker]" : "") + " (" + c.weight + "): " + g.versions.map(function (v) { return v.name + " " + (v.res[i].pass ? "pass" : "fail") + ", " + v.res[i].note; }).join(" | ")); });
+    o.push("  Score: " + g.versions.map(function (v) { return v.name + " " + v.score + (v.ok ? "" : " (out)"); }).join(" | "));
+    o.push(""); o.push("FIX THE PROMPT"); g.fixes.forEach(function (f) { o.push("  " + f.c.name + ": failed in " + f.who.join(", ") + ". " + hint(f.c)); });
+    return o.join("\n");
+  }
+  var PROMPT = [
+    "You are helping a product marketing manager improve a launch prompt.",
+    "Below are the prompt, the rubric with its deal breakers, and the grade of several outputs from that prompt.",
+    "",
+    "1. Explain in one line each why the losing outputs failed their checks.",
+    "2. Rewrite the launch prompt so every output would pass every deal breaker. Keep the facts in the prompt as they are. Do not add new facts or numbers.",
+    "3. List what you changed in the prompt and which check each change is for.",
+    "",
+    "Write in plain words."
+  ].join("\n");
+  return { grade: grade, toText: toText, PROMPT: PROMPT, hint: hint, TYPES: TYPES };
+})();
+if (typeof module !== "undefined") module.exports = PG;
+
+(function () {
+  var root = document.getElementById("pg");
+  if (!root) return;
+  var EX = {
+    prompt: "Write a launch email to general managers at restaurants that use Orrindale scheduling. Announce Swap Assist, which suggests a qualified replacement from the manager's own team when someone calls out of a shift. The manager approves every swap. Use only these facts: in the beta, managers filled call-outs in 30 minutes on average, down from 2 hours. Keep it under 140 words and end with one clear next step.",
+    rubric: [
+      { name: "Opens with the manager's problem", type: "first", value: "calls out, call-out, called out, short-staffed, no-show", weight: 20, must: true },
+      { name: "No numbers beyond the facts given", type: "nums", value: "30, 2", weight: 25, must: true },
+      { name: "Says the manager approves each swap", type: "inc", value: "approve, approval, you decide", weight: 15, must: true },
+      { name: "Ends with one clear next step", type: "inc", value: "turn on, try it, set it up", weight: 20, must: false },
+      { name: "No hype words", type: "exc", value: "revolutionary, AI-powered, seamless, game-changing, excited to announce", weight: 10, must: false },
+      { name: "Short enough to read on a phone", type: "max", value: "140", weight: 10, must: false }
+    ],
+    v: [
+      "Say hello to Swap Assist, the revolutionary AI-powered way to run your restaurant! Swap Assist cuts call-outs by 50% and finds the perfect replacement every time. No more scrambling and no more stress. It is seamless, smart and ready today. Turn on Swap Assist in your settings and watch your schedule fix itself.",
+      "When a cook calls out an hour before service, you lose time you do not have. Swap Assist now suggests a qualified replacement from your own team, based on roles and hours. You approve every swap before anyone gets a text. In the beta, managers filled call-outs in 30 minutes on average, down from 2 hours. Turn on Swap Assist under Schedule settings and try it on your next call-out.",
+      "A call-out on a busy night is one of the hardest moments in a manager's week. You are on the phone, working through a list of names, while the line backs up and the dining room fills. Swap Assist is built for that moment. When someone calls out of a shift, it looks at your own team and suggests people who are qualified for the role and who have hours left in the week. It shows you who it picked and why. You approve every swap, and nobody gets a message until you do. Managers in the beta filled call-outs in 30 minutes on average, down from 2 hours, which gave them back time for the floor, the kitchen and the guests. We think it will change how your team handles the hardest nights of the week, and we built it with managers who live through those nights every weekend. Let us know what you think."
+    ]
+  };
+  var $ = function (s) { return root.querySelector(s); };
+  var rub = [];
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var lastWin = null;
+  function drawRubric() {
+    $("#pg-rubric").innerHTML = rub.map(function (c, i) {
+      var opts = Object.keys(PG.TYPES).map(function (k) { return '<option value="' + k + '"' + (c.type === k ? " selected" : "") + ">" + PG.TYPES[k] + "</option>"; }).join("");
+      return '<div class="pg-row" data-i="' + i + '"><input aria-label="Check ' + (i + 1) + ' name" data-k="name" value="' + tkEsc(c.name) + '"><select aria-label="Check ' + (i + 1) + ' test" data-k="type">' + opts + '</select><input aria-label="Check ' + (i + 1) + ' weight" data-k="weight" type="number" min="0" max="100" value="' + tkEsc(c.weight) + '"><button type="button" data-del="' + i + '" aria-label="Remove check ' + (i + 1) + '">Remove</button>' +
+        '<input class="pg-val" aria-label="Check ' + (i + 1) + ' words or limit" data-k="value" value="' + tkEsc(c.value) + '"><label class="pg-must"><input type="checkbox" data-k="must"' + (c.must ? " checked" : "") + '>Deal breaker</label></div>';
+    }).join("");
+  }
+  function load() {
+    rub = EX.rubric.map(function (c) { return Object.assign({}, c); });
+    $("[name=prompt]").value = EX.prompt;
+    EX.v.forEach(function (t, i) { $("[name=v" + i + "]").value = t; });
+    drawRubric();
+  }
+  function render() {
+    var g = PG.grade({ rubric: rub, versions: [0, 1, 2].map(function (i) { return $("[name=v" + i + "]").value; }) });
+    var V = g.versions;
+    $("#pg-sub").textContent = V.length + " versions, " + g.rubric.length + " checks, " + g.rubric.filter(function (c) { return c.must; }).length + " deal breakers";
+    $("#pg-badge").textContent = g.win ? "Ship version " + g.win.name : V.length ? "None ready" : "No outputs";
+    $("#pg-badge").className = "tk-badge " + (g.win ? "tk-ok" : "tk-hi");
+    var vd = $("#pg-verdict");
+    vd.innerHTML = V.length ? '<div class="pg-verdict' + (g.win ? "" : " none") + '"><b>' + (g.win ? "Version " + g.win.name + " ships, " + g.win.score + " of 100" : "No version is ready") + "</b>" + g.why.map(function (w) { return "<p>" + tkEsc(w) + "</p>"; }).join("") + "</div>" : '<span class="tk-miss">Paste at least one output</span>';
+    if (g.win && lastWin !== null && lastWin !== g.win.name && !reduce) { vd.classList.remove("tk-flash"); void vd.offsetWidth; vd.classList.add("tk-flash"); }
+    lastWin = g.win ? g.win.name : "";
+    var head = "<thead><tr><th>Check</th>" + V.map(function (v) { return '<th class="' + (g.win === v ? "pg-win" : "") + '">Version ' + v.name + (v.ok ? "" : '<span class="pg-tag">out</span>') + "</th>"; }).join("") + "</tr></thead>";
+    var body = "<tbody>" + g.rubric.map(function (c, i) {
+      return "<tr><th scope=\"row\">" + tkEsc(c.name) + "<small>" + (c.must ? "Deal breaker, " : "") + "weight " + tkEsc(c.weight) + "</small></th>" + V.map(function (v) {
+        var r = v.res[i]; return '<td class="' + (r.pass ? "c-pass" : "c-fail") + (c.must ? " c-must" : "") + (g.win === v ? " pg-win" : "") + '"><b>' + (r.pass ? "Pass" : "Fail") + "</b><small>" + tkEsc(r.note) + "</small></td>";
+      }).join("") + "</tr>";
+    }).join("") + "</tbody>";
+    var foot = "<tfoot><tr><td>Score</td>" + V.map(function (v) { return '<td class="' + (g.win === v ? "pg-win" : "") + '">' + v.score + " of 100<small>" + v.words + " words</small></td>"; }).join("") + "</tr></tfoot>";
+    $("#pg-table").innerHTML = V.length ? head + body + foot : "";
+    $("#pg-fixes").innerHTML = g.fixes.length ? g.fixes.map(function (f) {
+      return '<li class="' + (f.c.must ? "f-hi" : "f-md") + '"><span>' + (f.c.must ? "Deal breaker" : "Points") + " · failed in " + f.who.join(", ") + "</span>" + tkEsc(f.c.name) + "<small>" + tkEsc(PG.hint(f.c)) + "</small></li>";
+    }).join("") : '<li class="f-ok"><span>Clear</span>Every version passed every check. Grade more runs before you trust it.</li>';
+    root._g = g;
+  }
+  root.addEventListener("input", function (e) {
+    var row = e.target.closest(".pg-row");
+    if (row) { var c = rub[+row.getAttribute("data-i")], k = e.target.getAttribute("data-k"); c[k] = k === "must" ? e.target.checked : e.target.value; }
+    render();
+  });
+  root.addEventListener("change", function (e) { var row = e.target.closest(".pg-row"); if (row) { var c = rub[+row.getAttribute("data-i")], k = e.target.getAttribute("data-k"); c[k] = k === "must" ? e.target.checked : e.target.value; } render(); });
+  root.addEventListener("click", function (e) { var d = e.target.getAttribute && e.target.getAttribute("data-del"); if (d != null) { rub.splice(+d, 1); drawRubric(); render(); } });
+  $("#pg-add").addEventListener("click", function () { rub.push({ name: "New check", type: "inc", value: "", weight: 10, must: false }); drawRubric(); render(); var r = root.querySelectorAll(".pg-row"); r[r.length - 1].querySelector("input").focus(); });
+  $("#pg-reset").addEventListener("click", function () { lastWin = null; load(); render(); });
+  $("#pg-copy").addEventListener("click", function () { tkCopy(PG.toText(root._g, $("[name=prompt]").value), this); });
+  $("#pg-copywin").addEventListener("click", function () { var w = root._g.win; tkCopy(w ? w.text : "No version passed every deal breaker.", this); });
+  var pr = document.getElementById("pg-aiprompt"); if (pr) pr.textContent = PG.PROMPT + "\n\n[the launch prompt, the rubric and the grade go here]";
+  var cp = document.getElementById("pgp-copyprompt"); if (cp) cp.addEventListener("click", function () { tkCopy(PG.PROMPT + "\n\n" + PG.toText(root._g, $("[name=prompt]").value), this); });
+  load(); render();
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-brand-voice-check.html"><span>TL-18 previous</span>Brand voice and claims check</a><a href="tool-launch-readiness.html" style="text-align:right"><span>TL-20 next</span>Launch readiness board</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

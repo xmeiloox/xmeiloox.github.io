@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch readiness board | Mei Loo</title>
+<meta name="description" content="A go or no-go board by team, with owners, blockers and a readiness score counted in weeks before launch.">
+<meta name="claude:search" content="A go or no-go board by team, with owners, blockers and a readiness score counted in weeks before launch.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#lr{--t-sig:var(--sig,#2446b5);--t-soft:var(--sig-soft,#dfe5f6);--t-ink:var(--ink,#14181a);--t-mute:var(--mute,#566065);--t-line:var(--line,#b4bbbd);--t-plate:var(--plate,#eef1f4);--t-bg:var(--bg,#ffffff);--t-mono:var(--mono,"IBM Plex Mono",monospace);--t-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--t-red:#b3261e;--t-amb:#8a5a00;--t-grn:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);margin:18px 0 10px}
+#lr.tk-stack{grid-template-columns:minmax(0,1fr)}
+#lr *{box-sizing:border-box}
+#lr .tk-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--t-line);background:var(--t-plate);font:500 12.5px var(--t-mono);color:var(--t-mute)}
+#lr .tk-cap b{color:var(--t-sig);font-weight:500}
+#lr .tk-in{padding:16px;border-right:1px solid var(--t-line);background:var(--t-plate);min-width:0}
+#lr.tk-stack .tk-in{border-right:0;border-bottom:1px solid var(--t-line)}
+#lr fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+#lr legend,#lr .tk-lab{display:block;font:600 14px var(--t-cond);margin:0 0 6px;padding:0}
+#lr .tk-hint{display:block;font-size:12.5px;color:var(--t-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#lr .tk-f{margin:0 0 12px;min-width:0}
+#lr input,#lr textarea,#lr select{font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--t-line);background:var(--t-bg);color:var(--t-ink);border-radius:0;max-width:100%}
+#lr .tk-f input,#lr .tk-f textarea,#lr .tk-f select{width:100%}
+#lr textarea{min-height:62px;resize:vertical}
+#lr input:focus,#lr textarea:focus,#lr select:focus{outline:2px solid var(--t-sig);outline-offset:-1px;border-color:var(--t-sig)}
+#lr input[type=checkbox]{accent-color:var(--t-sig);width:auto;margin:0 6px 0 0}
+#lr .tk-chk{display:flex;align-items:center;font-size:13.5px;margin:0 0 6px;cursor:pointer}
+#lr .tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#lr button{font:600 14px var(--t-cond);padding:8px 14px;min-height:40px;border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);cursor:pointer;transition:transform .2s,background .2s}
+#lr button.tk-pri{background:var(--t-sig);border-color:var(--t-sig);color:#fff}
+#lr button.tk-sm{min-height:32px;padding:4px 10px;font-size:13px}
+#lr button:hover{transform:translateY(-2px)}
+#lr .tk-out{padding:18px 20px 22px;min-width:0}
+#lr .tk-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--t-ink);padding-bottom:10px;margin-bottom:12px}
+#lr .tk-tb h3{margin:0;font:600 22px/1.15 var(--t-cond)}
+#lr .tk-tb small{display:block;font:500 12px var(--t-mono);color:var(--t-sig);letter-spacing:.04em;margin-bottom:4px}
+#lr .tk-sub{font-size:13px;color:var(--t-mute)}
+#lr .tk-badge{align-self:start;font:500 12.5px var(--t-mono);padding:3px 8px;border:1px solid var(--t-line);white-space:nowrap}
+#lr .tk-hi{border-color:var(--t-red);color:var(--t-red)}
+#lr .tk-md{border-color:var(--t-amb);color:var(--t-amb)}
+#lr .tk-ok{border-color:var(--t-grn);color:var(--t-grn)}
+#lr .tk-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+#lr .tk-meta span{font:500 12px var(--t-mono);border:1px solid var(--t-line);padding:2px 7px}
+#lr .tk-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--t-line);padding:10px 0;font-size:14.5px}
+#lr .tk-sec>h4{margin:0;font:600 13px/1.3 var(--t-cond);text-transform:uppercase;letter-spacing:.03em}
+#lr .tk-sec>h4 span{display:block;font:500 11.5px var(--t-mono);color:var(--t-sig);letter-spacing:0;text-transform:none}
+#lr .tk-sec p{margin:0 0 6px}
+#lr .tk-flags{list-style:none;margin:0;padding:0}
+#lr .tk-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--t-sig);background:var(--t-plate)}
+#lr .tk-flags li.f-hi{border-left-color:var(--t-red)}
+#lr .tk-flags li.f-md{border-left-color:var(--t-amb)}
+#lr .tk-flags li.f-ok{border-left-color:var(--t-grn)}
+#lr .tk-flags li>span{display:inline-block;font:500 11.5px var(--t-mono);margin-right:8px;color:var(--t-mute)}
+#lr .tk-flags li.f-hi>span{color:var(--t-red)}
+#lr .tk-flags li.f-md>span{color:var(--t-amb)}
+#lr .tk-flags li small{display:block;color:var(--t-mute);font-size:12.5px;margin-top:2px}
+#lr .tk-pre{margin:0;white-space:pre-wrap;font:14px/1.55 inherit;font-family:inherit;border:1px solid var(--t-line);padding:10px 12px;background:var(--t-bg)}
+#lr .tk-miss{font:500 12px var(--t-mono);color:var(--t-red);border:1px dashed var(--t-red);padding:1px 6px}
+#lr .tk-flash{animation:tkflash 1.1s ease}
+@keyframes tkflash{0%{background:var(--t-soft);transform:translateY(-3px)}100%{background:transparent;transform:none}}
+@media(max-width:880px){#lr{grid-template-columns:minmax(0,1fr)}#lr .tk-in{border-right:0;border-bottom:1px solid var(--t-line)}#lr .tk-sec{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:reduce){#lr .tk-flash{animation:none}#lr button:hover{transform:none}#lr button{transition:none}}
+.lrp-tb h1{margin:6px 0 10px}
+.lrp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.lrp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.lrp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.lrp-svg{max-width:760px;width:100%;height:auto;margin:10px 0 0}
+.lrp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.lrp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.lrp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.lrp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.lrp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+
+#lr .lr-teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+#lr .lr-t{border:1px solid var(--t-line);background:var(--t-bg);padding:8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}
+#lr .lr-t input,#lr .lr-t select{width:100%;font-size:13.5px;padding:6px 7px}
+#lr .lr-t .w2{grid-column:1/-1}
+#lr .lr-t .lr-nums{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--t-mute)}
+#lr .lr-t .lr-nums input{width:58px}
+#lr .lr-t .tk-chk{margin:0;font-size:12.5px}
+#lr .lr-foot{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#lr .lr-foot .tk-chk{white-space:nowrap}
+#lr .lr-t button{min-height:30px;padding:3px 8px;font-size:12.5px;justify-self:end}
+#lr .lr-top{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:end;margin:0 0 12px}
+#lr .lr-top .tk-f{margin:0}
+#lr .lr-sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:0 0 12px}
+#lr .lr-sum div{border:1px solid var(--t-line);padding:8px 10px}
+#lr .lr-sum b{display:block;font:600 28px/1.05 var(--t-cond);color:var(--t-sig)}
+#lr .lr-sum span{font:500 11.5px var(--t-mono);color:var(--t-mute)}
+#lr .lr-call{border:1px solid var(--t-ink);border-left:6px solid var(--t-grn);padding:10px 14px;margin:0 0 12px}
+#lr .lr-call.amb{border-left-color:var(--t-amb)}
+#lr .lr-call.red{border-left-color:var(--t-red)}
+#lr .lr-call b{font:600 22px/1.2 var(--t-cond)}
+#lr .lr-call p{margin:4px 0 0;font-size:14px}
+#lr .lr-board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#lr .lr-col h5{margin:0 0 6px;font:600 13px var(--t-cond);text-transform:uppercase;letter-spacing:.03em;display:flex;justify-content:space-between;border-bottom:2px solid var(--t-ink);padding-bottom:4px}
+#lr .lr-col.red h5{border-color:var(--t-red);color:var(--t-red)}
+#lr .lr-col.amb h5{border-color:var(--t-amb);color:var(--t-amb)}
+#lr .lr-col.grn h5{border-color:var(--t-grn);color:var(--t-grn)}
+#lr .lr-card{border:1px solid var(--t-line);border-left:4px solid var(--t-grn);padding:7px 9px;margin:0 0 6px;font-size:13px;background:var(--t-bg);transition:transform .2s}
+#lr .lr-card:hover{transform:translateY(-2px)}
+#lr .red .lr-card{border-left-color:var(--t-red)}
+#lr .amb .lr-card{border-left-color:var(--t-amb)}
+#lr .lr-card b{font:600 14px/1.2 var(--t-cond);display:flex;justify-content:space-between;gap:6px}
+#lr .lr-card b i{font:500 11px var(--t-mono);font-style:normal;color:var(--t-mute);white-space:nowrap}
+#lr .lr-card small{display:block;color:var(--t-mute);font-size:12px}
+#lr .lr-card p{margin:4px 0 0!important;font-size:12.5px}
+#lr .lr-meter{height:5px;background:var(--t-line);margin:6px 0 2px;position:relative}
+#lr .lr-meter i{position:absolute;left:0;top:0;bottom:0;background:var(--t-sig);transition:width .5s ease}
+#lr .lr-meter u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--t-ink)}
+@media(max-width:700px){#lr .lr-board{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){#lr .lr-meter i,#lr .lr-card{transition:none}#lr .lr-card:hover{transform:none}}
+</style>
+<div class="sh lrp-tb" data-reveal><span class="code">TL-20</span><h1>Launch readiness board</h1>
+<p>Every launch ends in a go or no-go call, and I run it. This board puts every team on one screen with its owner, its progress and its blockers. It scores readiness against where each team should be at this point, counted in weeks before launch. It also makes the call the way I would: a blocked team that the launch cannot ship without means no-go, whatever the average says.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-20 · HOW THE CALL GETS MADE</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Teams report in</b><small>Items done, status and blockers, each with an owner</small></div>
+<div class="st" data-step><b>The board scores it</b><small>Progress against where each team should be by now</small></div>
+<div class="st" data-step><b>Blockers rise to the top</b><small>Critical teams first, each with an owner</small></div>
+<div class="st human" data-step="approve"><b>I run the go or no-go</b><small>The product lead and I make the call</small><span class="wait">waits for my yes</span></div>
+<div class="st" data-step><b>The note goes out</b><small>Decision, blockers and owners to leadership</small></div>
+</div>
+<p class="flowcap">The board recommends. The call is ours to make in the room.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-20.1</span><h2>What it does for a PMM</h2></div>
+<div class="lrp-cols" data-reveal>
+<p><b>One view for every team.</b> Product, Engineering, Legal, billing, enablement, support and marketing each get one card with an owner by role, items done and a status. Nobody has to ask in a meeting where things stand.</p>
+<p><b>Progress is judged against the clock.</b> Half the items done is fine at T minus 6 weeks and a problem at T minus 1. Each card shows a marker for where the team should be by now.</p>
+<p><b>Critical teams can stop the launch.</b> I mark the teams the launch cannot ship without. If one of them is blocked, the board says no-go and names the blocker and its owner.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-20.2</span><h2>Try it</h2><p>The example is a made-up billing software company, Pellbrook, two weeks out from launching usage-based billing for meeting rooms. Change a status, clear a blocker or move the launch closer, and the board makes the call again.</p></div>
+
+<div id="lr" class="tk-stack" data-reveal>
+<div class="tk-cap"><span>TL-20 · LAUNCH READINESS BOARD</span><b>sample launch, made-up company</b></div>
+<form class="tk-in" onsubmit="return false" aria-label="Launch and team status">
+<div class="lr-top">
+<div class="tk-f"><label class="tk-lab" for="lr-name">Launch</label><input id="lr-name" name="name" style="width:min(360px,100%)"></div>
+<div class="tk-f"><label class="tk-lab" for="lr-weeks">Weeks to launch</label><select id="lr-weeks" name="weeks" style="width:170px"></select></div>
+</div>
+<fieldset><legend>Teams<span class="tk-hint">Items done out of items planned, a status, and the blocker in one line if there is one.</span></legend>
+<div class="lr-teams" id="lr-teams"></div>
+<div class="tk-btns"><button type="button" class="tk-sm" id="lr-add">Add a team</button><button type="button" class="tk-sm" id="lr-reset">Load the example</button></div>
+</fieldset>
+</form>
+<div class="tk-out" aria-live="polite">
+<div class="tk-tb"><div><small>GO OR NO-GO BOARD</small><h3 id="lr-title"></h3><span class="tk-sub" id="lr-sub"></span></div><span id="lr-badge" class="tk-badge"></span></div>
+<div id="lr-call"></div>
+<div class="lr-sum" id="lr-sum"></div>
+<div class="lr-board" id="lr-board"></div>
+<div class="tk-sec" style="margin-top:10px"><h4><span>01</span>To close before the call</h4><ul class="tk-flags" id="lr-block"></ul></div>
+<div class="tk-btns"><button type="button" class="tk-pri" id="lr-copy">Copy the board</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-20.3</span><h2>Where each team should be</h2><p>The board expects about 12 points of progress for every week that passes. At T minus 6 weeks a team should be near a third done, at T minus 2 near three quarters, and at launch day fully done. A team more than 15 points behind that line turns amber, even if it says it is on track.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag lrp-svg" data-draw viewBox="0 0 760 250" role="img" aria-label="Expected progress rises in a straight line from 4 percent at T minus 8 weeks to 100 percent at launch day. Below the line by more than 15 points is amber.">
+<line x1="60" y1="210" x2="740" y2="210" style="stroke:var(--ink,#14181a);stroke-width:1.5"/>
+<line x1="60" y1="20" x2="60" y2="210" style="stroke:var(--ink,#14181a);stroke-width:1.5"/>
+<polyline points="60,202 145,179 230,156 315,134 400,111 485,88 570,65 655,43 740,20" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:3"/>
+<polyline points="60,210 145,207 230,185 315,162 400,140 485,117 570,94 655,71 740,49" style="fill:none;stroke:#8a5a00;stroke-width:1.5;stroke-dasharray:5 5"/>
+<text class="fade" x="40" y="24" style="text-anchor:end">100</text><text class="fade" x="40" y="214" style="text-anchor:end">0</text>
+<text class="fade" x="60" y="232">T-8</text><text class="fade" x="230" y="232">T-6</text><text class="fade" x="400" y="232">T-4</text><text class="fade" x="570" y="232">T-2</text><text class="fade" x="728" y="232">T</text>
+<text class="fade" x="260" y="95" style="fill:var(--sig,#2446b5)">where a team should be</text>
+<text class="fade" x="560" y="128" style="fill:#8a5a00">amber below this line</text>
+</svg>
+<p class="flowcap">Percent of planned items done, by weeks before launch.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-20.4</span><h2>Where I approve</h2></div>
+<div class="lrp-cols" data-reveal>
+<p><b>The call is a decision, not a score.</b> The board recommends go, go with conditions or no-go. The product lead and I make the call in the room, and I write down why.</p>
+<p><b>I decide what is critical.</b> Which teams can stop a launch changes by launch. A pricing change makes billing and Legal critical. A feature in beta may not need support macros yet.</p>
+<p><b>Conditions get owners.</b> A go with conditions only counts if each open item has an owner and a point it must close by, counted in weeks or days before launch.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-20.5</span><h2>Where AI helps</h2><p>After the call, I copy the board with the prompt below into Claude, ChatGPT, Gemini or Grok. It drafts the go or no-go note for leadership. The note gives the decision, the blockers with owners, what has to close and when, and the plan if it does not. I edit the note before it goes out, because the reasons for a call are mine to explain.</p></div>
+<div class="lrp-prompt" data-reveal><div class="lrp-ph"><span>THE PROMPT</span><button type="button" id="lrp-copyprompt">Copy the prompt with this board</button></div><pre id="lr-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-20.6</span><h2>Where it breaks</h2></div>
+<div class="lrp-cols" data-reveal>
+<p><b>It trusts what teams report.</b> A team that marks itself on track with half its items done looks better than it is. The expected-progress marker catches some of that, and a direct question catches the rest.</p>
+<p><b>Items are not equal.</b> Ten small tasks done and one big one open reads as nearly ready. I ask each team to name its riskiest open item, not only the count.</p>
+<p><b>The straight line is a rule of thumb.</b> Some teams finish late by design. Legal reviews final copy, and support writes macros once the product is frozen. I adjust the critical list for that.</p>
+</div>
+
+<script>
+
+function tkCopy(txt, btn) {
+  var o = btn.getAttribute("data-label") || btn.textContent; btn.setAttribute("data-label", o);
+  var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+  var fallback = function () {
+    var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+}
+function tkEsc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function tkClean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+function tkLines(s) { return String(s || "").split(/\n/).map(tkClean).filter(Boolean); }
+var LR = (function () {
+  var STATUS = { ready: "Ready", on: "On track", risk: "At risk", blocked: "Blocked" };
+  var FACTOR = { ready: 1, on: 1, risk: 0.75, blocked: 0.4 };
+  function expected(w) { return Math.max(0, Math.min(100, 100 - w * 12)); }
+  function score(input) {
+    var w = Math.max(0, parseInt(input.weeks, 10) || 0), exp = expected(w);
+    var teams = input.teams.filter(function (t) { return tkClean(t.team); }).map(function (t) {
+      var tot = Math.max(0, parseInt(t.total, 10) || 0), done = Math.min(tot, Math.max(0, parseInt(t.done, 10) || 0));
+      var pct = tot ? Math.round(done / tot * 100) : 0;
+      var st = STATUS[t.status] ? t.status : "on";
+      var r = exp === 0 ? 1 : Math.min(1, pct / exp);
+      var behind = pct < exp - 15;
+      var light = st === "blocked" ? "red" : (st === "risk" || behind) ? "amb" : "grn";
+      return { team: tkClean(t.team), owner: tkClean(t.owner) || "No owner", done: done, total: tot, pct: pct, status: st, critical: !!t.critical, blocker: tkClean(t.blocker), behind: behind, light: light, s: r * FACTOR[st] * 100, noOwner: !tkClean(t.owner) };
+    });
+    var wsum = teams.reduce(function (a, t) { return a + (t.critical ? 2 : 1); }, 0) || 1;
+    var ready = Math.round(teams.reduce(function (a, t) { return a + t.s * (t.critical ? 2 : 1); }, 0) / wsum);
+    var done = teams.reduce(function (a, t) { return a + t.done; }, 0), total = teams.reduce(function (a, t) { return a + t.total; }, 0);
+    var critRed = teams.filter(function (t) { return t.critical && t.light === "red"; });
+    var anyAmb = teams.filter(function (t) { return t.light !== "grn"; });
+    var call, cls, why;
+    if (!teams.length) { call = "No teams yet"; cls = "amb"; why = "Add the teams on this launch."; }
+    else if (critRed.length) { call = "No-go"; cls = "red"; why = critRed.length + (critRed.length === 1 ? " critical team is" : " critical teams are") + " blocked: " + critRed.map(function (t) { return t.team; }).join(", ") + ". The launch cannot ship until " + (critRed.length === 1 ? "it clears" : "they clear") + ", whatever the average says."; }
+    else if (anyAmb.length || ready < 80) { call = "Go with conditions"; cls = "amb"; why = anyAmb.length + (anyAmb.length === 1 ? " team needs" : " teams need") + " an owner and a close-by point before launch day: " + anyAmb.map(function (t) { return t.team; }).join(", ") + "."; }
+    else { call = "Go"; cls = "grn"; why = "Every team is ready or on track and no critical team is blocked."; }
+    var items = teams.filter(function (t) { return t.light !== "grn" || t.blocker || t.noOwner; }).sort(function (a, b) {
+      var o = { red: 0, amb: 1, grn: 2 }; return (b.critical - a.critical) || o[a.light] - o[b.light];
+    });
+    return { weeks: w, expected: exp, teams: teams, readiness: teams.length ? ready : 0, done: done, total: total, call: call, cls: cls, why: why, items: items, critRed: critRed };
+  }
+  function tLabel(w) { return w === 0 ? "launch day" : "T minus " + w + (w === 1 ? " week" : " weeks"); }
+  function toText(b, name) {
+    var o = ["GO OR NO-GO BOARD: " + (tkClean(name) || "Launch").toUpperCase(), "At " + tLabel(b.weeks) + " | Readiness " + b.readiness + " of 100 | " + b.done + " of " + b.total + " items done | Expected by now: " + b.expected + "%", ""];
+    o.push("CALL: " + b.call); o.push(b.why); o.push("");
+    o.push("TEAMS");
+    b.teams.forEach(function (t) { o.push("  " + t.team + (t.critical ? " (critical)" : "") + ": " + STATUS[t.status] + ", " + t.done + " of " + t.total + " done (" + t.pct + "%)" + (t.behind ? ", behind" : "") + " | Owner: " + t.owner + (t.blocker ? " | Blocker: " + t.blocker : "")); });
+    o.push(""); o.push("TO CLOSE BEFORE THE CALL");
+    if (!b.items.length) o.push("  Nothing open.");
+    b.items.forEach(function (t) { o.push("  [" + (t.light === "red" ? "Blocked" : t.light === "amb" ? "Watch" : "Check") + "] " + t.team + ": " + (t.blocker || (t.behind ? "behind where it should be by now" : t.noOwner ? "no owner named" : "open items")) + " (" + t.owner + ")"); });
+    return o.join("\n");
+  }
+  var PROMPT = [
+    "You are helping a product marketing manager write the go or no-go note for a launch.",
+    "Below is the readiness board. Use only what is on it. Do not invent teams, owners, dates or reasons.",
+    "",
+    "Write a note to leadership, under 200 words:",
+    "1. The call in the first line: go, go with conditions, or no-go.",
+    "2. Why, in two sentences.",
+    "3. Each blocker or open item with its owner and when it must close, counted in weeks or days before launch.",
+    "4. What happens if a blocker does not clear: who decides and by when.",
+    "",
+    "Write in plain words. No hype."
+  ].join("\n");
+  return { score: score, toText: toText, PROMPT: PROMPT, STATUS: STATUS, expected: expected, tLabel: tLabel };
+})();
+if (typeof module !== "undefined") module.exports = LR;
+
+(function () {
+  var root = document.getElementById("lr");
+  if (!root) return;
+  var EX = {
+    name: "Pellbrook usage-based billing for meeting rooms (made-up)", weeks: 2,
+    teams: [
+      { team: "Legal", owner: "Product counsel", done: 2, total: 4, status: "blocked", critical: true, blocker: "Overage wording on the terms page waits on legal review" },
+      { team: "Billing and RevOps", owner: "RevOps lead", done: 5, total: 8, status: "risk", critical: true, blocker: "Overage line items not yet tested on a real invoice" },
+      { team: "Product", owner: "Product lead", done: 9, total: 10, status: "on", critical: true, blocker: "" },
+      { team: "Engineering", owner: "Engineering lead", done: 14, total: 16, status: "on", critical: true, blocker: "" },
+      { team: "Support", owner: "Support lead", done: 2, total: 6, status: "on", critical: false, blocker: "Help articles drafted, reply macros not written" },
+      { team: "Sales enablement", owner: "Enablement lead", done: 4, total: 5, status: "on", critical: false, blocker: "" },
+      { team: "PMM messaging", owner: "PMM", done: 6, total: 6, status: "ready", critical: false, blocker: "" },
+      { team: "Customer success", owner: "CS lead", done: 4, total: 5, status: "on", critical: false, blocker: "" },
+      { team: "Lifecycle marketing", owner: "Lifecycle marketer", done: 5, total: 6, status: "on", critical: false, blocker: "" }
+    ]
+  };
+  var $ = function (s) { return root.querySelector(s); };
+  var teams = [], reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches, lastCall = null;
+  var sel = $("#lr-weeks"); for (var w = 8; w >= 0; w--) { var op = document.createElement("option"); op.value = w; op.textContent = w ? "T minus " + w + (w === 1 ? " week" : " weeks") : "Launch day"; sel.appendChild(op); }
+  function drawTeams() {
+    var opts = function (v) { return Object.keys(LR.STATUS).map(function (k) { return '<option value="' + k + '"' + (v === k ? " selected" : "") + ">" + LR.STATUS[k] + "</option>"; }).join(""); };
+    $("#lr-teams").innerHTML = teams.map(function (t, i) {
+      var n = tkEsc(t.team || "team " + (i + 1));
+      return '<div class="lr-t" data-i="' + i + '"><input class="w2" aria-label="Team name" data-k="team" value="' + tkEsc(t.team) + '"><input class="w2" aria-label="Owner for ' + n + '" placeholder="Owner, by role" data-k="owner" value="' + tkEsc(t.owner) + '">' +
+        '<span class="lr-nums"><input type="number" min="0" aria-label="Items done for ' + n + '" data-k="done" value="' + tkEsc(t.done) + '">of<input type="number" min="0" aria-label="Items planned for ' + n + '" data-k="total" value="' + tkEsc(t.total) + '"></span>' +
+        '<select aria-label="Status for ' + n + '" data-k="status">' + opts(t.status) + "</select>" +
+        '<input class="w2" aria-label="Blocker for ' + n + '" placeholder="Blocker, if any" data-k="blocker" value="' + tkEsc(t.blocker) + '">' +
+        '<div class="w2 lr-foot"><label class="tk-chk"><input type="checkbox" data-k="critical"' + (t.critical ? " checked" : "") + ">Launch needs this team</label><button type=\"button\" data-del=\"" + i + '" aria-label="Remove ' + n + '">Remove</button></div></div>';
+    }).join("");
+  }
+  function load() { $("[name=name]").value = EX.name; sel.value = EX.weeks; teams = EX.teams.map(function (t) { return Object.assign({}, t); }); drawTeams(); }
+  function render() {
+    var b = LR.score({ weeks: sel.value, teams: teams });
+    $("#lr-title").textContent = tkClean($("[name=name]").value) || "Untitled launch";
+    $("#lr-sub").textContent = "Call at " + LR.tLabel(b.weeks) + ", " + b.teams.length + " teams, " + b.teams.filter(function (t) { return t.critical; }).length + " the launch needs";
+    $("#lr-badge").textContent = b.call; $("#lr-badge").className = "tk-badge " + (b.cls === "red" ? "tk-hi" : b.cls === "amb" ? "tk-md" : "tk-ok");
+    var c = $("#lr-call"); c.innerHTML = '<div class="lr-call ' + b.cls + '"><b>' + tkEsc(b.call) + "</b><p>" + tkEsc(b.why) + "</p></div>";
+    if (lastCall !== null && lastCall !== b.call && !reduce) { c.classList.remove("tk-flash"); void c.offsetWidth; c.classList.add("tk-flash"); }
+    lastCall = b.call;
+    $("#lr-sum").innerHTML = "<div><b>" + b.readiness + "</b><span>readiness, of 100</span></div><div><b>" + b.done + " of " + b.total + "</b><span>items done</span></div><div><b>" + b.expected + "%</b><span>expected by now</span></div><div><b>" + b.items.length + "</b><span>to close</span></div>";
+    var cols = [["red", "Blocked"], ["amb", "Watch"], ["grn", "Ready or on track"]];
+    $("#lr-board").innerHTML = cols.map(function (col) {
+      var list = b.teams.filter(function (t) { return t.light === col[0]; }).sort(function (x, y) { return y.critical - x.critical; });
+      return '<div class="lr-col ' + col[0] + '"><h5><span>' + col[1] + "</span><span>" + list.length + "</span></h5>" + (list.length ? list.map(function (t) {
+        return '<div class="lr-card"><b>' + tkEsc(t.team) + "<i>" + (t.critical ? "NEEDED · " : "") + LR.STATUS[t.status].toUpperCase() + "</i></b><small>" + tkEsc(t.owner) + " · " + t.done + " of " + t.total + " done" + (t.behind ? ", behind" : "") + '</small><div class="lr-meter" aria-hidden="true"><i style="width:' + t.pct + '%"></i><u style="left:calc(' + b.expected + '% - 1px)"></u></div>' + (t.blocker ? "<p>" + tkEsc(t.blocker) + "</p>" : "") + "</div>";
+      }).join("") : '<p class="tk-sub">None</p>') + "</div>";
+    }).join("");
+    $("#lr-block").innerHTML = b.items.length ? b.items.map(function (t) {
+      return '<li class="' + (t.light === "red" ? "f-hi" : "f-md") + '"><span>' + (t.light === "red" ? "Blocked" : "Watch") + (t.critical ? " · needed" : "") + "</span>" + tkEsc(t.team) + ": " + tkEsc(t.blocker || (t.behind ? "behind where it should be by now" : t.noOwner ? "no owner named" : "open items")) + "<small>Owner: " + tkEsc(t.owner) + " · " + t.pct + "% done, " + b.expected + "% expected</small></li>";
+    }).join("") : '<li class="f-ok"><span>Clear</span>Nothing open. Run the call.</li>';
+    root._b = b;
+  }
+  function set(e) { var card = e.target.closest(".lr-t"); if (!card) return; var t = teams[+card.getAttribute("data-i")], k = e.target.getAttribute("data-k"); if (k) t[k] = k === "critical" ? e.target.checked : e.target.value; }
+  root.addEventListener("input", function (e) { set(e); render(); });
+  root.addEventListener("change", function (e) { set(e); render(); });
+  root.addEventListener("click", function (e) { var d = e.target.getAttribute && e.target.getAttribute("data-del"); if (d != null) { teams.splice(+d, 1); drawTeams(); render(); } });
+  $("#lr-add").addEventListener("click", function () { teams.push({ team: "New team", owner: "", done: 0, total: 4, status: "on", critical: false, blocker: "" }); drawTeams(); render(); var r = root.querySelectorAll(".lr-t"); r[r.length - 1].querySelector("input").select(); });
+  $("#lr-reset").addEventListener("click", function () { lastCall = null; load(); render(); });
+  $("#lr-copy").addEventListener("click", function () { tkCopy(LR.toText(root._b, $("[name=name]").value), this); });
+  var pr = document.getElementById("lr-prompt"); if (pr) pr.textContent = LR.PROMPT + "\n\n[the copied board goes here]";
+  var cp = document.getElementById("lrp-copyprompt"); if (cp) cp.addEventListener("click", function () { tkCopy(LR.PROMPT + "\n\n" + LR.toText(root._b, $("[name=name]").value), this); });
+  load(); render();
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-prompt-grader.html"><span>TL-19 previous</span>Launch prompt grader</a><a href="tool-objection-handler.html" style="text-align:right"><span>TL-21 next</span>Objection handler</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

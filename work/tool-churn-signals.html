@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Churn signals | Mei Loo</title>
+<meta name="description" content="Scores made-up accounts on the churn signals I set and routes each one at risk to a save play with an owner.">
+<meta name="claude:search" content="Scores made-up accounts on the churn signals I set and routes each one at risk to a save play with an owner.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#cs{--k-sig:var(--sig,#2446b5);--k-soft:var(--sig-soft,#dfe5f6);--k-ink:var(--ink,#14181a);--k-mute:var(--mute,#566065);--k-line:var(--line,#b4bbbd);--k-plate:var(--plate,#eef1f4);--k-bg:var(--bg,#ffffff);--k-mono:var(--mono,"IBM Plex Mono",monospace);--k-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--k-bad:#b3261e;--k-ok:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);margin:18px 0 10px}
+#cs *{box-sizing:border-box}
+#cs .k-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--k-line);background:var(--k-plate);font:500 12.5px var(--k-mono);color:var(--k-mute)}
+#cs .k-cap b{color:var(--k-sig);font-weight:500}
+#cs .k-in{padding:16px;border-right:1px solid var(--k-line);background:var(--k-plate);min-width:0}
+#cs .k-lab,#cs legend{display:block;font:600 14px var(--k-cond);margin:0 0 6px;padding:0}
+#cs fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+#cs .k-hint{display:block;font-size:12.5px;color:var(--k-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#cs .k-f{margin:0 0 12px}
+#cs input,#cs textarea,#cs select{width:100%;font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--k-line);background:var(--k-bg);color:var(--k-ink);min-width:0}
+#cs input[type=checkbox]{width:auto;accent-color:var(--k-sig)}
+#cs textarea{min-height:130px;resize:vertical}
+#cs input:focus,#cs textarea:focus,#cs select:focus{outline:2px solid var(--k-sig);outline-offset:-1px;border-color:var(--k-sig)}
+#cs .k-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+#cs .k-seg{display:flex;flex-wrap:wrap;gap:6px}
+#cs .k-seg label{position:relative;cursor:pointer}
+#cs .k-seg input{position:absolute;opacity:0;width:1px;height:1px}
+#cs .k-seg span{display:inline-block;padding:6px 10px;min-height:34px;border:1px solid var(--k-line);background:var(--k-bg);font-size:13.5px;transition:background .2s,color .2s,border-color .2s}
+#cs .k-seg input:checked+span{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#cs .k-seg input:focus-visible+span{outline:2px solid var(--k-sig);outline-offset:2px}
+#cs .k-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#cs button{font:600 14px var(--k-cond);padding:8px 14px;min-height:40px;border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);cursor:pointer;transition:transform .2s,background .2s}
+#cs button.k-pri{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#cs button:hover{transform:translateY(-2px)}
+#cs .k-out{padding:18px 20px 22px;min-width:0}
+#cs .k-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--k-ink);padding-bottom:10px;margin-bottom:12px}
+#cs .k-tb h3{margin:0;font:600 22px/1.15 var(--k-cond)}
+#cs .k-tb small{display:block;font:500 12px var(--k-mono);color:var(--k-sig);letter-spacing:.04em;margin-bottom:4px}
+#cs .k-sub{font-size:13px;color:var(--k-mute)}
+#cs .k-badge{align-self:start;font:500 12.5px var(--k-mono);padding:3px 8px;border:1px solid var(--k-line);white-space:nowrap}
+#cs .k-badge.k-hi{border-color:var(--k-bad);color:var(--k-bad)}
+#cs .k-badge.k-md{border-color:var(--k-sig);color:var(--k-sig)}
+#cs .k-badge.k-ok{border-color:var(--k-ok);color:var(--k-ok)}
+#cs .k-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--k-line);padding:10px 0;font-size:14.5px}
+#cs .k-sec>h4{margin:0;font:600 13px/1.3 var(--k-cond);text-transform:uppercase;letter-spacing:.03em}
+#cs .k-sec>h4 span{display:block;font:500 11.5px var(--k-mono);color:var(--k-sig);letter-spacing:0;text-transform:none}
+#cs .k-sec p{margin:0 0 4px}
+#cs .k-tw{overflow-x:auto;max-width:100%}
+#cs table{border-collapse:collapse;width:100%;font-size:13.5px}
+#cs th,#cs td{border-bottom:1px solid var(--k-line);padding:6px 8px;text-align:left;vertical-align:top}
+#cs th{font:600 12.5px var(--k-cond);text-transform:uppercase;letter-spacing:.03em;color:var(--k-mute)}
+#cs td.k-num,#cs th.k-num{text-align:right;font-family:var(--k-mono);white-space:nowrap}
+#cs td input{padding:4px 6px;text-align:right;font-family:var(--k-mono);min-width:52px}
+#cs .k-flags{list-style:none;margin:0;padding:0}
+#cs .k-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--k-sig);background:var(--k-plate)}
+#cs .k-flags li.k-f-hi{border-left-color:var(--k-bad)}
+#cs .k-flags li.k-f-ok{border-left-color:var(--k-ok)}
+#cs .k-flags li span{display:inline-block;font:500 11.5px var(--k-mono);margin-right:8px;color:var(--k-mute)}
+#cs .k-flags li.k-f-hi span{color:var(--k-bad)}
+#cs .k-chip{display:inline-block;font:500 11.5px var(--k-mono);padding:1px 6px;border:1px solid var(--k-line);margin:0 4px 4px 0;white-space:nowrap}
+#cs .k-chip.k-hi{border-color:var(--k-bad);color:var(--k-bad)}
+#cs .k-chip.k-md{border-color:var(--k-sig);color:var(--k-sig)}
+#cs .k-chip.k-ok{border-color:var(--k-ok);color:var(--k-ok)}
+#cs .k-card{border:1px solid var(--k-line);padding:10px 12px;margin:0 0 8px;font-size:13.5px;transition:transform .2s,border-color .2s}
+#cs .k-card:hover{transform:translateY(-2px);border-color:var(--k-ink)}
+#cs .k-card h5{margin:0 0 4px;font:600 15px/1.25 var(--k-cond);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#cs .k-card p{margin:3px 0 0}
+#cs .k-card.k-l-hi{border-left:4px solid var(--k-bad)}
+#cs .k-card.k-l-md{border-left:4px solid var(--k-sig)}
+#cs .k-card.k-l-ok{border-left:4px solid var(--k-ok)}
+#cs .k-m{color:var(--k-mute)}
+#cs .k-bar{height:6px;background:var(--k-plate);margin:6px 0 2px;position:relative;overflow:hidden}
+#cs .k-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--k-sig);transition:width .5s ease}
+#cs .k-bar i.k-hi{background:var(--k-bad)}
+#cs .k-bar i.k-ok{background:var(--k-ok)}
+#cs .k-flash{animation:csflash 1.1s ease}
+@keyframes csflash{0%{background:var(--k-soft);transform:translateY(-3px)}100%{background:transparent;transform:none}}
+@media(max-width:880px){#cs{grid-template-columns:minmax(0,1fr)}#cs .k-in{border-right:0;border-bottom:1px solid var(--k-line)}#cs .k-sec{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:reduce){#cs .k-flash{animation:none}#cs button:hover,#cs .k-card:hover{transform:none}#cs .k-seg span,#cs .k-card,#cs .k-bar i{transition:none}}
+.csp-tb h1{margin:6px 0 10px}
+.csp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.csp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.csp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.csp-svg{max-width:760px;width:100%;height:auto;margin:10px 0 0}
+.csp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.csp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.csp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.csp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.csp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+
+#cs .cs-sig{display:grid;grid-template-columns:auto minmax(0,1fr) 74px 64px;gap:6px 8px;align-items:center;margin:0 0 6px;font-size:13.5px}
+#cs .cs-sig input[type=number]{padding:5px 6px;font-family:var(--k-mono);text-align:right}
+#cs .cs-sigh{display:grid;grid-template-columns:auto minmax(0,1fr) 74px 64px;gap:8px;font:500 11.5px var(--k-mono);color:var(--k-mute);margin:0 0 4px}
+#cs .cs-sigh span:first-child{width:13px}
+#cs .cs-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#cs .cs-sum div{border:1px solid var(--k-line);padding:8px 10px}
+#cs .cs-sum b{display:block;font:600 24px var(--k-mono)}
+#cs .cs-sum span{font-size:12.5px;color:var(--k-mute)}
+#cs .cs-sum .cs-h b{color:var(--k-bad)}
+#cs .cs-sum .cs-w b{color:var(--k-sig)}
+#cs .cs-sum .cs-o b{color:var(--k-ok)}
+#cs .cs-play{margin-top:6px!important;padding-top:6px;border-top:1px dashed var(--k-line)}
+#cs .cs-play b{font-family:var(--k-cond)}
+@media(max-width:480px){#cs .cs-sig,#cs .cs-sigh{grid-template-columns:auto minmax(0,1fr) 62px 54px}}
+</style>
+<div class="sh csp-tb" data-reveal><span class="code">TL-28</span><h1>Churn signals</h1>
+<p>Most churn shows up in the data weeks before the cancel notice. Usage drops, tickets pile up, or the customer never reaches the step where the product pays off. This tool scores accounts on the signals I choose and the weight I give each one. Then it routes every account at risk to a save play with an owner.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-28 · HOW AN ACCOUNT GETS SAVED</span><b>the flow pauses where people decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>I set the signals</b><small>Which ones count, the line each must cross and its weight</small></div>
+<div class="st" data-step><b>Accounts scored</b><small>Each signal crossed adds its weight to the score</small></div>
+<div class="st" data-step><b>Routed to a play</b><small>The strongest signal picks the play and the owner</small></div>
+<div class="st human" data-step="approve"><b>The owner reaches out</b><small>Success, support or onboarding, with a person, not a bot</small><span class="wait">waits for a person</span></div>
+<div class="st human" data-step="approve"><b>I tune the weights</b><small>Against who left and who stayed</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The tool sorts the list. People make the calls and I adjust the signals against what happened.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-28.1</span><h2>What it does for a PMM</h2></div>
+<div class="csp-cols" data-reveal>
+<p><b>It makes churn risk a shared number.</b> Lifecycle, success and support look at the same score with the same reasons. Nobody argues about which accounts to call first.</p>
+<p><b>It ties each signal to a play.</b> A usage drop gets a re-engagement call, a pile of tickets gets a support owner and a missed value step gets a guided setup session. Each play names who owns it.</p>
+<p><b>It shows why, not only how much.</b> Each account lists the signals it crossed, so the person who calls knows what to open with.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-28.2</span><h2>Try it</h2><p>The example uses made-up accounts and numbers for a made-up practice software company. Turn a signal off, move a line or change a weight and the routing updates.</p></div>
+
+<div id="cs" data-reveal>
+<div class="k-cap"><span>TL-28 · CHURN SIGNALS</span><b>made-up company and accounts</b></div>
+<form class="k-in" onsubmit="return false" aria-label="Churn signal inputs">
+<div class="k-f"><label class="k-lab" for="cs-co">Company</label><input id="cs-co" name="company"></div>
+<div class="k-f"><label class="k-lab" for="cs-vs">The value step<span class="k-hint">The moment the product pays off for a customer</span></label><input id="cs-vs" name="valuestep"></div>
+<fieldset><legend>Signals<span class="k-hint">Tick the ones that count. Set the line an account must cross and the weight.</span></legend>
+<div class="cs-sigh" aria-hidden="true"><span></span><span>Signal</span><span>Line</span><span>Weight</span></div>
+<div id="cs-sigs"></div></fieldset>
+<div class="k-row">
+<div class="k-f"><label class="k-lab" for="cs-hi">High risk at<span class="k-hint">Score out of 100</span></label><input id="cs-hi" name="hi" type="number" min="1" max="100"></div>
+<div class="k-f"><label class="k-lab" for="cs-wa">Watch at<span class="k-hint">Score out of 100</span></label><input id="cs-wa" name="wa" type="number" min="0" max="100"></div>
+</div>
+<div class="k-f"><label class="k-lab" for="cs-acc">Accounts<span class="k-hint">One per line: account, usage change %, tickets in 30 days, reached the value step (yes or no), seats in use %, days to renewal.</span></label><textarea id="cs-acc" name="accounts" rows="8"></textarea></div>
+<div class="k-btns"><button type="button" id="cs-reset">Load the example</button></div>
+</form>
+<div class="k-out" aria-live="polite">
+<div class="k-tb"><div><small>CHURN RISK AND SAVE PLAYS</small><h3 id="cs-title"></h3><span class="k-sub" id="cs-sub"></span></div><span id="cs-badge" class="k-badge"></span></div>
+<div class="k-sec"><h4><span>01</span>Summary</h4><div class="cs-sum" id="cs-sum"></div></div>
+<div class="k-sec"><h4><span>02</span>Accounts, riskiest first</h4><div id="cs-out"></div></div>
+<div class="k-sec"><h4><span>03</span>Check the signals</h4><ul class="k-flags" id="cs-flags"></ul></div>
+<div class="k-btns"><button type="button" class="k-pri" id="cs-copy">Copy the list</button><button type="button" id="cs-copyai">Copy the list with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-28.3</span><h2>How a signal picks the play</h2><p>Each account goes to one play, picked by the heaviest signal it crossed. A renewal close at hand on a high-risk account adds a leader to the call.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag csp-svg" data-draw viewBox="0 0 760 250" role="img" aria-label="Usage drop routes to a re-engagement call by customer success. Many support tickets route to a fix-first call by support. A missed value step routes to a guided setup by onboarding. Low seat use routes to an admin and team invite plan. Renewal soon on a high-risk account adds an executive review.">
+<text class="fade" x="0" y="20" style="font-weight:600">Signal</text><text class="fade" x="430" y="20" style="font-weight:600">Save play and owner</text>
+<text class="fade" x="0" y="56">Usage dropped</text><line class="ln sig" x1="170" y1="52" x2="420" y2="52" style="stroke-width:2"/><text class="fade" x="430" y="56">Re-engagement call · success</text>
+<text class="fade" x="0" y="96">Many support tickets</text><line class="ln sig" x1="170" y1="92" x2="420" y2="92" style="stroke-width:2"/><text class="fade" x="430" y="96">Fix-first call · support lead</text>
+<text class="fade" x="0" y="136">Missed the value step</text><line class="ln sig" x1="170" y1="132" x2="420" y2="132" style="stroke-width:2"/><text class="fade" x="430" y="136">Guided setup · onboarding</text>
+<text class="fade" x="0" y="176">Few seats in use</text><line class="ln sig" x1="170" y1="172" x2="420" y2="172" style="stroke-width:2"/><text class="fade" x="430" y="176">Admin and invite plan · lifecycle</text>
+<text class="fade" x="0" y="216">Renewal soon, high risk</text><line class="ln" x1="170" y1="212" x2="420" y2="212" style="stroke-width:2;stroke:#b3261e;stroke-dasharray:6 4"/><text class="fade" x="430" y="216" style="fill:#b3261e">adds a leader review</text>
+</svg>
+<p class="flowcap">Accounts on watch get a lighter version of the same play, such as an email or an in-app nudge instead of a call.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-28.4</span><h2>Where I approve</h2></div>
+<div class="csp-cols" data-reveal>
+<p><b>I choose the signals and weights.</b> I start from what churned accounts had in common, then agree the list with customer success. The weights are a team decision, written down.</p>
+<p><b>A person makes every save call.</b> The tool routes the account. The owner decides what to say and whether an offer makes sense. No save offer goes out on a score alone.</p>
+<p><b>I check the score against what happened.</b> Each quarter of renewals, I compare who the score flagged with who left. If the score missed churned accounts, the weights change.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-28.5</span><h2>Where AI helps</h2><p>This step is optional. I copy the list with the prompt below into Claude, ChatGPT, Gemini or Grok. It drafts an opening line and three questions for each save call, based only on the signals each account crossed. The owner reads and edits each one before the call.</p></div>
+<div class="csp-prompt" data-reveal><div class="csp-ph"><span>THE PROMPT</span><button type="button" id="csp-copyprompt">Copy the prompt</button></div><pre id="cs-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-28.6</span><h2>Where it breaks</h2></div>
+<div class="csp-cols" data-reveal>
+<p><b>Weights are a guess until tested.</b> A new score has no track record. It needs one renewal cycle of results before anyone should trust it much.</p>
+<p><b>Some churn has no signal.</b> A buyer leaves, a company is acquired or a budget is cut. The score cannot see those, so success managers still need their own notes on each account.</p>
+<p><b>Tickets are not all bad.</b> An engaged customer files tickets because they use the product hard. A ticket count needs a look at what the tickets say before the account is called at risk.</p>
+</div>
+
+<script>
+var CS = (function () {
+  var SIGNALS = [
+    { key: "usage", name: "Usage dropped by at least", unit: "%", play: "Re-engagement call", owner: "Customer success manager", light: "Usage recap email with one feature to try", first: "Review what they stopped using and why, then show the shortest way back to it." },
+    { key: "tickets", name: "Support tickets in 30 days, at least", unit: "", play: "Fix-first call", owner: "Support lead", light: "Check-in from support on open tickets", lightOwner: "Support team", first: "Read the open tickets, fix what can be fixed, then call with the fix in hand." },
+    { key: "value", name: "Has not reached the value step", unit: "", play: "Guided setup session", owner: "Onboarding specialist", light: "Setup nudge email and an in-app checklist", first: "Book a short session to reach the value step together." },
+    { key: "seats", name: "Seats in use below", unit: "%", play: "Admin and team invite plan", owner: "Lifecycle marketing", light: "Invite-your-team email to the admin", first: "Help the admin invite the rest of the team and assign roles." },
+    { key: "renewal", name: "Renewal due within", unit: "days", play: "Leader renewal review", owner: "Head of customer success", light: "Renewal reminder with a value recap", lightOwner: "Account manager", first: "Recap the value so far and agree what has to change before renewal." }
+  ];
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+  function num(s) { var t = String(s == null ? "" : s).replace(/[%,\s]/g, ""); if (t === "") return null; var n = parseFloat(t); return isNaN(n) ? null : n; }
+  function yes(s) { var t = clean(s).toLowerCase(); return t === "yes" || t === "y" || t === "true" || t === "done"; }
+  function parse(txt) {
+    return String(txt || "").split(/\n/).map(clean).filter(Boolean).map(function (line) {
+      var p = line.split(",").map(clean);
+      return { name: p[0] || "Unnamed account", usage: num(p[1]), tickets: num(p[2]), value: p[3] == null || p[3] === "" ? null : yes(p[3]), seats: num(p[4]), renewal: num(p[5]) };
+    });
+  }
+  function tripped(k, a, line) {
+    if (k === "usage") return a.usage != null && a.usage <= -Math.abs(line);
+    if (k === "tickets") return a.tickets != null && a.tickets >= line;
+    if (k === "value") return a.value === false;
+    if (k === "seats") return a.seats != null && a.seats < line;
+    if (k === "renewal") return a.renewal != null && a.renewal <= line;
+    return false;
+  }
+  function why(k, a, line) {
+    return { usage: "usage down " + Math.abs(a.usage) + "%", tickets: a.tickets + " tickets in 30 days", value: "has not reached the value step", seats: a.seats + "% of seats in use", renewal: "renews in " + a.renewal + " days" }[k];
+  }
+  function score(cfg) {
+    var on = cfg.sig.filter(function (s) { return s.on && s.weight > 0; });
+    var total = on.reduce(function (t, s) { return t + s.weight; }, 0);
+    var accs = parse(cfg.accounts).map(function (a) {
+      var hit = on.filter(function (s) { return tripped(s.key, a, s.line); });
+      var pts = hit.reduce(function (t, s) { return t + s.weight; }, 0);
+      var sc = total ? Math.round(100 * pts / total) : 0;
+      var risk = sc >= cfg.hi ? "high" : sc >= cfg.wa ? "watch" : "ok";
+      var lead = hit.filter(function (s) { return s.key !== "renewal"; }).sort(function (x, y) { return y.weight - x.weight; })[0] || hit[0];
+      var def = lead ? SIGNALS.filter(function (d) { return d.key === lead.key; })[0] : null;
+      var leader = risk === "high" && hit.some(function (s) { return s.key === "renewal"; }) && lead && lead.key !== "renewal";
+      var missing = ["usage", "tickets", "value", "seats", "renewal"].filter(function (k) { return a[k] == null; });
+      return { a: a, score: sc, risk: risk, hits: hit.map(function (s) { return why(s.key, a, s.line); }), play: risk === "ok" || !def ? null : { name: risk === "high" ? def.play : def.light, owner: risk === "high" ? def.owner : (def.lightOwner || "Lifecycle marketing"), first: risk === "high" ? def.first : "Automated, then a person follows up if nothing changes in two weeks.", leader: leader }, missing: missing };
+    }).sort(function (x, y) { return y.score - x.score; });
+    var flags = [];
+    if (!on.length) flags.push({ sev: "high", text: "No signals are on. Turn on at least two so one noisy number cannot drive the score." });
+    else if (on.length < 2) flags.push({ sev: "med", text: "Only one signal is on. One noisy number will drive every score." });
+    var big = on.filter(function (s) { return total && s.weight / total > 0.5; })[0];
+    if (big) flags.push({ sev: "med", text: "One signal carries more than half the weight. Any account that crosses it goes straight to high risk." });
+    if (cfg.wa >= cfg.hi) flags.push({ sev: "high", text: "The watch line must sit below the high-risk line." });
+    var gaps = accs.filter(function (x) { return x.missing.length; });
+    if (gaps.length) flags.push({ sev: "med", text: gaps.length + " account" + (gaps.length === 1 ? " has" : "s have") + " missing numbers and may score too low: " + gaps.map(function (x) { return x.a.name; }).join(", ") + "." });
+    var hi = accs.filter(function (x) { return x.risk === "high"; }).length, wa = accs.filter(function (x) { return x.risk === "watch"; }).length;
+    if (accs.length && hi / accs.length > 0.5) flags.push({ sev: "med", text: "More than half the accounts score high risk. The lines may be too tight for the team to call them all." });
+    return { accs: accs, flags: flags, high: hi, watch: wa, ok: accs.length - hi - wa };
+  }
+  var RISK = { high: "High risk", watch: "Watch", ok: "Healthy" };
+  function toText(cfg, r) {
+    var o = ["CHURN RISK AND SAVE PLAYS" + (clean(cfg.company) ? ": " + clean(cfg.company) : "")];
+    o.push("Value step: " + (clean(cfg.valuestep) || "[missing]"));
+    o.push("Signals that count:"); cfg.sig.filter(function (s) { return s.on; }).forEach(function (s) { var d = SIGNALS.filter(function (x) { return x.key === s.key; })[0]; o.push("  " + d.name + (s.key === "value" ? "" : " " + s.line + (d.unit === "%" ? "%" : d.unit ? " " + d.unit : "")) + ", weight " + s.weight); });
+    o.push("High risk at " + cfg.hi + ", watch at " + cfg.wa + ". " + r.high + " high, " + r.watch + " watch, " + r.ok + " healthy.");
+    r.accs.forEach(function (x) {
+      o.push(""); o.push(x.a.name + ": " + x.score + " (" + RISK[x.risk] + ")");
+      o.push("  Signals: " + (x.hits.length ? x.hits.join("; ") : "none crossed"));
+      if (x.play) { o.push("  Play: " + x.play.name + " | Owner: " + x.play.owner + (x.play.leader ? " | Add the head of customer success: renewal is close" : "")); o.push("  First step: " + x.play.first); }
+      else o.push("  Play: none. Keep in the regular lifecycle program.");
+    });
+    if (r.flags.length) { o.push(""); o.push("CHECK THE SIGNALS"); r.flags.forEach(function (f) { o.push("  [" + (f.sev === "high" ? "Fix" : "Check") + "] " + f.text); }); }
+    return o.join("\n");
+  }
+  var PROMPT = [
+    "You are helping a lifecycle and retention marketer prepare save calls.",
+    "Below is a list of accounts with a churn score, the signals each crossed and the save play it was routed to. Use only these facts. Do not invent usage numbers, ticket details or offers.",
+    "",
+    "For each account at high risk or on watch, draft:",
+    "1. An opening line for the owner that names what we noticed, without blame.",
+    "2. Three questions that find out why the signal happened.",
+    "3. One next step the owner can offer that matches the play.",
+    "",
+    "Do not offer discounts or credits. Write in plain words. Keep each account under 90 words.",
+    "",
+    "LIST:"
+  ].join("\n");
+  return { SIGNALS: SIGNALS, score: score, toText: toText, RISK: RISK, PROMPT: PROMPT };
+})();
+if (typeof module !== "undefined") module.exports = CS;
+
+(function () {
+  var root = document.getElementById("cs");
+  if (!root) return;
+  var EXAMPLE = {
+    company: "Brightvane (a made-up company)", valuestep: "First invoice sent from the app", hi: 50, wa: 25,
+    sig: [{ key: "usage", on: true, line: 30, weight: 30 }, { key: "tickets", on: true, line: 4, weight: 20 }, { key: "value", on: true, line: 0, weight: 25 }, { key: "seats", on: true, line: 50, weight: 10 }, { key: "renewal", on: true, line: 60, weight: 15 }],
+    accounts: ["Pinewhistle Plumbing, -42, 5, no, 40, 45", "Oxbellow Dental, -35, 1, yes, 80, 200", "Larchmoor Vet Care, 5, 6, yes, 90, 30", "Cinderfen Landscaping, -10, 0, no, 45, 90", "Gullstone Heating, -55, 4, yes, 70, 20", "Wrenfield Salon, 12, 1, yes, 95, 300", "Thistlecombe Physio, -5, 2, no, 60, 40"].join("\n")
+  };
+  var $ = function (s) { return root.querySelector(s); };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var last = {};
+  function copyText(txt, btn) {
+    var o = btn.getAttribute("data-label") || btn.textContent; btn.setAttribute("data-label", o);
+    var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fallback = function () {
+      var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+  }
+  function load(d) {
+    $("#cs-co").value = d.company; $("#cs-vs").value = d.valuestep; $("#cs-hi").value = d.hi; $("#cs-wa").value = d.wa; $("#cs-acc").value = d.accounts;
+    $("#cs-sigs").innerHTML = CS.SIGNALS.map(function (s, i) {
+      var c = d.sig[i], id = "cs-s" + i;
+      return '<div class="cs-sig"><input type="checkbox" id="' + id + '" data-k="on" data-i="' + i + '"' + (c.on ? " checked" : "") + '><label for="' + id + '">' + s.name + (s.unit ? " (" + s.unit + ")" : "") + "</label>" +
+        (s.key === "value" ? '<span class="k-m" style="text-align:right">yes or no</span>' : '<input type="number" min="0" aria-label="' + s.name + ', line" data-k="line" data-i="' + i + '" value="' + c.line + '">') +
+        '<input type="number" min="0" max="100" aria-label="' + s.name + ', weight" data-k="weight" data-i="' + i + '" value="' + c.weight + '"></div>';
+    }).join("");
+  }
+  function read() {
+    var sig = CS.SIGNALS.map(function (s, i) {
+      var g = function (k) { return root.querySelector('[data-i="' + i + '"][data-k="' + k + '"]'); };
+      var line = g("line") ? parseFloat(g("line").value) : 0, w = parseFloat(g("weight").value);
+      return { key: s.key, on: g("on").checked, line: isNaN(line) ? 0 : line, weight: isNaN(w) ? 0 : w };
+    });
+    var hi = parseFloat($("#cs-hi").value), wa = parseFloat($("#cs-wa").value);
+    return { company: $("#cs-co").value, valuestep: $("#cs-vs").value, sig: sig, hi: isNaN(hi) ? 50 : hi, wa: isNaN(wa) ? 25 : wa, accounts: $("#cs-acc").value };
+  }
+  function render() {
+    var cfg = read(), r = CS.score(cfg);
+    $("#cs-title").textContent = String(cfg.company || "Untitled company").replace(/\s*\(.*\)\s*$/, "");
+    $("#cs-sub").textContent = "Value step: " + (cfg.valuestep || "not set");
+    var b = $("#cs-badge");
+    b.textContent = r.accs.length ? r.high + " high risk, " + r.watch + " to watch" : "No accounts entered";
+    b.className = "k-badge" + (r.high ? " k-hi" : r.watch ? " k-md" : " k-ok");
+    $("#cs-sum").innerHTML = '<div class="cs-h"><b>' + r.high + "</b><span>high risk, a person calls</span></div>" + '<div class="cs-w"><b>' + r.watch + "</b><span>to watch, a lighter nudge</span></div>" + '<div class="cs-o"><b>' + r.ok + "</b><span>healthy, no play</span></div>";
+    var cls = { high: "hi", watch: "md", ok: "ok" };
+    $("#cs-out").innerHTML = r.accs.length ? r.accs.map(function (x) {
+      var changed = last[x.a.name] && last[x.a.name] !== x.risk; last[x.a.name] = x.risk;
+      return '<div class="k-card k-l-' + cls[x.risk] + (changed && !reduce ? " k-flash" : "") + '"><h5><span>' + esc(x.a.name) + '</span><span><span class="k-chip k-' + cls[x.risk] + '">' + CS.RISK[x.risk] + '</span><span class="k-chip">score ' + x.score + "</span></span></h5>" +
+        '<div class="k-bar" aria-hidden="true"><i class="' + (x.risk === "high" ? "k-hi" : x.risk === "ok" ? "k-ok" : "") + '" style="width:' + x.score + '%"></i></div>' +
+        '<p class="k-m">' + (x.hits.length ? esc(x.hits.join(", ").replace(/^./, function (c) { return c.toUpperCase(); })) : "No signal crossed") + (x.missing.length ? ". Missing: " + esc(x.missing.join(", ")) : "") + "</p>" +
+        (x.play ? '<p class="cs-play"><b>' + esc(x.play.name) + "</b> · " + esc(x.play.owner) + (x.play.leader ? ' <span class="k-chip k-hi">renewal close: add a leader</span>' : "") + '<br><span class="k-m">' + esc(x.play.first) + "</span></p>" : '<p class="cs-play k-m">No play. Stays in the regular lifecycle program.</p>') + "</div>";
+    }).join("") : '<p class="k-m">Add one account per line to score it.</p>';
+    $("#cs-flags").innerHTML = r.flags.length ? r.flags.map(function (f) { return '<li class="k-f-' + (f.sev === "high" ? "hi" : "md") + '"><span>' + (f.sev === "high" ? "Fix" : "Check") + "</span>" + esc(f.text) + "</li>"; }).join("") : '<li class="k-f-ok"><span>Clear</span>The signals are balanced and every account has its numbers.</li>';
+    root._r = { cfg: cfg, r: r };
+  }
+  load(EXAMPLE); render();
+  root.addEventListener("input", render);
+  root.addEventListener("change", render);
+  $("#cs-copy").addEventListener("click", function () { copyText(CS.toText(root._r.cfg, root._r.r), this); });
+  $("#cs-copyai").addEventListener("click", function () { copyText(CS.PROMPT + "\n\n" + CS.toText(root._r.cfg, root._r.r), this); });
+  $("#cs-reset").addEventListener("click", function () { last = {}; load(EXAMPLE); render(); });
+  var pr = document.getElementById("cs-prompt"); if (pr) pr.textContent = CS.PROMPT + "\n\n[the list goes here]";
+  var pb = document.getElementById("csp-copyprompt"); if (pb) pb.addEventListener("click", function () { copyText(CS.PROMPT, this); });
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-upgrade-path.html"><span>TL-27 previous</span>Upgrade path</a><a href="tool-onboarding-sequence.html" style="text-align:right"><span>TL-29 next</span>Onboarding sequence</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

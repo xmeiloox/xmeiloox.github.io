@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Objection handler | Mei Loo</title>
+<meta name="description" content="Turns sales objections into answer cards (acknowledge, reframe, proof, question) and flags answers with no proof.">
+<meta name="claude:search" content="Turns sales objections into answer cards (acknowledge, reframe, proof, question) and flags answers with no proof.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#oh{--t-sig:var(--sig,#2446b5);--t-soft:var(--sig-soft,#dfe5f6);--t-ink:var(--ink,#14181a);--t-mute:var(--mute,#566065);--t-line:var(--line,#b4bbbd);--t-plate:var(--plate,#eef1f4);--t-bg:var(--bg,#ffffff);--t-mono:var(--mono,"IBM Plex Mono",monospace);--t-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--t-red:#b3261e;--t-amb:#8a5a00;--t-grn:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);margin:18px 0 10px}
+#oh.tk-stack{grid-template-columns:minmax(0,1fr)}
+#oh *{box-sizing:border-box}
+#oh .tk-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--t-line);background:var(--t-plate);font:500 12.5px var(--t-mono);color:var(--t-mute)}
+#oh .tk-cap b{color:var(--t-sig);font-weight:500}
+#oh .tk-in{padding:16px;border-right:1px solid var(--t-line);background:var(--t-plate);min-width:0}
+#oh.tk-stack .tk-in{border-right:0;border-bottom:1px solid var(--t-line)}
+#oh fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+#oh legend,#oh .tk-lab{display:block;font:600 14px var(--t-cond);margin:0 0 6px;padding:0}
+#oh .tk-hint{display:block;font-size:12.5px;color:var(--t-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#oh .tk-f{margin:0 0 12px;min-width:0}
+#oh input,#oh textarea,#oh select{font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--t-line);background:var(--t-bg);color:var(--t-ink);border-radius:0;max-width:100%}
+#oh .tk-f input,#oh .tk-f textarea,#oh .tk-f select{width:100%}
+#oh textarea{min-height:62px;resize:vertical}
+#oh input:focus,#oh textarea:focus,#oh select:focus{outline:2px solid var(--t-sig);outline-offset:-1px;border-color:var(--t-sig)}
+#oh input[type=checkbox]{accent-color:var(--t-sig);width:auto;margin:0 6px 0 0}
+#oh .tk-chk{display:flex;align-items:center;font-size:13.5px;margin:0 0 6px;cursor:pointer}
+#oh .tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#oh button{font:600 14px var(--t-cond);padding:8px 14px;min-height:40px;border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);cursor:pointer;transition:transform .2s,background .2s}
+#oh button.tk-pri{background:var(--t-sig);border-color:var(--t-sig);color:#fff}
+#oh button.tk-sm{min-height:32px;padding:4px 10px;font-size:13px}
+#oh button:hover{transform:translateY(-2px)}
+#oh .tk-out{padding:18px 20px 22px;min-width:0}
+#oh .tk-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--t-ink);padding-bottom:10px;margin-bottom:12px}
+#oh .tk-tb h3{margin:0;font:600 22px/1.15 var(--t-cond)}
+#oh .tk-tb small{display:block;font:500 12px var(--t-mono);color:var(--t-sig);letter-spacing:.04em;margin-bottom:4px}
+#oh .tk-sub{font-size:13px;color:var(--t-mute)}
+#oh .tk-badge{align-self:start;font:500 12.5px var(--t-mono);padding:3px 8px;border:1px solid var(--t-line);white-space:nowrap}
+#oh .tk-hi{border-color:var(--t-red);color:var(--t-red)}
+#oh .tk-md{border-color:var(--t-amb);color:var(--t-amb)}
+#oh .tk-ok{border-color:var(--t-grn);color:var(--t-grn)}
+#oh .tk-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+#oh .tk-meta span{font:500 12px var(--t-mono);border:1px solid var(--t-line);padding:2px 7px}
+#oh .tk-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--t-line);padding:10px 0;font-size:14.5px}
+#oh .tk-sec>h4{margin:0;font:600 13px/1.3 var(--t-cond);text-transform:uppercase;letter-spacing:.03em}
+#oh .tk-sec>h4 span{display:block;font:500 11.5px var(--t-mono);color:var(--t-sig);letter-spacing:0;text-transform:none}
+#oh .tk-sec p{margin:0 0 6px}
+#oh .tk-flags{list-style:none;margin:0;padding:0}
+#oh .tk-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--t-sig);background:var(--t-plate)}
+#oh .tk-flags li.f-hi{border-left-color:var(--t-red)}
+#oh .tk-flags li.f-md{border-left-color:var(--t-amb)}
+#oh .tk-flags li.f-ok{border-left-color:var(--t-grn)}
+#oh .tk-flags li>span{display:inline-block;font:500 11.5px var(--t-mono);margin-right:8px;color:var(--t-mute)}
+#oh .tk-flags li.f-hi>span{color:var(--t-red)}
+#oh .tk-flags li.f-md>span{color:var(--t-amb)}
+#oh .tk-flags li small{display:block;color:var(--t-mute);font-size:12.5px;margin-top:2px}
+#oh .tk-pre{margin:0;white-space:pre-wrap;font:14px/1.55 inherit;font-family:inherit;border:1px solid var(--t-line);padding:10px 12px;background:var(--t-bg)}
+#oh .tk-miss{font:500 12px var(--t-mono);color:var(--t-red);border:1px dashed var(--t-red);padding:1px 6px}
+#oh .tk-flash{animation:tkflash 1.1s ease}
+@keyframes tkflash{0%{background:var(--t-soft);transform:translateY(-3px)}100%{background:transparent;transform:none}}
+@media(max-width:880px){#oh{grid-template-columns:minmax(0,1fr)}#oh .tk-in{border-right:0;border-bottom:1px solid var(--t-line)}#oh .tk-sec{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:reduce){#oh .tk-flash{animation:none}#oh button:hover{transform:none}#oh button{transition:none}}
+.ohp-tb h1{margin:6px 0 10px}
+.ohp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.ohp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.ohp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.ohp-svg{max-width:760px;width:100%;height:auto;margin:10px 0 0}
+.ohp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.ohp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.ohp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.ohp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.ohp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+
+#oh .oh-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+#oh .oh-card{border:1px solid var(--t-ink);background:var(--t-bg);transition:transform .2s,box-shadow .2s;min-width:0}
+#oh .oh-card:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--t-line)}
+#oh .oh-card.noproof{border-color:var(--t-red)}
+#oh .oh-ch{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;border-bottom:1px solid var(--t-line);background:var(--t-plate);font:500 11.5px var(--t-mono);color:var(--t-mute)}
+#oh .oh-ch b{color:var(--t-sig);font-weight:500}
+#oh .oh-card.noproof .oh-ch{background:color-mix(in srgb,var(--t-red) 8%,var(--t-plate))}
+#oh .oh-q{margin:0;padding:8px 10px 6px;font:600 15px/1.3 var(--t-cond)}
+#oh .oh-q small{display:block;font:500 11px var(--t-mono);color:var(--t-mute);margin-bottom:2px}
+#oh dl{margin:0;padding:0 10px 10px}
+#oh dt{font:500 11px var(--t-mono);color:var(--t-sig);margin:8px 0 1px;text-transform:uppercase;letter-spacing:.04em}
+#oh dd{margin:0;font-size:13.5px}
+#oh dd.oh-none{color:var(--t-red);border:1px dashed var(--t-red);padding:4px 6px;font-size:13px}
+#oh .oh-more{color:var(--t-mute);font-size:12px}
+@media(prefers-reduced-motion:reduce){#oh .oh-card{transition:none}#oh .oh-card:hover{transform:none}}
+</style>
+<div class="sh ohp-tb" data-reveal><span class="code">TL-21</span><h1>Objection handler</h1>
+<p>Reps hear the same objections every week, and the best answers follow one shape. Acknowledge what the buyer said, reframe the question, give one piece of proof, then ask a question that moves the deal forward. This tool turns a list of objections into answer cards in that shape. It matches each one to proof from a library I keep, and flags every card that has no proof behind it.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-21 · HOW AN OBJECTION BECOMES A CARD</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Objections come in</b><small>From calls, win/loss notes and rep feedback</small></div>
+<div class="st" data-step><b>Each gets a topic</b><small>Price, current tool, switching, adoption, trust, timing, competitor</small></div>
+<div class="st" data-step><b>A card takes shape</b><small>Acknowledge, reframe, proof, question</small></div>
+<div class="st" data-step><b>Cards with no proof are flagged</b><small>An answer with no proof is an opinion</small></div>
+<div class="st human" data-step="approve"><b>I add proof and publish</b><small>Sales leadership reviews before reps use it</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The tool drafts the cards. Reps only see what I approve.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-21.1</span><h2>What it does for a PMM</h2></div>
+<div class="ohp-cols" data-reveal>
+<p><b>It gives every answer the same shape.</b> Reps remember a pattern better than a word-for-word answer. Each card leads with the buyer, not the product, and ends on a question that keeps the call going.</p>
+<p><b>It ties answers to proof.</b> The proof library holds customer results, test numbers and product facts by topic. A card pulls the proof that fits, so reps stop making up their own numbers.</p>
+<p><b>It shows where proof is missing.</b> A flagged card tells me which proof to go get next: a customer story, a win/loss quote or a test. That list becomes my enablement backlog.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-21.2</span><h2>Try it</h2><p>The example is a made-up crew scheduling company, Marrowfield, that sells to landscaping businesses. The proof points are made up too. Add an objection, or add a proof line for a flagged topic, and watch its flag clear.</p></div>
+
+<div id="oh" data-reveal>
+<div class="tk-cap"><span>TL-21 · OBJECTION HANDLER</span><b>sample objections and proof, made-up company</b></div>
+<form class="tk-in" onsubmit="return false" aria-label="Objections and proof library">
+<div class="tk-f"><label class="tk-lab" for="oh-co">Product</label><input id="oh-co" name="product"></div>
+<div class="tk-f"><label class="tk-lab" for="oh-obj">Objections<span class="tk-hint">One per line, in the buyer's words.</span></label><textarea id="oh-obj" name="objections" rows="8"></textarea></div>
+<div class="tk-f"><label class="tk-lab" for="oh-proof">Proof library<span class="tk-hint">One per line: a topic, a colon, then the proof. Topics: price, current tool, switching, adoption, trust, timing, competitor.</span></label><textarea id="oh-proof" name="proof" rows="7"></textarea></div>
+<div class="tk-btns"><button type="button" id="oh-reset">Load the example</button><button type="button" id="oh-clear">Start blank</button></div>
+</form>
+<div class="tk-out" aria-live="polite">
+<div class="tk-tb"><div><small>OBJECTION CARDS</small><h3 id="oh-title"></h3><span class="tk-sub" id="oh-sub"></span></div><span id="oh-badge" class="tk-badge"></span></div>
+<div class="oh-cards" id="oh-cards"></div>
+<div class="tk-sec" style="margin-top:12px"><h4><span>01</span>Proof to go get</h4><ul class="tk-flags" id="oh-gaps"></ul></div>
+<div class="tk-btns"><button type="button" class="tk-pri" id="oh-copy">Copy all cards</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-21.3</span><h2>The shape of an answer</h2><p>Each card follows four steps. The first two are about the buyer and the last one hands the call back to them. Only the proof step makes a claim, which is why it has to come from the library and nowhere else.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag ohp-svg" data-draw viewBox="0 0 760 150" role="img" aria-label="Four steps in a row: acknowledge what they said, reframe the question, one proof from the library, then a question that moves the deal. The proof step is the only one that makes a claim.">
+<rect x="4" y="30" width="165" height="70" style="fill:none;stroke:var(--ink,#14181a);stroke-width:1.5"/>
+<rect x="198" y="30" width="165" height="70" style="fill:none;stroke:var(--ink,#14181a);stroke-width:1.5"/>
+<rect x="392" y="30" width="165" height="70" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:3"/>
+<rect x="586" y="30" width="165" height="70" style="fill:none;stroke:var(--ink,#14181a);stroke-width:1.5"/>
+<line x1="169" y1="65" x2="198" y2="65" style="stroke:var(--sig,#2446b5);stroke-width:2"/>
+<line x1="363" y1="65" x2="392" y2="65" style="stroke:var(--sig,#2446b5);stroke-width:2"/>
+<line x1="557" y1="65" x2="586" y2="65" style="stroke:var(--sig,#2446b5);stroke-width:2"/>
+<text class="fade" x="16" y="58" style="font-weight:600">1 Acknowledge</text><text class="fade" x="16" y="82">what they said</text>
+<text class="fade" x="210" y="58" style="font-weight:600">2 Reframe</text><text class="fade" x="210" y="82">the real question</text>
+<text class="fade" x="404" y="58" style="font-weight:600;fill:var(--sig,#2446b5)">3 Proof</text><text class="fade" x="404" y="82">from the library</text>
+<text class="fade" x="598" y="58" style="font-weight:600">4 Question</text><text class="fade" x="598" y="82">moves the deal</text>
+<text class="fade" x="392" y="126" style="fill:var(--mute,#566065)">the only step that makes a claim</text>
+</svg>
+<p class="flowcap">If step 3 is empty, the card is flagged and does not go to reps.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-21.4</span><h2>Where I approve</h2></div>
+<div class="ohp-cols" data-reveal>
+<p><b>The proof library is mine.</b> Every line in it has a source I can point to: a customer who agreed to be named, a test I ran or a product fact Product confirmed. Nothing goes in on a rep's say-so.</p>
+<p><b>Sales leadership reviews the cards.</b> I walk the sales leader through new cards before they go into the playbook. Reps who hear the objection most often test the wording on live calls.</p>
+<p><b>Flagged cards stay out.</b> A card with no proof does not reach reps. It goes on my list until I find the proof or decide the honest answer is a question.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-21.5</span><h2>Where AI helps</h2><p>The card shape is fixed, and AI helps with the wording. I copy the cards with the prompt below into Claude, ChatGPT, Gemini or Grok. It rewrites each card the way a good rep would say it out loud, using only the proof given. For flagged cards it says what proof would answer the objection and where to look for it.</p></div>
+<div class="ohp-prompt" data-reveal><div class="ohp-ph"><span>THE PROMPT</span><button type="button" id="ohp-copyprompt">Copy the prompt with these cards</button></div><pre id="oh-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-21.6</span><h2>Where it breaks</h2></div>
+<div class="ohp-cols" data-reveal>
+<p><b>Topics come from key words.</b> An objection that mentions price and a competitor lands on whichever rule comes first. If a card has the wrong topic, I reword the objection or add the proof under both topics.</p>
+<p><b>The wording is a starting point.</b> The acknowledge and reframe lines fit most deals, not every deal. Reps should sound like themselves, so the cards give the shape and the proof, and the rep supplies the voice.</p>
+<p><b>Proof goes stale.</b> A customer result from an older version of the product can stop being true. I review the library with each launch and retire lines that no longer hold.</p>
+</div>
+
+<script>
+
+function tkCopy(txt, btn) {
+  var o = btn.getAttribute("data-label") || btn.textContent; btn.setAttribute("data-label", o);
+  var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+  var fallback = function () {
+    var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+}
+function tkEsc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function tkClean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+function tkLines(s) { return String(s || "").split(/\n/).map(tkClean).filter(Boolean); }
+var OH = (function () {
+  var TOPICS = [
+    { key: "competitor", name: "Competitor", rx: /competitor|other vendor|another vendor|quoted us|match (their|the) price|cheaper (elsewhere|option)|switching to/i,
+      ack: "Makes sense to compare. You should look at more than one option.",
+      re: "Price per seat is one line. The fuller question is what each tool costs once you count setup, training and the work it saves.",
+      q: "What would the other tool need to do for you to pick it over this one?" },
+    { key: "trust", name: "Trust", rx: /\bai\b|trust|mistake|wrong|error|security|secure|privacy|data|twice|double/i,
+      ack: "Good question to ask of any tool that acts on its own.",
+      re: "The question is who stays in control when the software suggests a change, and what happens when it gets one wrong.",
+      q: "What would you need to see in a trial to trust a suggested change?" },
+    { key: "switching", name: "Switching", rx: /switch|migrat|\bmove\b|move over|moving|set ?up|implement|onboard|another (tool|system|change)|rip out/i,
+      ack: "Another change of tools is a real cost, and a bad one sets a team back for weeks.",
+      re: "What matters is how much of the work lands on your team, and how much the vendor carries for you.",
+      q: "What went wrong with the last change, so we can plan around it?" },
+    { key: "adoption", name: "Adoption", rx: /won'?t use|will not use|not use|use an app|adopt|tech|learn|training|my (crew|team|staff)/i,
+      ack: "Right. A tool your team skips is worth nothing.",
+      re: "Adoption comes from how little people have to change, so the test is whether they use it on day one without being chased.",
+      q: "What does your team already use every day without being asked?" },
+    { key: "current tool", name: "Current tool", rx: /already|spreadsheet|works fine|work fine|happy with|we'?re fine|don'?t need|do not need|good enough/i,
+      ack: "If what you have works, that is worth keeping. Changing tools has a cost.",
+      re: "The question is what the current way cannot do, and what that costs on the days it fails.",
+      q: "When something changes at the last minute, how does everyone find out now?" },
+    { key: "timing", name: "Timing", rx: /later|busy|not now|bad time|timing|season|next (month|year|quarter)|call me back|follow up/i,
+      ack: "Understood. A busy stretch is the wrong time to add work.",
+      re: "Busy stretches are also when mistakes cost the most, so the question is when a start would be least painful.",
+      q: "When would a short setup fit around your busiest weeks?" },
+    { key: "price", name: "Price", rx: /expensive|price|cost|budget|afford|cheap|pay|too much|money/i,
+      ack: "Fair. You should see the cost next to what it saves before you decide.",
+      re: "Compare the price with what the problem costs you now, in hours and in work that slips.",
+      q: "How much time a week goes into the problem this would fix?" }
+  ];
+  var GENERAL = { key: "general", name: "No topic", ack: "Thanks for saying it plainly.", re: "Before I answer, let me make sure I understand what sits behind that.", q: "What would need to be true for this to be worth a closer look?" };
+  function topicOf(o) { for (var i = 0; i < TOPICS.length; i++) if (TOPICS[i].rx.test(o)) return TOPICS[i]; return GENERAL; }
+  function parseProof(s) {
+    var lib = {};
+    tkLines(s).forEach(function (l) { var i = l.indexOf(":"); if (i < 0) return; var k = l.slice(0, i).trim().toLowerCase(), v = l.slice(i + 1).trim(); if (!k || !v) return; (lib[k] = lib[k] || []).push(v); });
+    return lib;
+  }
+  function build(input) {
+    var lib = parseProof(input.proof);
+    var cards = tkLines(input.objections).map(function (o, i) {
+      var t = topicOf(o), pr = lib[t.key] || [];
+      return { n: i + 1, code: "OB-" + (i < 9 ? "0" : "") + (i + 1), objection: o.replace(/^["'\u201c]|["'\u201d]$/g, ""), topic: t.name, key: t.key, ack: t.ack, re: t.re, proof: pr[0] || "", more: Math.max(0, pr.length - 1), q: t.q, general: t === GENERAL };
+    });
+    var miss = {}; cards.forEach(function (c) { if (!c.proof) (miss[c.topic] = miss[c.topic] || []).push(c.code); });
+    return { cards: cards, missing: miss, flagged: cards.filter(function (c) { return !c.proof; }).length };
+  }
+  function toText(b, product) {
+    var o = ["OBJECTION CARDS" + (tkClean(product) ? ": " + tkClean(product).toUpperCase() : ""), b.cards.length + " cards | " + b.flagged + " with no proof", ""];
+    b.cards.forEach(function (c) {
+      o.push(c.code + " | " + c.topic + (c.proof ? "" : " | NO PROOF, do not publish"));
+      o.push("Buyer says: " + c.objection);
+      o.push("  Acknowledge: " + c.ack);
+      o.push("  Reframe: " + c.re);
+      o.push("  Proof: " + (c.proof || "[missing: add proof to the library]"));
+      o.push("  Question: " + c.q);
+      o.push("");
+    });
+    var keys = Object.keys(b.missing);
+    o.push("PROOF TO GO GET"); if (!keys.length) o.push("  None."); keys.forEach(function (k) { o.push("  " + k + ": " + b.missing[k].join(", ")); });
+    return o.join("\n");
+  }
+  var PROMPT = [
+    "You are helping a product marketing manager write objection handling for sales reps.",
+    "Below are answer cards. Each has four steps: acknowledge, reframe, proof, question.",
+    "",
+    "1. Rewrite each card the way a good rep would say it out loud, under 60 words per card. Keep the four steps in order.",
+    "2. Use only the proof on the card. Do not add numbers, customer names, quotes or results.",
+    "3. For any card marked NO PROOF, do not write an answer. Say what kind of proof would answer the objection and where to look for it: win/loss notes, a customer, a product test.",
+    "",
+    "Write in plain words. No hype."
+  ].join("\n");
+  return { build: build, toText: toText, topicOf: topicOf, PROMPT: PROMPT };
+})();
+if (typeof module !== "undefined") module.exports = OH;
+
+(function () {
+  var root = document.getElementById("oh");
+  if (!root) return;
+  var EX = {
+    product: "Marrowfield crew scheduling (made-up)",
+    objections: "It's too expensive for a company our size.\nWe already run the schedule on a spreadsheet and it works fine.\nWe changed tools recently and can't face another move.\nMy crew leads won't use an app.\nHow do I know the AI won't book a crew twice?\nWe're in our busy season, call me back later.\nAnother vendor quoted us less for the same thing.",
+    proof: "price: In a made-up pilot of 25 crews, drive time between jobs fell 18%\ncurrent tool: Crews see a schedule change on their phone the moment the office makes it\nswitching: The onboarding team imports your spreadsheet with you in one session\nadoption: Crew leads see only today's jobs on one screen, and sign in once\ntrust: Every change the AI suggests waits for the office manager's approval"
+  };
+  var $ = function (s) { return root.querySelector(s); };
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches, last = {};
+  function load(d) { ["product", "objections", "proof"].forEach(function (k) { $("[name=" + k + "]").value = d[k] || ""; }); }
+  function render() {
+    var b = OH.build({ objections: $("[name=objections]").value, proof: $("[name=proof]").value });
+    $("#oh-title").textContent = tkClean($("[name=product]").value) || "Untitled product";
+    $("#oh-sub").textContent = b.cards.length + " objections turned into answer cards";
+    $("#oh-badge").textContent = !b.cards.length ? "No objections" : b.flagged ? b.flagged + (b.flagged === 1 ? " card" : " cards") + " with no proof" : "Every card has proof";
+    $("#oh-badge").className = "tk-badge " + (!b.cards.length ? "" : b.flagged ? "tk-hi" : "tk-ok");
+    $("#oh-cards").innerHTML = b.cards.length ? b.cards.map(function (c) {
+      var changed = last[c.code] !== undefined && last[c.code] !== !!c.proof && !reduce;
+      return '<article class="oh-card' + (c.proof ? "" : " noproof") + (changed ? " tk-flash" : "") + '"><div class="oh-ch"><b>' + c.code + "</b><span>" + tkEsc(c.topic.toUpperCase()) + (c.proof ? "" : " · NO PROOF") + '</span></div><p class="oh-q"><small>BUYER SAYS</small>' + tkEsc(c.objection) + "</p><dl>" +
+        "<dt>Acknowledge</dt><dd>" + tkEsc(c.ack) + "</dd><dt>Reframe</dt><dd>" + tkEsc(c.re) + "</dd><dt>Proof</dt>" +
+        (c.proof ? "<dd>" + tkEsc(c.proof) + (c.more ? ' <span class="oh-more">+' + c.more + " more in the library</span>" : "") + "</dd>" : '<dd class="oh-none">No proof for ' + tkEsc(c.topic.toLowerCase()) + ". Without it, this answer is an opinion.</dd>") +
+        "<dt>Question</dt><dd>" + tkEsc(c.q) + "</dd></dl></article>";
+    }).join("") : '<span class="tk-miss">Add objections, one per line</span>';
+    last = {}; b.cards.forEach(function (c) { last[c.code] = !!c.proof; });
+    var keys = Object.keys(b.missing);
+    $("#oh-gaps").innerHTML = keys.length ? keys.map(function (k) {
+      var tip = k === "No topic" ? "Reword the objection so it names the concern, or add a topic for it." : "Look in win/loss notes and customer calls for a result, or ask Product for a fact you can show.";
+      return '<li class="f-hi"><span>' + tkEsc(b.missing[k].join(", ")) + "</span>" + tkEsc(k) + ": no proof in the library.<small>" + tip + " Add it as " + tkEsc(k === "No topic" ? "a new line" : k.toLowerCase() + ": your proof") + ".</small></li>";
+    }).join("") : '<li class="f-ok"><span>Clear</span>Every card has proof. Review them with sales leadership.</li>';
+    root._b = b;
+  }
+  load(EX); render();
+  root.addEventListener("input", render);
+  $("#oh-reset").addEventListener("click", function () { last = {}; load(EX); render(); });
+  $("#oh-clear").addEventListener("click", function () { last = {}; load({}); render(); });
+  $("#oh-copy").addEventListener("click", function () { tkCopy(OH.toText(root._b, $("[name=product]").value), this); });
+  var pr = document.getElementById("oh-prompt"); if (pr) pr.textContent = OH.PROMPT + "\n\n[the copied cards go here]";
+  var cp = document.getElementById("ohp-copyprompt"); if (cp) cp.addEventListener("click", function () { tkCopy(OH.PROMPT + "\n\n" + OH.toText(root._b, $("[name=product]").value), this); });
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-launch-readiness.html"><span>TL-20 previous</span>Launch readiness board</a><a href="tool-talk-track-check.html" style="text-align:right"><span>TL-22 next</span>Talk track check</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integration launch kit | Mei Loo</title>
+<meta name="description" content="Builds the launch kit for a new integration: listing copy, help article outline, announcement and sales one-liner, and flags missing pieces.">
+<meta name="claude:search" content="Builds the launch kit for a new integration: listing copy, help article outline, announcement and sales one-liner, and flags missing pieces.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#ik{--k-sig:var(--sig,#2446b5);--k-soft:var(--sig-soft,#dfe5f6);--k-ink:var(--ink,#14181a);--k-mute:var(--mute,#566065);--k-line:var(--line,#b4bbbd);--k-plate:var(--plate,#eef1f4);--k-bg:var(--bg,#ffffff);--k-mono:var(--mono,"IBM Plex Mono",monospace);--k-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--k-red:#b3261e;--k-green:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);margin:18px 0 10px;font-size:15px;line-height:1.45}
+#ik *{box-sizing:border-box}
+#ik .ik-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--k-line);background:var(--k-plate);font:500 12.5px var(--k-mono);color:var(--k-mute)}
+#ik .ik-cap b{color:var(--k-sig);font-weight:500}
+#ik form{padding:16px;border-right:1px solid var(--k-line);background:var(--k-plate);min-width:0}
+#ik fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+#ik legend,#ik .ik-lab{display:block;font:600 14px var(--k-cond);margin:0 0 6px;padding:0}
+#ik .ik-hint{display:block;font-size:12.5px;color:var(--k-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#ik .ik-seg{display:flex;flex-wrap:wrap;gap:6px}
+#ik .ik-seg label{position:relative;cursor:pointer}
+#ik .ik-seg input{position:absolute;opacity:0;width:1px;height:1px}
+#ik .ik-seg span{display:inline-block;padding:6px 10px;min-height:34px;border:1px solid var(--k-line);background:var(--k-bg);font-size:13.5px;transition:background .2s,color .2s,border-color .2s}
+#ik .ik-seg input:checked+span{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#ik .ik-seg input:focus-visible+span{outline:2px solid var(--k-sig);outline-offset:2px}
+#ik .ik-f{margin:0 0 12px}
+#ik .ik-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+#ik input[type=text],#ik textarea{width:100%;font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--k-line);background:var(--k-bg);color:var(--k-ink);min-height:36px}
+#ik textarea{min-height:66px;resize:vertical}
+#ik input:focus,#ik textarea:focus{outline:2px solid var(--k-sig);outline-offset:-1px;border-color:var(--k-sig)}
+#ik .ik-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 12px}
+#ik .ik-checks label{display:flex;gap:8px;align-items:center;font-size:14px;cursor:pointer;min-height:30px}
+#ik .ik-checks input{accent-color:var(--k-sig);width:18px;height:18px;flex:none}
+#ik button{font:600 14px var(--k-cond);padding:8px 14px;min-height:40px;border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);cursor:pointer;transition:transform .2s,background .2s}
+#ik button.ik-pri{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#ik button:hover{transform:translateY(-2px)}
+#ik button:focus-visible{outline:2px solid var(--k-sig);outline-offset:2px}
+#ik .ik-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#ik .ik-out{padding:18px 20px 22px;min-width:0}
+#ik .ik-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--k-ink);padding-bottom:10px;margin-bottom:12px}
+#ik .ik-tb h3{margin:0;font:600 22px/1.15 var(--k-cond)}
+#ik .ik-tb small{display:block;font:500 12px var(--k-mono);color:var(--k-sig);letter-spacing:.04em;margin-bottom:4px}
+#ik #ik-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+#ik #ik-meta span{font:500 12px var(--k-mono);border:1px solid var(--k-line);padding:2px 7px}
+#ik .ik-gc{align-self:start;font:500 12.5px var(--k-mono);padding:3px 8px;border:1px solid var(--k-line);white-space:nowrap}
+#ik .ik-gc.ik-hi{border-color:var(--k-red);color:var(--k-red)}
+#ik .ik-gc.ik-md{border-color:var(--k-sig);color:var(--k-sig)}
+#ik .ik-gc.ik-ok{border-color:var(--k-green);color:var(--k-green)}
+#ik .ik-pcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 14px}
+#ik .ik-pc{border:1px solid var(--k-line);padding:6px 8px;font:500 12px var(--k-mono);transition:border-color .3s,background .3s}
+#ik .ik-pc b{display:block;font:600 14px var(--k-cond);margin-top:2px}
+#ik .ik-pc.ik-done{border-color:var(--k-sig);border-left:4px solid var(--k-sig)}
+#ik .ik-pc.ik-part{border-left:4px solid var(--k-red)}
+#ik .ik-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--k-line);padding:12px 0;font-size:14.5px}
+#ik .ik-sec>h4{margin:0;font:600 13px/1.3 var(--k-cond);text-transform:uppercase;letter-spacing:.03em}
+#ik .ik-sec>h4 span{display:block;font:500 11.5px var(--k-mono);color:var(--k-sig);letter-spacing:0;text-transform:none}
+#ik .ik-sec p{margin:0 0 6px}
+#ik .ik-fld{border:1px solid var(--k-line);margin:0 0 8px}
+#ik .ik-fld>div:first-child{display:flex;justify-content:space-between;gap:8px;padding:4px 8px;border-bottom:1px solid var(--k-line);background:var(--k-plate);font:500 11.5px var(--k-mono);color:var(--k-mute)}
+#ik .ik-fld>div:first-child b{font-weight:500;color:var(--k-sig);white-space:nowrap}
+#ik .ik-fld>div:first-child b.ik-over{color:var(--k-red)}
+#ik .ik-fld>div+div{padding:7px 9px;font-size:14px}
+#ik .ik-fld ul,#ik .ik-fld ol{margin:4px 0 6px;padding-left:18px}
+#ik .ik-fld li{margin:2px 0}
+#ik .ik-fld h6{margin:8px 0 2px;font:600 13.5px var(--k-cond)}
+#ik .ik-fld h6:first-child{margin-top:0}
+#ik .ik-shot{font:500 11.5px var(--k-mono);color:var(--k-red);border:1px dashed var(--k-red);padding:0 5px;margin-left:6px;white-space:nowrap}
+#ik .ik-miss{font:500 12px var(--k-mono);color:var(--k-red);border:1px dashed var(--k-red);padding:1px 6px}
+#ik .ik-gaps{list-style:none;margin:0;padding:0}
+#ik .ik-gaps li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--k-sig);background:var(--k-plate)}
+#ik .ik-gaps li.ik-g-high{border-left-color:var(--k-red)}
+#ik .ik-gaps li.ik-g-ok{border-left-color:var(--k-green)}
+#ik .ik-gaps li span{display:inline-block;font:500 11.5px var(--k-mono);margin-right:8px;color:var(--k-mute)}
+#ik .ik-gaps li.ik-g-high span{color:var(--k-red)}
+#ik .ik-flash{animation:ikflash 1s ease}
+@keyframes ikflash{0%{background:var(--k-soft)}100%{background:transparent}}
+@media(max-width:880px){#ik{grid-template-columns:minmax(0,1fr)}#ik form{border-right:0;border-bottom:1px solid var(--k-line)}#ik .ik-sec{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(max-width:560px){#ik .ik-pcs{grid-template-columns:repeat(2,minmax(0,1fr))}#ik .ik-two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){#ik .ik-tb{grid-template-columns:minmax(0,1fr)}#ik .ik-gc{justify-self:start}}
+@media(prefers-reduced-motion:reduce){#ik .ik-flash{animation:none}#ik button:hover{transform:none}#ik .ik-seg span,#ik .ik-pc{transition:none}}
+.ikp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.ikp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.ikp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.ikp-svg{max-width:760px;margin:10px 0 0;width:100%;height:auto}
+.ikp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.ikp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.ikp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.ikp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.ikp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+</style>
+
+<div class="sh ikp-tb" data-reveal><span class="code">TL-33</span><h1>Integration launch kit</h1>
+<p>An integration launch needs the same pieces every time, and one of them tends to be missing on launch day. From a few answers, this tool builds the kit for a new integration: listing copy, a help article outline, the announcement and a sales one-liner. It also flags what is still missing, such as partner approval or support training.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-33 · HOW A KIT MOVES</span><b>the flow pauses where people decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Integration ready to ship</b><small>Product confirms what syncs and which plans get it</small></div>
+<div class="st" data-step><b>I answer the questions</b><small>What it does, who it is for, setup, limits, assets</small></div>
+<div class="st" data-step><b>The kit is drafted</b><small>Four pieces, sized to the launch, gaps flagged</small></div>
+<div class="st human" data-step="approve"><b>Product and the partner approve</b><small>Claims, limits, names and logos signed off</small><span class="wait">waits for both yeses</span></div>
+<div class="st" data-step><b>AI polishes the copy</b><small>Optional, in Claude, ChatGPT, Gemini or Grok</small></div>
+<div class="st human" data-step="approve"><b>I approve and publish</b><small>Support is trained before the announcement goes out</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The tool keeps the four pieces in step. People sign off on every claim.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-33.1</span><h2>What it does for a PMM</h2></div>
+<div class="ikp-cols" data-reveal>
+<p><b>It drafts all four pieces from one set of answers.</b> The listing, the help article, the announcement and the sales one-liner come from the same source, so they describe the integration in the same words.</p>
+<p><b>It sizes the announcement to the launch.</b> A small launch gets a release note. A medium one adds an in-app message and an email to customers who already use the partner app. A large one adds a launch post and a joint post with the partner.</p>
+<p><b>It flags what is missing before launch day.</b> No partner approval, no support training, no screenshots for the help article, a listing line that runs long, or limits nobody wrote down.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-33.2</span><h2>Try it</h2><p>The example is a made-up field service app launching an integration with a made-up accounting app. The kit redraws as the answers change. A missing asset shows up in the piece that needs it and in the list of gaps.</p></div>
+
+<div id="ik" data-reveal>
+<div class="ik-cap"><span>TL-33 · INTEGRATION LAUNCH KIT</span><b>sample integration, made-up companies</b></div>
+<form onsubmit="return false" aria-label="Integration inputs">
+<div class="ik-two"><div class="ik-f"><label class="ik-lab" for="ik-us">Your product</label><input type="text" id="ik-us" name="us"></div>
+<div class="ik-f"><label class="ik-lab" for="ik-pa">Partner app</label><input type="text" id="ik-pa" name="partner"></div></div>
+<div class="ik-f"><label class="ik-lab" for="ik-what">What it does<span class="ik-hint">One sentence: what moves where, and the result.</span></label><textarea id="ik-what" name="what"></textarea></div>
+<div class="ik-f"><label class="ik-lab" for="ik-who">Who it is for</label><textarea id="ik-who" name="who"></textarea></div>
+<div class="ik-f"><label class="ik-lab" for="ik-jobs">What it does, step by step<span class="ik-hint">One job per line.</span></label><textarea id="ik-jobs" name="jobs"></textarea></div>
+<div class="ik-f"><label class="ik-lab" for="ik-steps">Setup steps<span class="ik-hint">One step per line, in order.</span></label><textarea id="ik-steps" name="steps"></textarea></div>
+<div class="ik-two"><div class="ik-f"><label class="ik-lab" for="ik-time">Setup time</label><input type="text" id="ik-time" name="time"></div>
+<div class="ik-f"><label class="ik-lab" for="ik-plans">Plans that get it</label><input type="text" id="ik-plans" name="plans"></div></div>
+<div class="ik-f"><label class="ik-lab" for="ik-lim">Limits<span class="ik-hint">What it does not do. One per line.</span></label><textarea id="ik-lim" name="limits"></textarea></div>
+<fieldset><legend>Launch size</legend><div class="ik-seg">
+<label><input type="radio" name="size" value="small"><span>Small</span></label>
+<label><input type="radio" name="size" value="medium"><span>Medium</span></label>
+<label><input type="radio" name="size" value="large"><span>Large</span></label></div></fieldset>
+<fieldset><legend>Where it is listed</legend><div class="ik-checks">
+<label><input type="checkbox" data-c="ourpage"> Our integrations page</label>
+<label><input type="checkbox" data-c="market"> Partner's marketplace</label>
+<label><input type="checkbox" data-c="inapp"> In-app integrations screen</label></div></fieldset>
+<fieldset><legend>What you have so far</legend><div class="ik-checks">
+<label><input type="checkbox" data-c="logo"> Partner logo files</label>
+<label><input type="checkbox" data-c="shots"> Setup screenshots</label>
+<label><input type="checkbox" data-c="video"> Short demo video</label>
+<label><input type="checkbox" data-c="approve"> Partner approved the copy</label>
+<label><input type="checkbox" data-c="support"> Support team trained</label>
+<label><input type="checkbox" data-c="tested"> Tested on a real account</label></div></fieldset>
+<div class="ik-btns"><button type="button" id="ik-reset">Load the example</button><button type="button" id="ik-clear">Start blank</button></div>
+</form>
+<div class="ik-out" aria-live="polite">
+<div class="ik-tb"><div><small>INTEGRATION LAUNCH KIT</small><h3 id="ik-title"></h3></div><span id="ik-gapcount" class="ik-gc"></span><div id="ik-meta"></div></div>
+<div class="ik-pcs" id="ik-pcs"></div>
+<div class="ik-sec"><h4><span>01</span>Listing copy</h4><div id="ik-s-list"></div></div>
+<div class="ik-sec"><h4><span>02</span>Help article outline</h4><div id="ik-s-help"></div></div>
+<div class="ik-sec"><h4><span>03</span>Announcement</h4><div id="ik-s-ann"></div></div>
+<div class="ik-sec"><h4><span>04</span>Sales one-liner</h4><div id="ik-s-sales"></div></div>
+<div class="ik-sec"><h4><span>05</span>Missing pieces</h4><ul class="ik-gaps" id="ik-s-gaps"></ul></div>
+<div class="ik-btns"><button type="button" class="ik-pri" id="ik-copy">Copy the kit</button><button type="button" id="ik-copyai">Copy the kit with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-33.3</span><h2>One source, four pieces</h2><p>Every piece draws on the same answers. When Product changes what syncs, all four pieces change together, and none is left promising the old version of the integration.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag ikp-svg" data-draw viewBox="0 0 760 220" role="img" aria-label="One set of answers feeds four pieces: the listing copy, the help article, the announcement and the sales one-liner. Each piece checks for the assets it needs.">
+<rect class="ln" x="0" y="70" width="190" height="80" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:2"/>
+<text class="fade" x="14" y="100" style="font-weight:600">One set of answers</text>
+<text class="fade" x="14" y="122">what, who, setup,</text>
+<text class="fade" x="14" y="140">limits, assets</text>
+<path class="ln sig" d="M190 110 C260 110 260 30 330 30" style="fill:none;stroke-width:2"/>
+<path class="ln sig" d="M190 110 C260 110 260 85 330 85" style="fill:none;stroke-width:2"/>
+<path class="ln sig" d="M190 110 C260 110 260 140 330 140" style="fill:none;stroke-width:2"/>
+<path class="ln sig" d="M190 110 C260 110 260 195 330 195" style="fill:none;stroke-width:2"/>
+<text class="fade" x="342" y="34" style="font-weight:600">Listing copy</text><text class="fade" x="520" y="34" style="fill:var(--mute,#566065)">needs partner logo</text>
+<text class="fade" x="342" y="89" style="font-weight:600">Help article</text><text class="fade" x="520" y="89" style="fill:var(--mute,#566065)">needs screenshots</text>
+<text class="fade" x="342" y="144" style="font-weight:600">Announcement</text><text class="fade" x="520" y="144" style="fill:var(--mute,#566065)">needs support trained</text>
+<text class="fade" x="342" y="199" style="font-weight:600">Sales one-liner</text><text class="fade" x="520" y="199" style="fill:var(--mute,#566065)">needs the limits</text>
+</svg>
+<p class="flowcap">Each piece is checked for the asset it cannot ship without.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-33.4</span><h2>Where I approve</h2></div>
+<div class="ikp-cols" data-reveal>
+<p><b>Product checks every claim.</b> What syncs, what does not and which plans get it all come from Product. The help article is reviewed before it is published.</p>
+<p><b>The partner approves its name and the copy.</b> The listing sits in both companies' stores, so both sides sign off on the words and the logos.</p>
+<p><b>Support is trained before the announcement.</b> The first questions arrive the day the announcement goes out, so support gets the help article and the limits ahead of it.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-33.5</span><h2>Where AI helps</h2><p>This step is optional. When Product and the partner have approved the kit, I copy it with the prompt below into Claude, ChatGPT, Gemini or Grok. The prompt asks for tighter listing copy within the same length limits, a full help article from the outline and three email subject lines. It tells the AI to keep every claim as written and to mark anything that is not in the kit. I compare the result with the approved kit line by line.</p></div>
+<div class="ikp-prompt" data-reveal><div class="ikp-ph"><span>THE PROMPT</span><button type="button" id="ikp-copyprompt">Copy the prompt</button></div><pre id="ik-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-33.6</span><h2>Where it breaks</h2></div>
+<div class="ikp-cols" data-reveal>
+<p><b>It writes from the answers, not the product.</b> If a job is written loosely, the listing promises more than the integration does. The limits field is the guard, and it only works when someone fills it in.</p>
+<p><b>Every store has its own rules.</b> Field lengths, image sizes and review steps differ from one marketplace to the next. The 80-character line here is a house limit, so each store's own limits still need a check.</p>
+<p><b>It does not test the integration.</b> A kit can be ready while the sync still fails. A test on a real account is on the list for that reason.</p>
+</div>
+
+<script>
+/* Integration launch kit: the rules. */
+var IK = (function () {
+  var TAG_MAX = 80, SHORT_MAX = 160, INAPP_MAX = 110;
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+  function lines(s) { return String(s == null ? "" : s).split(/\n+/).map(clean).filter(Boolean); }
+  function short(s) { return clean(s).split(" (")[0]; }
+  function lc(s) { s = clean(s); return s ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
+  function stop(s) { s = clean(s); return s && !/[.!?]$/.test(s) ? s + "." : s; }
+
+  function build(i) {
+    var us = short(i.us) || "Your product", pa = short(i.partner) || "the partner app";
+    var c = i.c || {};
+    var what = clean(i.what), who = clean(i.who), jobs = lines(i.jobs), steps = lines(i.steps), limits = lines(i.limits);
+    var size = { small: 1, medium: 2, large: 3 }[i.size] || 2;
+    var name = us + " + " + pa;
+    var tagline = what ? what.split(/[,;]| so /)[0].replace(/\.$/, "") : "";
+    var shortDesc = (who ? "For " + lc(who).replace(/\.$/, "") + ". " : "") + stop(what);
+    var listing = { name: name, tagline: tagline, shortDesc: clean(shortDesc), jobs: jobs, time: clean(i.time), plans: clean(i.plans), limits: limits };
+
+    var needsAdmin = steps.some(function (s) { return /admin/i.test(s); });
+    var help = {
+      title: "Connect " + us + " to " + pa,
+      before: [clean(i.plans) ? "Available on " + clean(i.plans) + "." : "", needsAdmin ? "You need an admin account in " + pa + "." : "You need a " + pa + " account.", clean(i.time) ? "Setup takes " + lc(i.time) + "." : ""].filter(Boolean),
+      steps: steps, syncs: jobs, notSync: limits,
+      trouble: ["If the connection drops: reconnect from the integrations screen in " + us + ".", "If something did not sync: check it against the list of what syncs, then contact support.", "To disconnect: turn off the integration in " + us + ". Records already sent stay in " + pa + "."]
+    };
+
+    var ann = [];
+    var noteLine = "New: " + name + ". " + stop(what) + (clean(i.plans) ? " Available on " + clean(i.plans) + "." : "") + (clean(i.time) ? " Setup takes " + lc(i.time) + "." : "");
+    ann.push({ ch: "Release note", text: noteLine });
+    if (size >= 2) {
+      var inapp = "Use " + pa + "? Connect it to " + us + (tagline ? ": " + lc(tagline) : "") + ".";
+      ann.push({ ch: "In-app message", text: inapp, max: INAPP_MAX });
+      ann.push({ ch: "Email to customers who use " + pa, text: "Subject: " + us + " now connects to " + pa + "\n" + stop(what) + (jobs.length ? " It " + jobs.slice(0, 2).map(lc).map(function (j) { return j.replace(/\.$/, ""); }).join(" and ") + "." : "") + " Connect it in " + (clean(i.time) ? lc(i.time) : "a few minutes") + "." });
+    }
+    if (size >= 3) {
+      ann.push({ ch: "Launch post", text: "A short post on the " + us + " blog: the problem for " + (who ? lc(who).replace(/\.$/, "") : "customers") + ", what the integration does, a setup walkthrough and the limits." });
+      ann.push({ ch: "Joint post with " + pa, text: "One post both companies share, with a quote from each product lead and a link to both listings." });
+    }
+
+    var sales = {
+      line: (who ? "For " + lc(who).replace(/\.$/, "") + ", " : "") + us + " now connects to " + pa + (tagline ? ": " + lc(tagline) : "") + ".",
+      question: "How does your team move records into " + pa + " today?",
+      notFor: limits.length ? stop(limits[0]) : ""
+    };
+
+    var g = [];
+    if (!what) g.push({ sev: "high", piece: "all", text: "No one-sentence description. Every piece starts from it." });
+    if (!who) g.push({ sev: "med", piece: "list", text: "No audience. Say who it is for, so the listing and sales line can name them." });
+    if (tagline.length > TAG_MAX) g.push({ sev: "med", piece: "list", text: "The listing line is " + tagline.length + " characters. Cut it to " + TAG_MAX + " or fewer." });
+    if (listing.shortDesc.length > SHORT_MAX) g.push({ sev: "med", piece: "list", text: "The short description is " + listing.shortDesc.length + " characters. Cut it to " + SHORT_MAX + " or fewer." });
+    if (jobs.length < 2) g.push({ sev: "med", piece: "list", text: "List at least two jobs the integration does." });
+    if (steps.length < 2) g.push({ sev: "high", piece: "help", text: "The help article needs the setup steps in order." });
+    if (!limits.length) g.push({ sev: "high", piece: "sales", text: "No limits written down. Every integration has some, and sales and support need them before launch." });
+    if (!clean(i.plans)) g.push({ sev: "med", piece: "list", text: "Say which plans get the integration." });
+    if (!c.logo && (c.ourpage || c.market || c.inapp)) g.push({ sev: "high", piece: "list", text: "No partner logo files. Every listing needs them." });
+    if (!c.shots) g.push({ sev: "med", piece: "help", text: "No setup screenshots. The help article marks where each one goes." });
+    if (!c.approve) g.push({ sev: "high", piece: "list", text: pa + " has not approved the copy. Nothing with its name goes live until it does." });
+    if (!c.support && size >= 2) g.push({ sev: "high", piece: "ann", text: "Support is not trained. Train them before the announcement, since the first questions arrive that day." });
+    else if (!c.support) g.push({ sev: "med", piece: "ann", text: "Support is not trained. Send them the help article and the limits at least." });
+    if (!c.video && size >= 3) g.push({ sev: "med", piece: "ann", text: "A large launch usually needs a short demo video for the launch post and the listing." });
+    if (!c.tested) g.push({ sev: "high", piece: "all", text: "Not tested on a real account yet. Run a full test before anything is announced." });
+    if (!c.ourpage && !c.market && !c.inapp) g.push({ sev: "med", piece: "list", text: "No listing places picked. Customers look for integrations in at least one of them." });
+
+    var pieces = [
+      { k: "list", name: "Listing copy" }, { k: "help", name: "Help article" }, { k: "ann", name: "Announcement" }, { k: "sales", name: "Sales one-liner" }
+    ].map(function (p) { p.gaps = g.filter(function (x) { return x.piece === p.k || x.piece === "all"; }).length; return p; });
+    var where = [c.ourpage ? "our integrations page" : "", c.market ? pa + "'s marketplace" : "", c.inapp ? "the in-app integrations screen" : ""].filter(Boolean);
+    return { input: i, us: us, pa: pa, size: size, sizeName: ["", "Small", "Medium", "Large"][size], listing: listing, help: help, ann: ann, sales: sales, gaps: g, pieces: pieces, where: where, TAG_MAX: TAG_MAX, SHORT_MAX: SHORT_MAX, hasShots: !!c.shots };
+  }
+
+  function toText(b) {
+    var L = b.listing, H = b.help, o = [];
+    o.push("INTEGRATION LAUNCH KIT: " + L.name.toUpperCase());
+    o.push("Launch size: " + b.sizeName + " | Listed on: " + (b.where.length ? b.where.join(", ") : "not picked yet"));
+    o.push("");
+    o.push("1. LISTING COPY");
+    o.push("  Name: " + L.name);
+    o.push("  Line (" + L.tagline.length + " of " + b.TAG_MAX + " characters): " + (L.tagline || "[missing]"));
+    o.push("  Short description (" + L.shortDesc.length + " of " + b.SHORT_MAX + "): " + (L.shortDesc || "[missing]"));
+    o.push("  What it does:"); L.jobs.forEach(function (j) { o.push("    - " + j); });
+    if (L.time || L.plans) o.push("  " + [L.time ? "Setup takes " + L.time.toLowerCase() + "." : "", L.plans ? "Available on " + L.plans + "." : ""].join(" ").trim());
+    if (L.limits.length) { o.push("  Good to know:"); L.limits.forEach(function (x) { o.push("    - " + x); }); }
+    o.push("");
+    o.push("2. HELP ARTICLE OUTLINE: " + H.title);
+    o.push("  Before you start:"); H.before.forEach(function (x) { o.push("    - " + x); });
+    o.push("  Steps:"); H.steps.forEach(function (s, n) { o.push("    " + (n + 1) + ". " + s + (b.hasShots ? "" : " [screenshot needed]")); });
+    o.push("  What syncs:"); H.syncs.forEach(function (x) { o.push("    - " + x); });
+    o.push("  What does not sync:"); H.notSync.forEach(function (x) { o.push("    - " + x); });
+    o.push("  Troubleshooting:"); H.trouble.forEach(function (x) { o.push("    - " + x); });
+    o.push("");
+    o.push("3. ANNOUNCEMENT");
+    b.ann.forEach(function (a) { o.push("  " + a.ch + ":"); a.text.split("\n").forEach(function (l) { o.push("    " + l); }); });
+    o.push("");
+    o.push("4. SALES ONE-LINER");
+    o.push("  " + b.sales.line);
+    o.push("  Discovery question: " + b.sales.question);
+    if (b.sales.notFor) o.push("  Set expectations: " + b.sales.notFor);
+    o.push("");
+    o.push("5. MISSING PIECES");
+    if (!b.gaps.length) o.push("  None found.");
+    b.gaps.forEach(function (g) { o.push("  [" + (g.sev === "high" ? "Fix first" : "Check") + "] " + g.text); });
+    return o.join("\n");
+  }
+
+  var PROMPT = [
+    "You are helping a product marketing manager finish the launch kit for a new software integration.",
+    "Below is the kit, approved by Product and the partner. Keep every claim as written. Do not add features, numbers, plans or customer names.",
+    "",
+    "Write:",
+    "1. Two tighter versions of the listing line, each 80 characters or fewer, and two versions of the short description, each 160 characters or fewer.",
+    "2. The full help article from the outline, in plain steps, keeping the limits section.",
+    "3. Three subject lines for the customer email.",
+    "4. A list of anything you would want to say that is not in the kit, so Product can confirm it.",
+    "",
+    "Write in plain words. No hype.",
+    "",
+    "KIT:"
+  ].join("\n");
+
+  return { build: build, toText: toText, PROMPT: PROMPT };
+})();
+
+(function () {
+  var root = document.getElementById("ik");
+  if (!root) return;
+  var EXAMPLE = {
+    us: "Tallowby (a made-up field service app)", partner: "Larkspan (a made-up accounting app)",
+    what: "Paid invoices in Tallowby sync to Larkspan as matched payments, so the books close without retyping",
+    who: "Owners and office managers at plumbing and heating businesses who keep their books in Larkspan",
+    jobs: "Sends each paid invoice to Larkspan with the customer and the job attached\nMatches card and bank payments to the right invoice\nKeeps tax lines and item names the same in both apps",
+    steps: "In Tallowby, open Settings, then Integrations\nChoose Larkspan and sign in with a Larkspan admin account\nMatch your Tallowby items to Larkspan accounts\nTurn on sync and send one test invoice",
+    time: "About 10 minutes", plans: "the Pro and Business plans",
+    limits: "One Larkspan company per Tallowby account\nSyncs paid invoices only, not estimates\nRefunds sync as notes, not as credit memos",
+    size: "medium",
+    c: { ourpage: true, market: true, inapp: true, logo: true, shots: true, video: false, approve: false, support: false, tested: true }
+  };
+  var BLANK = { us: "", partner: "", what: "", who: "", jobs: "", steps: "", time: "", plans: "", limits: "", size: "medium", c: {} };
+  var FIELDS = ["us", "partner", "what", "who", "jobs", "steps", "time", "plans", "limits"];
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var $ = function (s) { return root.querySelector(s); };
+  var lastGaps = {};
+
+  function load(d) {
+    FIELDS.forEach(function (k) { var el = root.querySelector('[name="' + k + '"]'); if (el) el.value = d[k] || ""; });
+    root.querySelectorAll('[name="size"]').forEach(function (r) { r.checked = r.value === d.size; });
+    root.querySelectorAll("[data-c]").forEach(function (x) { x.checked = !!d.c[x.getAttribute("data-c")]; });
+  }
+  function read() {
+    var o = {};
+    FIELDS.forEach(function (k) { var el = root.querySelector('[name="' + k + '"]'); o[k] = el ? el.value : ""; });
+    var s = root.querySelector('[name="size"]:checked'); o.size = s ? s.value : "medium";
+    o.c = {}; root.querySelectorAll("[data-c]").forEach(function (x) { o.c[x.getAttribute("data-c")] = x.checked; });
+    return o;
+  }
+  function cnt(n, max) { return '<b class="' + (n > max ? "ik-over" : "") + '">' + n + " of " + max + "</b>"; }
+
+  function render() {
+    var b = IK.build(read()), L = b.listing, H = b.help;
+    var miss = '<span class="ik-miss">Missing</span>';
+    $("#ik-title").textContent = L.name;
+    $("#ik-meta").innerHTML = "<span>" + b.sizeName + " launch</span><span>" + (b.where.length ? b.where.length + (b.where.length === 1 ? " listing place" : " listing places") : "no listing places") + "</span>";
+    $("#ik-pcs").innerHTML = b.pieces.map(function (p) {
+      var changed = lastGaps[p.k] != null && lastGaps[p.k] !== p.gaps;
+      return '<div class="ik-pc ' + (p.gaps ? "ik-part" : "ik-done") + (changed ? " ik-flash" : "") + '">' + (p.gaps ? p.gaps + (p.gaps === 1 ? " gap" : " gaps") : "ready") + "<b>" + p.name + "</b></div>";
+    }).join("");
+    b.pieces.forEach(function (p) { lastGaps[p.k] = p.gaps; });
+
+    $("#ik-s-list").innerHTML =
+      '<div class="ik-fld"><div><span>NAME</span></div><div>' + esc(L.name) + "</div></div>" +
+      '<div class="ik-fld"><div><span>LINE</span>' + cnt(L.tagline.length, b.TAG_MAX) + "</div><div>" + (L.tagline ? esc(L.tagline) : miss) + "</div></div>" +
+      '<div class="ik-fld"><div><span>SHORT DESCRIPTION</span>' + cnt(L.shortDesc.length, b.SHORT_MAX) + "</div><div>" + (L.shortDesc ? esc(L.shortDesc) : miss) + "</div></div>" +
+      '<div class="ik-fld"><div><span>LONG DESCRIPTION</span></div><div><h6>What it does</h6>' + (L.jobs.length ? "<ul>" + L.jobs.map(function (j) { return "<li>" + esc(j) + "</li>"; }).join("") + "</ul>" : miss) +
+      "<p>" + esc([L.time ? "Setup takes " + L.time.toLowerCase() + "." : "", L.plans ? "Available on " + L.plans + "." : ""].join(" ").trim()) + "</p>" +
+      "<h6>Good to know</h6>" + (L.limits.length ? "<ul>" + L.limits.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : miss) + "</div></div>";
+
+    var shot = b.hasShots ? "" : '<span class="ik-shot">screenshot needed</span>';
+    $("#ik-s-help").innerHTML = '<div class="ik-fld"><div><span>' + esc(H.title.toUpperCase()) + "</span></div><div>" +
+      "<h6>Before you start</h6><ul>" + H.before.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
+      "<h6>Steps</h6>" + (H.steps.length ? "<ol>" + H.steps.map(function (s) { return "<li>" + esc(s) + shot + "</li>"; }).join("") + "</ol>" : miss) +
+      "<h6>What syncs</h6>" + (H.syncs.length ? "<ul>" + H.syncs.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : miss) +
+      "<h6>What does not sync</h6>" + (H.notSync.length ? "<ul>" + H.notSync.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : miss) +
+      "<h6>Troubleshooting</h6><ul>" + H.trouble.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div></div>";
+
+    $("#ik-s-ann").innerHTML = b.ann.map(function (a) {
+      var body = a.text.split("\n").map(function (l) { return esc(l); }).join("<br>");
+      return '<div class="ik-fld"><div><span>' + esc(a.ch.toUpperCase()) + "</span>" + (a.max ? cnt(a.text.length, a.max) : "") + "</div><div>" + body + "</div></div>";
+    }).join("");
+
+    $("#ik-s-sales").innerHTML = '<div class="ik-fld"><div><span>SAY THIS</span></div><div>' + esc(b.sales.line) + '</div></div><div class="ik-fld"><div><span>ASK THIS</span></div><div>' + esc(b.sales.question) + "</div></div>" + (b.sales.notFor ? '<div class="ik-fld"><div><span>SET EXPECTATIONS</span></div><div>' + esc(b.sales.notFor) + "</div></div>" : "");
+
+    var high = b.gaps.filter(function (g) { return g.sev === "high"; }).length;
+    $("#ik-gapcount").textContent = b.gaps.length ? b.gaps.length + " missing" + (high ? ", " + high + " to fix first" : "") : "Kit complete";
+    $("#ik-gapcount").className = "ik-gc" + (high ? " ik-hi" : b.gaps.length ? " ik-md" : " ik-ok");
+    var sorted = b.gaps.slice().sort(function (x, y) { return (x.sev === "high" ? 0 : 1) - (y.sev === "high" ? 0 : 1); });
+    $("#ik-s-gaps").innerHTML = sorted.length ? sorted.map(function (g) { return '<li class="ik-g-' + g.sev + '"><span>' + (g.sev === "high" ? "Fix first" : "Check") + "</span>" + esc(g.text) + "</li>"; }).join("") : '<li class="ik-g-ok"><span>Clear</span>Every piece has what it needs. Send the kit to Product and the partner for sign-off.</li>';
+    root._b = b;
+  }
+
+  function copyText(txt, btn) {
+    var done = function () { var o = btn.textContent; btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fallback = function () {
+      var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+  }
+
+  load(EXAMPLE); render();
+  root.addEventListener("input", render);
+  root.addEventListener("change", render);
+  $("#ik-reset").addEventListener("click", function () { lastGaps = {}; load(EXAMPLE); render(); });
+  $("#ik-clear").addEventListener("click", function () { lastGaps = {}; load(BLANK); render(); });
+  $("#ik-copy").addEventListener("click", function () { copyText(IK.toText(root._b), this); });
+  $("#ik-copyai").addEventListener("click", function () { copyText(IK.PROMPT + "\n\n" + IK.toText(root._b), this); });
+  var pr = document.getElementById("ik-prompt"); if (pr) pr.textContent = IK.PROMPT + "\n\n[the kit goes here]";
+  var pb = document.getElementById("ikp-copyprompt"); if (pb) pb.addEventListener("click", function () { copyText(IK.PROMPT, this); });
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-partner-tiers.html"><span>TL-32 previous</span>Partner tiers</a><a href="../index.html#contents" style="text-align:right"><span>IX-1</span>All sheets</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

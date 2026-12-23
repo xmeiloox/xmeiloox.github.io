@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discount guardrails | Mei Loo</title>
+<meta name="description" content="Sets discount bands by deal size and approver, shows the lowest price and margin each approver can give, and flags deals outside policy.">
+<meta name="claude:search" content="Sets discount bands by deal size and approver, shows the lowest price and margin each approver can give, and flags deals outside policy.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#dg{--k-sig:var(--sig,#2446b5);--k-soft:var(--sig-soft,#dfe5f6);--k-ink:var(--ink,#14181a);--k-mute:var(--mute,#566065);--k-line:var(--line,#b4bbbd);--k-plate:var(--plate,#eef1f4);--k-bg:var(--bg,#ffffff);--k-mono:var(--mono,"IBM Plex Mono",monospace);--k-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--k-bad:#b3261e;--k-ok:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);margin:18px 0 10px}
+#dg *{box-sizing:border-box}
+#dg .k-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--k-line);background:var(--k-plate);font:500 12.5px var(--k-mono);color:var(--k-mute)}
+#dg .k-cap b{color:var(--k-sig);font-weight:500}
+#dg .k-in{padding:16px;border-right:1px solid var(--k-line);background:var(--k-plate);min-width:0}
+#dg .k-lab,#dg legend{display:block;font:600 14px var(--k-cond);margin:0 0 6px;padding:0}
+#dg fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+#dg .k-hint{display:block;font-size:12.5px;color:var(--k-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#dg .k-f{margin:0 0 12px}
+#dg input,#dg textarea,#dg select{width:100%;font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--k-line);background:var(--k-bg);color:var(--k-ink);min-width:0}
+#dg input[type=checkbox]{width:auto;accent-color:var(--k-sig)}
+#dg textarea{min-height:130px;resize:vertical}
+#dg input:focus,#dg textarea:focus,#dg select:focus{outline:2px solid var(--k-sig);outline-offset:-1px;border-color:var(--k-sig)}
+#dg .k-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+#dg .k-seg{display:flex;flex-wrap:wrap;gap:6px}
+#dg .k-seg label{position:relative;cursor:pointer}
+#dg .k-seg input{position:absolute;opacity:0;width:1px;height:1px}
+#dg .k-seg span{display:inline-block;padding:6px 10px;min-height:34px;border:1px solid var(--k-line);background:var(--k-bg);font-size:13.5px;transition:background .2s,color .2s,border-color .2s}
+#dg .k-seg input:checked+span{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#dg .k-seg input:focus-visible+span{outline:2px solid var(--k-sig);outline-offset:2px}
+#dg .k-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#dg button{font:600 14px var(--k-cond);padding:8px 14px;min-height:40px;border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);cursor:pointer;transition:transform .2s,background .2s}
+#dg button.k-pri{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#dg button:hover{transform:translateY(-2px)}
+#dg .k-out{padding:18px 20px 22px;min-width:0}
+#dg .k-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--k-ink);padding-bottom:10px;margin-bottom:12px}
+#dg .k-tb h3{margin:0;font:600 22px/1.15 var(--k-cond)}
+#dg .k-tb small{display:block;font:500 12px var(--k-mono);color:var(--k-sig);letter-spacing:.04em;margin-bottom:4px}
+#dg .k-sub{font-size:13px;color:var(--k-mute)}
+#dg .k-badge{align-self:start;font:500 12.5px var(--k-mono);padding:3px 8px;border:1px solid var(--k-line);white-space:nowrap}
+#dg .k-badge.k-hi{border-color:var(--k-bad);color:var(--k-bad)}
+#dg .k-badge.k-md{border-color:var(--k-sig);color:var(--k-sig)}
+#dg .k-badge.k-ok{border-color:var(--k-ok);color:var(--k-ok)}
+#dg .k-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--k-line);padding:10px 0;font-size:14.5px}
+#dg .k-sec>h4{margin:0;font:600 13px/1.3 var(--k-cond);text-transform:uppercase;letter-spacing:.03em}
+#dg .k-sec>h4 span{display:block;font:500 11.5px var(--k-mono);color:var(--k-sig);letter-spacing:0;text-transform:none}
+#dg .k-sec p{margin:0 0 4px}
+#dg .k-tw{overflow-x:auto;max-width:100%}
+#dg table{border-collapse:collapse;width:100%;font-size:13.5px}
+#dg th,#dg td{border-bottom:1px solid var(--k-line);padding:6px 8px;text-align:left;vertical-align:top}
+#dg th{font:600 12.5px var(--k-cond);text-transform:uppercase;letter-spacing:.03em;color:var(--k-mute)}
+#dg td.k-num,#dg th.k-num{text-align:right;font-family:var(--k-mono);white-space:nowrap}
+#dg td input{padding:4px 6px;text-align:right;font-family:var(--k-mono);min-width:52px}
+#dg .k-flags{list-style:none;margin:0;padding:0}
+#dg .k-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--k-sig);background:var(--k-plate)}
+#dg .k-flags li.k-f-hi{border-left-color:var(--k-bad)}
+#dg .k-flags li.k-f-ok{border-left-color:var(--k-ok)}
+#dg .k-flags li span{display:inline-block;font:500 11.5px var(--k-mono);margin-right:8px;color:var(--k-mute)}
+#dg .k-flags li.k-f-hi span{color:var(--k-bad)}
+#dg .k-chip{display:inline-block;font:500 11.5px var(--k-mono);padding:1px 6px;border:1px solid var(--k-line);margin:0 4px 4px 0;white-space:nowrap}
+#dg .k-chip.k-hi{border-color:var(--k-bad);color:var(--k-bad)}
+#dg .k-chip.k-md{border-color:var(--k-sig);color:var(--k-sig)}
+#dg .k-chip.k-ok{border-color:var(--k-ok);color:var(--k-ok)}
+#dg .k-card{border:1px solid var(--k-line);padding:10px 12px;margin:0 0 8px;font-size:13.5px;transition:transform .2s,border-color .2s}
+#dg .k-card:hover{transform:translateY(-2px);border-color:var(--k-ink)}
+#dg .k-card h5{margin:0 0 4px;font:600 15px/1.25 var(--k-cond);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#dg .k-card p{margin:3px 0 0}
+#dg .k-card.k-l-hi{border-left:4px solid var(--k-bad)}
+#dg .k-card.k-l-md{border-left:4px solid var(--k-sig)}
+#dg .k-card.k-l-ok{border-left:4px solid var(--k-ok)}
+#dg .k-m{color:var(--k-mute)}
+#dg .k-bar{height:6px;background:var(--k-plate);margin:6px 0 2px;position:relative;overflow:hidden}
+#dg .k-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--k-sig);transition:width .5s ease}
+#dg .k-bar i.k-hi{background:var(--k-bad)}
+#dg .k-bar i.k-ok{background:var(--k-ok)}
+#dg .k-flash{animation:dgflash 1.1s ease}
+@keyframes dgflash{0%{background:var(--k-soft);transform:translateY(-3px)}100%{background:transparent;transform:none}}
+@media(max-width:880px){#dg{grid-template-columns:minmax(0,1fr)}#dg .k-in{border-right:0;border-bottom:1px solid var(--k-line)}#dg .k-sec{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:reduce){#dg .k-flash{animation:none}#dg button:hover,#dg .k-card:hover{transform:none}#dg .k-seg span,#dg .k-card,#dg .k-bar i{transition:none}}
+.dgp-tb h1{margin:6px 0 10px}
+.dgp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.dgp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.dgp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.dgp-svg{max-width:760px;width:100%;height:auto;margin:10px 0 0}
+.dgp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.dgp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.dgp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.dgp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.dgp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+
+#dg .dg-band td:first-child{font-weight:600;white-space:nowrap}
+#dg .dg-band td.dg-cap input{border-color:var(--k-bad);color:var(--k-bad)}
+#dg .dg-ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px}
+#dg .dg-step{border:1px solid var(--k-line);padding:8px 10px;font-size:13px;position:relative;transition:transform .2s,border-color .2s}
+#dg .dg-step:hover{transform:translateY(-2px);border-color:var(--k-ink)}
+#dg .dg-step b{display:block;font:600 14px var(--k-cond)}
+#dg .dg-step .dg-p{display:block;font:600 18px var(--k-mono);margin:4px 0 0}
+#dg .dg-step.dg-low{border-color:var(--k-bad)}
+#dg .dg-step.dg-low .dg-p{color:var(--k-bad)}
+</style>
+<div class="sh dgp-tb" data-reveal><span class="code">TL-26</span><h1>Discount guardrails</h1>
+<p>Discounts leak margin one deal at a time, because each one looks small and each rep has a good reason. This tool sets discount bands by deal size and approver. It shows the lowest price each approver can give and the margin left at that price. Then it checks a list of open deals and flags the ones outside policy, with who has to sign.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-26 · HOW A DISCOUNT GETS APPROVED</span><b>the flow pauses where people decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Policy set</b><small>Bands by deal size and approver, plus a margin floor</small></div>
+<div class="st" data-step><b>Rep asks for a discount</b><small>Deal size, the discount and who they think signs</small></div>
+<div class="st" data-step><b>The tool checks it</b><small>Inside the band, over the approver's limit, or below the floor</small></div>
+<div class="st human" data-step="approve"><b>The right approver signs</b><small>Or trades for term, prepay or fewer seats</small><span class="wait">waits for a yes</span></div>
+<div class="st human" data-step="approve"><b>I review the pattern</b><small>Each quarter of deals, I check where the bands bend</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The tool checks the math. People with authority decide the price, and I own the policy.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-26.1</span><h2>What it does for a PMM</h2></div>
+<div class="dgp-cols" data-reveal>
+<p><b>It turns pricing policy into a table reps can read.</b> It shows three deal sizes, four approvers and the most each one can give. Reps see their own limit before they promise anything.</p>
+<p><b>It shows margin, not only price.</b> Every band shows the price it allows and the gross margin left. A band that drops below the margin floor turns red and gets capped.</p>
+<p><b>It sends each deal to the right person.</b> A deal over the rep's limit names the next approver who can sign. A deal below the floor goes back to the rep with a trade to offer instead.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-26.2</span><h2>Try it</h2><p>The example is a made-up software company with made-up deals and margins. Change a band, the margin floor or a deal and the checks update.</p></div>
+
+<div id="dg" data-reveal>
+<div class="k-cap"><span>TL-26 · DISCOUNT GUARDRAILS</span><b>made-up company and deals</b></div>
+<form class="k-in" onsubmit="return false" aria-label="Discount policy inputs">
+<div class="k-f"><label class="k-lab" for="dg-co">Company</label><input id="dg-co" name="company"></div>
+<div class="k-row">
+<div class="k-f"><label class="k-lab" for="dg-gm">Margin at list price<span class="k-hint">Gross margin, %</span></label><input id="dg-gm" name="gm" type="number" min="1" max="99"></div>
+<div class="k-f"><label class="k-lab" for="dg-floor">Margin floor<span class="k-hint">Never go below, %</span></label><input id="dg-floor" name="floor" type="number" min="0" max="98"></div>
+</div>
+<div class="k-row">
+<div class="k-f"><label class="k-lab" for="dg-b1">Small deal ends at<span class="k-hint">Yearly contract, $</span></label><input id="dg-b1" name="b1" type="number" min="1" step="1000"></div>
+<div class="k-f"><label class="k-lab" for="dg-b2">Large deal starts at<span class="k-hint">Yearly contract, $</span></label><input id="dg-b2" name="b2" type="number" min="1" step="1000"></div>
+</div>
+<fieldset><legend>Most each approver can give, %<span class="k-hint">By deal size. Each row should give more than the row above.</span></legend>
+<div class="k-tw"><table class="dg-band"><thead><tr><th>Approver</th><th class="k-num" id="dg-h0">Small</th><th class="k-num" id="dg-h1">Mid</th><th class="k-num" id="dg-h2">Large</th></tr></thead><tbody id="dg-bands"></tbody></table></div>
+</fieldset>
+<div class="k-f"><label class="k-lab" for="dg-deals">Open deals<span class="k-hint">One per line: deal, yearly list value in $, discount %, who is asked to sign.</span></label><textarea id="dg-deals" name="deals" rows="7"></textarea></div>
+<div class="k-f"><label class="k-lab" for="dg-calc">Price check for one deal<span class="k-hint">Yearly list value, $</span></label><input id="dg-calc" name="calc" type="number" min="0" step="1000"></div>
+<div class="k-btns"><button type="button" id="dg-reset">Load the example</button><button type="button" id="dg-clear">Clear the deals</button></div>
+</form>
+<div class="k-out" aria-live="polite">
+<div class="k-tb"><div><small>DEAL DESK REVIEW</small><h3 id="dg-title"></h3><span class="k-sub" id="dg-sub"></span></div><span id="dg-badge" class="k-badge"></span></div>
+<div class="k-sec"><h4><span>01</span>Lowest price by approver</h4><div><p class="k-m" id="dg-calcnote"></p><div class="dg-ladder" id="dg-ladder"></div></div></div>
+<div class="k-sec"><h4><span>02</span>Policy check</h4><ul class="k-flags" id="dg-policy"></ul></div>
+<div class="k-sec"><h4><span>03</span>Open deals</h4><div id="dg-out"></div></div>
+<div class="k-btns"><button type="button" class="k-pri" id="dg-copy">Copy the review</button><button type="button" id="dg-copyai">Copy the review with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-26.3</span><h2>How the bands and the floor meet</h2><p>Each approver can give more than the one before. The margin floor sits under all of them. In the example, Finance could give 45% on a large deal, but the floor stops every approver at 40%.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag dgp-svg" data-draw viewBox="0 0 760 250" role="img" aria-label="On a large deal in the example, a rep can give 10%, a sales manager 20%, the head of sales 30% and Finance 45%. The margin floor caps every approver at 40%, so the last 5 points of the Finance band are blocked.">
+<text class="fade" x="0" y="20" style="font-weight:600">Large deal: most each approver can give</text>
+<text class="fade" x="0" y="64">Rep</text>
+<line class="ln sig" x1="170" y1="60" x2="230" y2="60" style="stroke-width:10"/><text class="fade" x="240" y="64">10%</text>
+<text class="fade" x="0" y="104">Sales manager</text>
+<line class="ln sig" x1="170" y1="100" x2="290" y2="100" style="stroke-width:10"/><text class="fade" x="300" y="104">20%</text>
+<text class="fade" x="0" y="144">Head of sales</text>
+<line class="ln sig" x1="170" y1="140" x2="350" y2="140" style="stroke-width:10"/><text class="fade" x="360" y="144">30%</text>
+<text class="fade" x="0" y="184">Finance</text>
+<line class="ln sig" x1="170" y1="180" x2="410" y2="180" style="stroke-width:10"/>
+<line class="ln" x1="410" y1="180" x2="440" y2="180" style="stroke-width:10;stroke:#b3261e;stroke-dasharray:4 3"/><text class="fade" x="450" y="184">45%, capped at 40%</text>
+<line class="ln" x1="410" y1="40" x2="410" y2="210" style="stroke:#b3261e;stroke-width:2"/>
+<text class="fade" x="380" y="232" style="fill:#b3261e">margin floor: 40% off list</text>
+</svg>
+<p class="flowcap">Made-up example: 82% margin at list price and a 70% margin floor.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-26.4</span><h2>Where I approve</h2></div>
+<div class="dgp-cols" data-reveal>
+<p><b>I own the policy, not the deals.</b> I set the bands with Finance and the head of sales. The approvers decide each deal inside their limit.</p>
+<p><b>The floor is not a target.</b> If many deals land near the floor, the list price or the packaging is wrong. I take that pattern to the pricing review instead of moving the floor.</p>
+<p><b>Trades come before discounts.</b> When a deal is flagged, the first answer is a longer term, a prepay or a smaller package. A deeper discount is the last answer, not the first.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-26.5</span><h2>Where AI helps</h2><p>This step is optional. I copy the review with the prompt below into Claude, ChatGPT, Gemini or Grok. It drafts a short note to each rep with a flagged deal and suggests trades to offer instead of a deeper discount. It uses only the numbers in the review. I read every note before it goes to a rep.</p></div>
+<div class="dgp-prompt" data-reveal><div class="dgp-ph"><span>THE PROMPT</span><button type="button" id="dgp-copyprompt">Copy the prompt</button></div><pre id="dg-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-26.6</span><h2>Where it breaks</h2></div>
+<div class="dgp-cols" data-reveal>
+<p><b>One margin for every deal.</b> The tool uses one margin at list price. Deals with services, hardware or partner fees carry a different cost and need their own check.</p>
+<p><b>No term or prepay math yet.</b> A three-year deal with a prepay can earn a deeper discount than a one-year deal. This version treats every deal as one year.</p>
+<p><b>It trusts the deal list.</b> If a rep enters list value after a discount, the check is wrong. The numbers should come from the deal record, not from memory.</p>
+</div>
+
+<script>
+var DG = (function () {
+  var APPROVERS = ["Rep", "Sales manager", "Head of sales", "Finance"];
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+  function num(s) { var n = parseFloat(String(s == null ? "" : s).replace(/[$,%\s]/g, "")); return isNaN(n) ? null : n; }
+  function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+  function pct(n) { return (Math.round(n * 10) / 10).toLocaleString("en-US") + "%"; }
+  function floorCap(gm, floor) { if (floor >= gm) return 0; return Math.max(0, 100 * (1 - (100 - gm) / (100 - floor))); }
+  function marginAt(gm, d) { var price = 1 - d / 100; if (price <= 0) return -Infinity; return 100 * (1 - (1 - gm / 100) / price); }
+  function sizeOf(v, b1, b2) { return v < b1 ? 0 : v < b2 ? 1 : 2; }
+  function sizeName(i, b1, b2) { return ["Small, under " + money(b1), "Mid, " + money(b1) + " to " + money(b2), "Large, " + money(b2) + " and up"][i]; }
+  function matchApprover(s) {
+    var t = clean(s).toLowerCase(); if (!t) return -1;
+    for (var i = 0; i < APPROVERS.length; i++) { var a = APPROVERS[i].toLowerCase(); if (a === t || a.indexOf(t) === 0 || t.indexOf(a) === 0) return i; }
+    if (/vp|head|director/.test(t)) return 2; if (/cfo|finance/.test(t)) return 3; if (/manager|mgr/.test(t)) return 1; if (/rep|ae|account exec/.test(t)) return 0;
+    return -1;
+  }
+  function parseDeals(txt) {
+    return String(txt || "").split(/\n/).map(clean).filter(Boolean).map(function (line) {
+      var p = line.split(",").map(clean);
+      return { name: p[0] || "Unnamed deal", value: num(p[1]), disc: num(p[2]), who: p[3] || "", raw: line };
+    });
+  }
+  function policy(s) {
+    var cap = floorCap(s.gm, s.floor), out = [];
+    if (!(s.gm > 0 && s.gm < 100)) out.push({ sev: "high", text: "Add the gross margin at list price, between 1 and 99%." });
+    if (s.floor >= s.gm) out.push({ sev: "high", text: "The margin floor is at or above the margin at list price, so no discount is allowed." });
+    if (!(s.b1 > 0 && s.b2 > s.b1)) out.push({ sev: "high", text: "Set the small deal limit below the large deal limit." });
+    for (var c = 0; c < 3; c++) {
+      for (var a = 0; a < 4; a++) {
+        var v = s.bands[a][c];
+        if (v > cap + 0.05) out.push({ sev: "high", text: APPROVERS[a] + " can give " + pct(v) + " on " + ["small", "mid", "large"][c] + " deals, below the margin floor. Capped at " + pct(cap) + "." });
+        if (a > 0 && v < s.bands[a - 1][c]) out.push({ sev: "med", text: APPROVERS[a] + " can give less than " + APPROVERS[a - 1] + " on " + ["small", "mid", "large"][c] + " deals. Each approver should be able to give at least as much as the one below." });
+      }
+    }
+    for (var r = 0; r < 4; r++) if (s.bands[r][0] > s.bands[r][2]) out.push({ sev: "med", text: APPROVERS[r] + " can give more on small deals than on large ones. Small deals usually get less room." });
+    return { cap: cap, flags: out };
+  }
+  function limit(s, a, c, cap) { return Math.min(s.bands[a][c], cap); }
+  function check(s) {
+    var pol = policy(s), cap = pol.cap;
+    var deals = parseDeals(s.deals).map(function (d) {
+      var r = { deal: d, status: "ok", note: "", next: "" };
+      if (d.value == null || d.disc == null) { r.status = "bad"; r.note = "Needs a list value and a discount."; return r; }
+      var c = sizeOf(d.value, s.b1, s.b2), a = matchApprover(d.who);
+      r.size = c; r.price = d.value * (1 - d.disc / 100); r.margin = marginAt(s.gm, d.disc);
+      if (d.disc > cap + 0.05) { r.status = "floor"; r.note = "Below the margin floor. No approver can give " + pct(d.disc) + ". Highest allowed is " + pct(cap) + ", or " + money(d.value * (1 - cap / 100)) + "."; return r; }
+      var need = -1; for (var i = 0; i < 4; i++) if (limit(s, i, c, cap) + 0.05 >= d.disc) { need = i; break; }
+      if (need < 0) { r.status = "none"; var top = limit(s, 3, c, cap); r.note = "Outside every band for a " + ["small", "mid", "large"][c] + " deal. The most anyone can give is " + pct(top) + ", or " + money(d.value * (1 - top / 100)) + "."; return r; }
+      r.need = need;
+      if (a < 0) { r.status = "route"; r.note = "No approver named. " + APPROVERS[need] + " can sign this."; return r; }
+      if (a < need) { r.status = "route"; r.note = "Over the " + APPROVERS[a].toLowerCase() + " limit of " + pct(limit(s, a, c, cap)) + ". Send to " + APPROVERS[need].toLowerCase() + "."; return r; }
+      r.note = "Inside policy. " + APPROVERS[a] + " can approve up to " + pct(limit(s, a, c, cap)) + (a > need ? ". " + APPROVERS[need] + " could approve this too, so it can go to them." : ".");
+      return r;
+    });
+    var flagged = deals.filter(function (r) { return r.status !== "ok"; }).length;
+    return { cap: cap, policy: pol.flags, deals: deals, flagged: flagged };
+  }
+  function ladder(s, value) {
+    var cap = floorCap(s.gm, s.floor), c = sizeOf(value, s.b1, s.b2);
+    return { size: c, rows: APPROVERS.map(function (n, a) {
+      var raw = s.bands[a][c], d = Math.min(raw, cap);
+      return { who: n, disc: d, capped: raw > cap + 0.05, price: value * (1 - d / 100), margin: marginAt(s.gm, d) };
+    }) };
+  }
+  function toText(s, r, lad) {
+    var o = [];
+    o.push("DEAL DESK REVIEW" + (clean(s.company) ? ": " + clean(s.company) : ""));
+    o.push("Margin at list price: " + pct(s.gm) + ". Margin floor: " + pct(s.floor) + ". Deepest discount the floor allows: " + pct(r.cap) + ".");
+    o.push("");
+    o.push("BANDS (most each approver can give)");
+    APPROVERS.forEach(function (n, a) { o.push("  " + n + ": small " + pct(Math.min(s.bands[a][0], r.cap)) + ", mid " + pct(Math.min(s.bands[a][1], r.cap)) + ", large " + pct(Math.min(s.bands[a][2], r.cap))); });
+    o.push("  Small deals: under " + money(s.b1) + ". Large deals: " + money(s.b2) + " and up.");
+    if (lad && s.calc > 0) {
+      o.push(""); o.push("LOWEST PRICE BY APPROVER for a " + money(s.calc) + " deal");
+      lad.rows.forEach(function (x) { o.push("  " + x.who + ": " + money(x.price) + " at " + pct(x.disc) + " off, margin " + pct(x.margin) + (x.capped ? " (capped by the floor)" : "")); });
+    }
+    o.push(""); o.push("POLICY CHECK");
+    if (!r.policy.length) o.push("  No problems with the bands.");
+    r.policy.forEach(function (f) { o.push("  [" + (f.sev === "high" ? "Fix" : "Check") + "] " + f.text); });
+    o.push(""); o.push("OPEN DEALS: " + r.flagged + " of " + r.deals.length + " flagged");
+    r.deals.forEach(function (x) {
+      var d = x.deal;
+      o.push("  " + d.name + (d.value != null ? " | list " + money(d.value) : "") + (d.disc != null ? " | " + pct(d.disc) + " off" : "") + (x.price != null ? " | price " + money(x.price) + " | margin " + pct(x.margin) : "") + (d.who ? " | asked: " + d.who : ""));
+      o.push("    " + (x.status === "ok" ? "OK. " : "FLAG. ") + x.note);
+    });
+    return o.join("\n");
+  }
+  var PROMPT = [
+    "You are helping a product marketing manager run a deal desk review.",
+    "Below is the discount policy and a list of open deals with the result of each check. Use only these numbers. Do not invent prices, customers or terms.",
+    "",
+    "For each flagged deal, draft a short note to the rep (under 80 words) that:",
+    "1. Says what the policy allows for this deal and who can sign it.",
+    "2. Suggests two trades to offer the buyer instead of a deeper discount, such as a longer term, a prepay, fewer seats or a smaller package.",
+    "3. Ends with the next step for the rep.",
+    "",
+    "Then list any pattern across the deals that suggests the bands or list prices need a review.",
+    "Write in plain words. No hype. If a number you need is missing, say so instead of guessing.",
+    "",
+    "REVIEW:"
+  ].join("\n");
+  return { check: check, ladder: ladder, toText: toText, floorCap: floorCap, marginAt: marginAt, APPROVERS: APPROVERS, PROMPT: PROMPT, sizeName: sizeName, money: money, pct: pct };
+})();
+if (typeof module !== "undefined") module.exports = DG;
+
+(function () {
+  var root = document.getElementById("dg");
+  if (!root) return;
+  var EXAMPLE = {
+    company: "Quillmere (a made-up company)", gm: 82, floor: 70, b1: 25000, b2: 100000, calc: 60000,
+    bands: [[5, 10, 10], [10, 15, 20], [15, 25, 30], [20, 30, 45]],
+    deals: ["Northgate Clinics, 18000, 8, Rep", "Harborline Vet Group, 60000, 12, Sales manager", "Ashcombe Dental Partners, 140000, 35, Head of sales", "Kestrel Home Services, 42000, 28, Finance", "Mossbank Physio, 9000, 25, Finance", "Elmstead Care, 210000, 42, Finance"].join("\n")
+  };
+  var $ = function (s) { return root.querySelector(s); };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var lastStatus = {};
+  function copyText(txt, btn) {
+    var o = btn.getAttribute("data-label") || btn.textContent; btn.setAttribute("data-label", o);
+    var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fallback = function () {
+      var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+  }
+  function buildBands(b) {
+    $("#dg-bands").innerHTML = DG.APPROVERS.map(function (n, a) {
+      return "<tr><td>" + esc(n) + "</td>" + [0, 1, 2].map(function (c) {
+        return '<td class="k-num"><input type="number" min="0" max="100" step="1" aria-label="' + esc(n) + " " + ["small", "mid", "large"][c] + ' deals" data-a="' + a + '" data-c="' + c + '" value="' + (b[a][c]) + '"></td>';
+      }).join("") + "</tr>";
+    }).join("");
+  }
+  function load(d) {
+    ["company", "gm", "floor", "b1", "b2", "calc", "deals"].forEach(function (k) { var el = root.querySelector('[name="' + k + '"]'); if (el) el.value = d[k] == null ? "" : d[k]; });
+    buildBands(d.bands);
+  }
+  function n(k) { var v = parseFloat(root.querySelector('[name="' + k + '"]').value); return isNaN(v) ? 0 : v; }
+  function read() {
+    var bands = [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]];
+    root.querySelectorAll("#dg-bands input").forEach(function (i) { var v = parseFloat(i.value); bands[+i.dataset.a][+i.dataset.c] = isNaN(v) ? 0 : v; });
+    return { company: $("#dg-co").value, gm: n("gm"), floor: n("floor"), b1: n("b1"), b2: n("b2"), calc: n("calc"), deals: $("#dg-deals").value, bands: bands };
+  }
+  function render() {
+    var s = read(), r = DG.check(s), lad = s.calc > 0 ? DG.ladder(s, s.calc) : null;
+    $("#dg-title").textContent = String(s.company || "Untitled company").replace(/\s*\(.*\)\s*$/, "");
+    $("#dg-sub").textContent = "Margin " + DG.pct(s.gm) + " at list, floor " + DG.pct(s.floor) + ", deepest discount " + DG.pct(r.cap);
+    $("#dg-h0").textContent = "Small"; $("#dg-h1").textContent = "Mid"; $("#dg-h2").textContent = "Large";
+    root.querySelectorAll("#dg-bands input").forEach(function (i) { i.parentNode.classList.toggle("dg-cap", parseFloat(i.value) > r.cap + 0.05); });
+    var b = $("#dg-badge");
+    b.textContent = r.deals.length ? r.flagged + " of " + r.deals.length + " deals flagged" : "No deals entered";
+    b.className = "k-badge" + (r.flagged ? " k-hi" : r.deals.length ? " k-ok" : "");
+    if (lad) {
+      $("#dg-calcnote").textContent = "A " + DG.money(s.calc) + " deal is " + DG.sizeName(lad.size, s.b1, s.b2).toLowerCase() + ".";
+      $("#dg-ladder").innerHTML = lad.rows.map(function (x) {
+        return '<div class="dg-step' + (x.capped ? " dg-low" : "") + '"><b>' + esc(x.who) + "</b>up to " + DG.pct(x.disc) + ' off<span class="dg-p">' + DG.money(x.price) + '</span><span class="k-m">margin ' + DG.pct(x.margin) + (x.capped ? ", capped by the floor" : "") + "</span></div>";
+      }).join("");
+    } else { $("#dg-calcnote").textContent = "Enter a yearly list value to see the lowest price each approver can give."; $("#dg-ladder").innerHTML = ""; }
+    $("#dg-policy").innerHTML = r.policy.length ? r.policy.map(function (f) { return '<li class="k-f-' + (f.sev === "high" ? "hi" : "md") + '"><span>' + (f.sev === "high" ? "Fix" : "Check") + "</span>" + esc(f.text) + "</li>"; }).join("") : '<li class="k-f-ok"><span>Clear</span>Every band sits above the margin floor and climbs by approver.</li>';
+    var cls = { ok: "ok", route: "md", none: "hi", floor: "hi", bad: "hi" }, word = { ok: "Inside policy", route: "Needs a higher approver", none: "Outside every band", floor: "Below the margin floor", bad: "Missing numbers" };
+    $("#dg-out").innerHTML = r.deals.length ? r.deals.map(function (x) {
+      var d = x.deal, changed = lastStatus[d.name] && lastStatus[d.name] !== x.status;
+      lastStatus[d.name] = x.status;
+      return '<div class="k-card k-l-' + cls[x.status] + (changed && !reduce ? " k-flash" : "") + '"><h5><span>' + esc(d.name) + '</span><span class="k-chip k-' + cls[x.status] + '">' + word[x.status] + "</span></h5>" +
+        '<p class="k-m">' + (d.value != null ? "List " + DG.money(d.value) : "") + (d.disc != null ? ", " + DG.pct(d.disc) + " off" : "") + (x.price != null ? ", price " + DG.money(x.price) + ", margin " + DG.pct(x.margin) : "") + (d.who ? ". Asked: " + esc(d.who) : "") + "</p><p>" + esc(x.note) + "</p></div>";
+    }).join("") : '<p class="k-m">Add one deal per line to check it against the bands.</p>';
+    root._r = { s: s, r: r, lad: lad };
+  }
+  load(EXAMPLE); render();
+  root.addEventListener("input", render);
+  $("#dg-copy").addEventListener("click", function () { var x = root._r; copyText(DG.toText(x.s, x.r, x.lad), this); });
+  $("#dg-copyai").addEventListener("click", function () { var x = root._r; copyText(DG.PROMPT + "\n\n" + DG.toText(x.s, x.r, x.lad), this); });
+  $("#dg-reset").addEventListener("click", function () { lastStatus = {}; load(EXAMPLE); render(); });
+  $("#dg-clear").addEventListener("click", function () { $("#dg-deals").value = ""; render(); });
+  var pr = document.getElementById("dg-prompt"); if (pr) pr.textContent = DG.PROMPT + "\n\n[the review goes here]";
+  var pb = document.getElementById("dgp-copyprompt"); if (pb) pb.addEventListener("click", function () { copyText(DG.PROMPT, this); });
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-price-sensitivity.html"><span>TL-25 previous</span>Price sensitivity</a><a href="tool-upgrade-path.html" style="text-align:right"><span>TL-27 next</span>Upgrade path</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upgrade path | Mei Loo</title>
+<meta name="description" content="Maps what pushes a customer from each package to the next (usage limits, seats, features) and flags dead ends.">
+<meta name="claude:search" content="Maps what pushes a customer from each package to the next (usage limits, seats, features) and flags dead ends.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#up{--k-sig:var(--sig,#2446b5);--k-soft:var(--sig-soft,#dfe5f6);--k-ink:var(--ink,#14181a);--k-mute:var(--mute,#566065);--k-line:var(--line,#b4bbbd);--k-plate:var(--plate,#eef1f4);--k-bg:var(--bg,#ffffff);--k-mono:var(--mono,"IBM Plex Mono",monospace);--k-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--k-bad:#b3261e;--k-ok:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);margin:18px 0 10px}
+#up *{box-sizing:border-box}
+#up .k-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--k-line);background:var(--k-plate);font:500 12.5px var(--k-mono);color:var(--k-mute)}
+#up .k-cap b{color:var(--k-sig);font-weight:500}
+#up .k-in{padding:16px;border-right:1px solid var(--k-line);background:var(--k-plate);min-width:0}
+#up .k-lab,#up legend{display:block;font:600 14px var(--k-cond);margin:0 0 6px;padding:0}
+#up fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+#up .k-hint{display:block;font-size:12.5px;color:var(--k-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#up .k-f{margin:0 0 12px}
+#up input,#up textarea,#up select{width:100%;font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--k-line);background:var(--k-bg);color:var(--k-ink);min-width:0}
+#up input[type=checkbox]{width:auto;accent-color:var(--k-sig)}
+#up textarea{min-height:130px;resize:vertical}
+#up input:focus,#up textarea:focus,#up select:focus{outline:2px solid var(--k-sig);outline-offset:-1px;border-color:var(--k-sig)}
+#up .k-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+#up .k-seg{display:flex;flex-wrap:wrap;gap:6px}
+#up .k-seg label{position:relative;cursor:pointer}
+#up .k-seg input{position:absolute;opacity:0;width:1px;height:1px}
+#up .k-seg span{display:inline-block;padding:6px 10px;min-height:34px;border:1px solid var(--k-line);background:var(--k-bg);font-size:13.5px;transition:background .2s,color .2s,border-color .2s}
+#up .k-seg input:checked+span{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#up .k-seg input:focus-visible+span{outline:2px solid var(--k-sig);outline-offset:2px}
+#up .k-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#up button{font:600 14px var(--k-cond);padding:8px 14px;min-height:40px;border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);cursor:pointer;transition:transform .2s,background .2s}
+#up button.k-pri{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#up button:hover{transform:translateY(-2px)}
+#up .k-out{padding:18px 20px 22px;min-width:0}
+#up .k-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--k-ink);padding-bottom:10px;margin-bottom:12px}
+#up .k-tb h3{margin:0;font:600 22px/1.15 var(--k-cond)}
+#up .k-tb small{display:block;font:500 12px var(--k-mono);color:var(--k-sig);letter-spacing:.04em;margin-bottom:4px}
+#up .k-sub{font-size:13px;color:var(--k-mute)}
+#up .k-badge{align-self:start;font:500 12.5px var(--k-mono);padding:3px 8px;border:1px solid var(--k-line);white-space:nowrap}
+#up .k-badge.k-hi{border-color:var(--k-bad);color:var(--k-bad)}
+#up .k-badge.k-md{border-color:var(--k-sig);color:var(--k-sig)}
+#up .k-badge.k-ok{border-color:var(--k-ok);color:var(--k-ok)}
+#up .k-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--k-line);padding:10px 0;font-size:14.5px}
+#up .k-sec>h4{margin:0;font:600 13px/1.3 var(--k-cond);text-transform:uppercase;letter-spacing:.03em}
+#up .k-sec>h4 span{display:block;font:500 11.5px var(--k-mono);color:var(--k-sig);letter-spacing:0;text-transform:none}
+#up .k-sec p{margin:0 0 4px}
+#up .k-tw{overflow-x:auto;max-width:100%}
+#up table{border-collapse:collapse;width:100%;font-size:13.5px}
+#up th,#up td{border-bottom:1px solid var(--k-line);padding:6px 8px;text-align:left;vertical-align:top}
+#up th{font:600 12.5px var(--k-cond);text-transform:uppercase;letter-spacing:.03em;color:var(--k-mute)}
+#up td.k-num,#up th.k-num{text-align:right;font-family:var(--k-mono);white-space:nowrap}
+#up td input{padding:4px 6px;text-align:right;font-family:var(--k-mono);min-width:52px}
+#up .k-flags{list-style:none;margin:0;padding:0}
+#up .k-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--k-sig);background:var(--k-plate)}
+#up .k-flags li.k-f-hi{border-left-color:var(--k-bad)}
+#up .k-flags li.k-f-ok{border-left-color:var(--k-ok)}
+#up .k-flags li span{display:inline-block;font:500 11.5px var(--k-mono);margin-right:8px;color:var(--k-mute)}
+#up .k-flags li.k-f-hi span{color:var(--k-bad)}
+#up .k-chip{display:inline-block;font:500 11.5px var(--k-mono);padding:1px 6px;border:1px solid var(--k-line);margin:0 4px 4px 0;white-space:nowrap}
+#up .k-chip.k-hi{border-color:var(--k-bad);color:var(--k-bad)}
+#up .k-chip.k-md{border-color:var(--k-sig);color:var(--k-sig)}
+#up .k-chip.k-ok{border-color:var(--k-ok);color:var(--k-ok)}
+#up .k-card{border:1px solid var(--k-line);padding:10px 12px;margin:0 0 8px;font-size:13.5px;transition:transform .2s,border-color .2s}
+#up .k-card:hover{transform:translateY(-2px);border-color:var(--k-ink)}
+#up .k-card h5{margin:0 0 4px;font:600 15px/1.25 var(--k-cond);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#up .k-card p{margin:3px 0 0}
+#up .k-card.k-l-hi{border-left:4px solid var(--k-bad)}
+#up .k-card.k-l-md{border-left:4px solid var(--k-sig)}
+#up .k-card.k-l-ok{border-left:4px solid var(--k-ok)}
+#up .k-m{color:var(--k-mute)}
+#up .k-bar{height:6px;background:var(--k-plate);margin:6px 0 2px;position:relative;overflow:hidden}
+#up .k-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--k-sig);transition:width .5s ease}
+#up .k-bar i.k-hi{background:var(--k-bad)}
+#up .k-bar i.k-ok{background:var(--k-ok)}
+#up .k-flash{animation:upflash 1.1s ease}
+@keyframes upflash{0%{background:var(--k-soft);transform:translateY(-3px)}100%{background:transparent;transform:none}}
+@media(max-width:880px){#up{grid-template-columns:minmax(0,1fr)}#up .k-in{border-right:0;border-bottom:1px solid var(--k-line)}#up .k-sec{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:reduce){#up .k-flash{animation:none}#up button:hover,#up .k-card:hover{transform:none}#up .k-seg span,#up .k-card,#up .k-bar i{transition:none}}
+.upp-tb h1{margin:6px 0 10px}
+.upp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.upp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.upp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.upp-svg{max-width:760px;width:100%;height:auto;margin:10px 0 0}
+.upp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.upp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.upp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.upp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.upp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+
+#up .up-pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:0 0 12px}
+#up .up-card{border:1px solid var(--k-line);background:var(--k-bg);padding:10px}
+#up .up-card .k-f{margin:0 0 8px}
+#up .up-card .k-lab{font-size:13px;margin-bottom:3px}
+#up .up-card textarea{min-height:96px}
+#up .k-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#up .up-card input[name$="name"]{font:600 15px var(--k-cond)}
+#up .up-path{list-style:none;margin:0;padding:0}
+#up .up-path>li{border:1px solid var(--k-line);border-left:4px solid var(--k-line);padding:10px 12px;margin:0 0 10px;font-size:13.5px;transition:transform .2s,border-color .2s}
+#up .up-path>li:hover{transform:translateY(-2px)}
+#up .up-path>li.up-strong{border-left-color:var(--k-ok)}
+#up .up-path>li.up-medium{border-left-color:var(--k-sig)}
+#up .up-path>li.up-weak{border-left-color:#a16207}
+#up .up-path>li.up-dead{border-left-color:var(--k-bad);background:#fbf3f2}
+#up .up-hd{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+#up .up-hd b{font:600 16px var(--k-cond)}
+#up .up-arrow{color:var(--k-sig);margin:0 6px}
+#up .up-trig{display:grid;grid-template-columns:88px minmax(0,1fr);gap:2px 10px;margin:8px 0 0}
+#up .up-trig dt{font:500 12px var(--k-mono);color:var(--k-mute);padding-top:2px}
+#up .up-trig dd{margin:0}
+#up .k-chip.up-w{border-color:#a16207;color:#a16207}
+</style>
+<div class="sh upp-tb" data-reveal><span class="code">TL-27</span><h1>Upgrade path</h1>
+<p>A good package lineup moves customers up as they grow. A bad one leaves them stuck on a tier with no reason to move, or blocks them hard enough that they leave. This tool maps what pushes a customer from each package to the next: usage limits, seats and features. It flags the steps where nothing pushes, which I call dead ends.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-27 · HOW AN UPGRADE PATH GETS CHECKED</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Packages in</b><small>Price, seats, usage limit and features for each</small></div>
+<div class="st" data-step><b>Real usage in</b><small>What a typical customer on each package uses</small></div>
+<div class="st" data-step><b>The tool maps each step</b><small>What pushes, how hard, and the price jump</small></div>
+<div class="st human" data-step="approve"><b>I decide the fix</b><small>Move a limit, move a feature or add a step</small><span class="wait">waits for my yes</span></div>
+<div class="st human" data-step="approve"><b>Product and Finance sign off</b><small>Before any package changes for customers</small><span class="wait">waits for a yes</span></div>
+</div>
+<p class="flowcap">The tool shows where the path is weak. I choose the fix with Product and Finance.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-27.1</span><h2>What it does for a PMM</h2></div>
+<div class="upp-cols" data-reveal>
+<p><b>It compares limits with real usage.</b> A limit only pushes an upgrade if customers get close to it. The tool shows how full each limit is for a typical customer on that package.</p>
+<p><b>It names what pushes each step.</b> Usage, seats and new features each get a strength. A step with a strong push is a path, and a step with only one new feature and no pressure is a dead end.</p>
+<p><b>It flags price jumps and hard walls.</b> A big jump backed only by features stalls. A customer already over a limit is blocked, not nudged, and that is a churn risk.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-27.2</span><h2>Try it</h2><p>The example is a made-up booking app for fitness studios, with made-up prices and usage. Leave a limit blank to make it unlimited. Change a limit or move a feature and the path redraws.</p></div>
+
+<div id="up" data-reveal>
+<div class="k-cap"><span>TL-27 · UPGRADE PATH</span><b>made-up company, packages and usage</b></div>
+<form class="k-in" onsubmit="return false" aria-label="Package inputs">
+<div class="k-row">
+<div class="k-f"><label class="k-lab" for="up-co">Company</label><input id="up-co" name="company"></div>
+<div class="k-f"><label class="k-lab" for="up-unit">Usage is counted in<span class="k-hint">The main limit, such as bookings a month</span></label><input id="up-unit" name="unit"></div>
+</div>
+<div class="up-pk" id="up-pk"></div>
+<div class="k-btns"><button type="button" id="up-reset">Load the example</button></div>
+</form>
+<div class="k-out" aria-live="polite">
+<div class="k-tb"><div><small>UPGRADE PATH MAP</small><h3 id="up-title"></h3><span class="k-sub" id="up-sub"></span></div><span id="up-badge" class="k-badge"></span></div>
+<div class="k-sec"><h4><span>01</span>Each step up</h4><ol class="up-path" id="up-path"></ol></div>
+<div class="k-sec"><h4><span>02</span>What to fix</h4><ul class="k-flags" id="up-flags"></ul></div>
+<div class="k-btns"><button type="button" class="k-pri" id="up-copy">Copy the map</button><button type="button" id="up-copyai">Copy the map with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-27.3</span><h2>How a step earns its strength</h2><p>Pressure is how full a limit is for a typical customer. The tool reads the strongest push on each step, then checks the features and the price jump.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag upp-svg" data-draw viewBox="0 0 760 230" role="img" aria-label="In the example, Starter to Team is strong because seats and bookings are both nearly full. Team to Business is weak because limits are far away and only features pull. Business to Enterprise is a dead end because usage is unlimited, seats are a third full and one feature is new.">
+<rect class="ln" x="0" y="150" width="150" height="50" style="fill:none;stroke-width:1.5"/><text class="fade" x="12" y="180">Starter</text>
+<rect class="ln" x="200" y="105" width="150" height="95" style="fill:none;stroke-width:1.5"/><text class="fade" x="212" y="135">Team</text>
+<rect class="ln" x="400" y="60" width="150" height="140" style="fill:none;stroke-width:1.5"/><text class="fade" x="412" y="90">Business</text>
+<rect class="ln" x="600" y="15" width="150" height="185" style="fill:none;stroke-width:1.5"/><text class="fade" x="612" y="45">Enterprise</text>
+<line class="ln" x1="150" y1="160" x2="200" y2="140" style="stroke:#1f6b4a;stroke-width:4"/>
+<line class="ln" x1="350" y1="115" x2="400" y2="95" style="stroke:#a16207;stroke-width:2;stroke-dasharray:6 4"/>
+<line class="ln" x1="550" y1="70" x2="575" y2="60" style="stroke:#b3261e;stroke-width:2"/>
+<line class="ln" x1="570" y1="50" x2="582" y2="70" style="stroke:#b3261e;stroke-width:2"/>
+<text class="fade" x="140" y="222" style="fill:#1f6b4a">strong</text>
+<text class="fade" x="340" y="222" style="fill:#a16207">weak</text>
+<text class="fade" x="530" y="222" style="fill:#b3261e">dead end</text>
+</svg>
+<p class="flowcap">Strong: a limit is 80% full or more. Medium: 50 to 79% full. Weak: features pull but no limit pushes. Dead end: no push and one new feature or none.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-27.4</span><h2>Where I approve</h2></div>
+<div class="upp-cols" data-reveal>
+<p><b>I pick the fix.</b> A dead end can be fixed by lowering a limit, moving a feature down a tier or adding a step between two packages. Each fix has a cost, and I weigh it with Product.</p>
+<p><b>Usage numbers come from Product.</b> The typical usage on each package comes from the product's own reports, not from my guess. I check them with the product analyst first.</p>
+<p><b>Current customers come first.</b> A lower limit can push upgrades and also break trust. Any change for current customers gets a grandfather rule and a notice plan before it ships.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-27.5</span><h2>Where AI helps</h2><p>This step is optional. I copy the map with the prompt below into Claude, ChatGPT, Gemini or Grok. It suggests two fixes for each weak step and writes the in-app message a customer sees near a limit. It must use only the packages and numbers in the map. I review every suggestion before it reaches Product.</p></div>
+<div class="upp-prompt" data-reveal><div class="upp-ph"><span>THE PROMPT</span><button type="button" id="upp-copyprompt">Copy the prompt</button></div><pre id="up-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-27.6</span><h2>Where it breaks</h2></div>
+<div class="upp-cols" data-reveal>
+<p><b>A typical customer hides the spread.</b> One number per package misses the customers near the edge. The heavy users on a tier are the ones about to upgrade, so I look at the spread too.</p>
+<p><b>Features are counted, not weighed.</b> The tool treats every new feature the same. A feature buyers ask for in every deal pulls far harder than one nobody uses.</p>
+<p><b>Sales-led upgrades are missing.</b> Enterprise moves often come from security reviews or a new buyer, not from limits. The map shows self-serve pressure only.</p>
+</div>
+
+<script>
+var UP = (function () {
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+  function num(s) { var t = String(s == null ? "" : s).replace(/[$,\s]/g, ""); if (t === "") return null; var n = parseFloat(t); return isNaN(n) ? null : n; }
+  function fmt(n) { return Math.round(n).toLocaleString("en-US"); }
+  function feats(s) { return String(s || "").split(/[,;\n]/).map(clean).filter(Boolean); }
+  function press(use, lim) { if (lim == null || lim <= 0 || use == null) return null; return use / lim; }
+  function level(p) { return p == null ? "none" : p > 1 ? "over" : p >= 0.8 ? "strong" : p >= 0.5 ? "medium" : "low"; }
+  function analyze(pk, unit) {
+    unit = clean(unit) || "units";
+    var steps = [], flags = [];
+    for (var i = 0; i < pk.length - 1; i++) {
+      var a = pk[i], b = pk[i + 1];
+      var fa = feats(a.features).map(function (x) { return x.toLowerCase(); });
+      var newF = feats(b.features).filter(function (x) { return fa.indexOf(x.toLowerCase()) < 0; });
+      var su = press(a.usage, a.limit), ss = press(a.tseats, a.seats);
+      var lu = level(su), ls = level(ss);
+      var usageUp = a.limit != null && (b.limit == null || b.limit > a.limit);
+      var seatUp = a.seats != null && (b.seats == null || b.seats > a.seats);
+      if (!usageUp) lu = a.limit == null ? "none" : "flat";
+      if (!seatUp) ls = a.seats == null ? "none" : "flat";
+      var rank = { over: 3, strong: 3, medium: 2, low: 1, none: 0, flat: 0 };
+      var push = Math.max(rank[lu], rank[ls]);
+      var strength = push >= 3 ? "strong" : push === 2 ? "medium" : newF.length >= 2 ? "weak" : "dead";
+      var jump = a.price > 0 && b.price > 0 ? b.price / a.price : null;
+      var st = { from: a.name, to: b.name, newF: newF, su: su, ss: ss, lu: lu, ls: ls, strength: strength, jump: jump, a: a, b: b };
+      steps.push(st);
+      var label = a.name + " to " + b.name;
+      if (strength === "dead") flags.push({ sev: "high", text: label + " is a dead end. No limit is close for a typical " + a.name + " customer and " + (newF.length ? "only one feature is new" : "no feature is new") + ". Lower a limit on " + a.name + " or move a sought-after feature up to " + b.name + "." });
+      if (strength === "weak") flags.push({ sev: "med", text: label + " relies on features alone. Limits sit far above what " + a.name + " customers use, so nothing in their day pushes the move." });
+      if (lu === "over") flags.push({ sev: "high", text: "Typical " + a.name + " customers are already over the " + fmt(a.limit) + " " + unit + " limit. They are blocked, not nudged. Check overage rules or raise the limit before they churn." });
+      if (ls === "over") flags.push({ sev: "high", text: "Typical " + a.name + " customers need more seats than the package includes. Seat walls this hard push some teams to share logins or leave." });
+      if (a.limit != null && usageUp && su != null && su < 0.3) flags.push({ sev: "med", text: "The " + a.name + " usage limit is " + Math.round(su * 100) + "% used by a typical customer, so it sits too high to drive upgrades." });
+      if (a.limit == null && i < pk.length - 1) flags.push({ sev: "med", text: a.name + " has unlimited " + unit + ", so usage can never push a customer to " + b.name + "." });
+      if (jump != null && jump >= 3 && strength !== "strong") flags.push({ sev: "med", text: label + " is a " + jump.toFixed(1) + "x price jump without a strong push. Add a middle step or a usage add-on." });
+      if (jump != null && jump < 1) flags.push({ sev: "high", text: b.name + " costs less than " + a.name + ". Check the prices." });
+    }
+    var dead = steps.filter(function (s) { return s.strength === "dead"; }).length;
+    var weak = steps.filter(function (s) { return s.strength === "weak"; }).length;
+    return { steps: steps, flags: flags, dead: dead, weak: weak, unit: unit };
+  }
+  var WORD = { strong: "Strong path", medium: "Medium path", weak: "Weak path", dead: "Dead end" };
+  function lvWord(l, p) { return { over: "over the limit (" + Math.round(p * 100) + "%)", strong: Math.round(p * 100) + "% full, pushes now", medium: Math.round(p * 100) + "% full, pushes as they grow", low: Math.round(p * 100) + "% full, rarely pushes", none: "unlimited, no push", flat: "same as next package, no push" }[l]; }
+  function toText(company, pk, r) {
+    var o = ["UPGRADE PATH MAP" + (clean(company) ? ": " + clean(company) : "")];
+    o.push(pk.map(function (p) { return p.name + " $" + fmt(p.price || 0) + "/mo"; }).join(" > "));
+    o.push(r.steps.length + " steps up: " + r.dead + " dead end" + (r.dead === 1 ? "" : "s") + ", " + r.weak + " weak.");
+    r.steps.forEach(function (s) {
+      o.push(""); o.push(s.from.toUpperCase() + " TO " + s.to.toUpperCase() + ": " + WORD[s.strength] + (s.jump ? " | price jump " + s.jump.toFixed(1) + "x" : ""));
+      o.push("  Usage (" + r.unit + "): " + lvWord(s.lu, s.su));
+      o.push("  Seats: " + lvWord(s.ls, s.ss));
+      o.push("  New features: " + (s.newF.length ? s.newF.join(", ") : "none"));
+    });
+    o.push(""); o.push("WHAT TO FIX");
+    if (!r.flags.length) o.push("  Nothing flagged.");
+    r.flags.forEach(function (f) { o.push("  [" + (f.sev === "high" ? "Fix" : "Check") + "] " + f.text); });
+    return o.join("\n");
+  }
+  var PROMPT = [
+    "You are helping a product marketing manager review a package lineup.",
+    "Below is a map of each upgrade step: how full each limit is for a typical customer, the new features and the price jump. Use only these facts. Do not invent prices, usage numbers or features.",
+    "",
+    "1. For each weak step or dead end, suggest two fixes: a limit change, a feature move or a new step. Give the risk of each for current customers.",
+    "2. For the strongest step, write the in-app message a customer sees at 80% of the limit. Keep it under 40 words: what they hit, what the next package adds and one button label.",
+    "3. List the questions I should ask Product before changing anything.",
+    "",
+    "Write in plain words. No hype. Say so when a fix needs data the map does not have.",
+    "",
+    "MAP:"
+  ].join("\n");
+  return { analyze: analyze, toText: toText, lvWord: lvWord, WORD: WORD, num: num, fmt: fmt, PROMPT: PROMPT };
+})();
+if (typeof module !== "undefined") module.exports = UP;
+
+(function () {
+  var root = document.getElementById("up");
+  if (!root) return;
+  var EXAMPLE = { company: "Tidewick (a made-up company)", unit: "bookings a month", pk: [
+    { name: "Starter", price: 29, seats: 2, limit: 300, tseats: 2, usage: 260, features: "Online booking, Reminders" },
+    { name: "Team", price: 79, seats: 10, limit: 2500, tseats: 4, usage: 700, features: "Online booking, Reminders, Memberships, Payroll export" },
+    { name: "Business", price: 249, seats: 25, limit: "", tseats: 9, usage: 1500, features: "Online booking, Reminders, Memberships, Payroll export, Multiple locations, Custom reports" },
+    { name: "Enterprise", price: 699, seats: "", limit: "", tseats: 30, usage: 6000, features: "Online booking, Reminders, Memberships, Payroll export, Multiple locations, Custom reports, Single sign-on" }
+  ] };
+  var F = [["name", "Package", "text"], ["price", "Price a month, $", "number"], ["seats", "Seats included", "number"], ["limit", "Usage limit", "number"], ["tseats", "Typical seats used", "number"], ["usage", "Typical usage", "number"], ["features", "Features", "area"]];
+  var $ = function (s) { return root.querySelector(s); };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var last = {};
+  function copyText(txt, btn) {
+    var o = btn.getAttribute("data-label") || btn.textContent; btn.setAttribute("data-label", o);
+    var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fallback = function () {
+      var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+  }
+  function load(d) {
+    $("#up-co").value = d.company; $("#up-unit").value = d.unit;
+    $("#up-pk").innerHTML = d.pk.map(function (p, i) {
+      return '<div class="up-card">' + F.map(function (f) {
+        var id = "up-" + i + "-" + f[0], hint = f[0] === "limit" || f[0] === "seats" ? '<span class="k-hint">Blank means unlimited</span>' : "";
+        var input = f[2] === "area" ? '<textarea id="' + id + '" name="p' + i + f[0] + '" rows="3">' + esc(p[f[0]]) + "</textarea>" : '<input id="' + id + '" name="p' + i + f[0] + '" type="' + f[2] + '" min="0" value="' + esc(p[f[0]]) + '">';
+        return '<div class="k-f"><label class="k-lab" for="' + id + '">' + f[1] + hint + "</label>" + input + "</div>";
+      }).join("") + "</div>";
+    }).join("");
+  }
+  function read() {
+    var pk = [];
+    for (var i = 0; i < 4; i++) {
+      var g = function (k) { var el = root.querySelector('[name="p' + i + k + '"]'); return el ? el.value : ""; };
+      pk.push({ name: g("name") || "Package " + (i + 1), price: UP.num(g("price")), seats: UP.num(g("seats")), limit: UP.num(g("limit")), tseats: UP.num(g("tseats")), usage: UP.num(g("usage")), features: g("features") });
+    }
+    return pk;
+  }
+  function chip(l) { return l === "strong" ? "k-ok" : l === "medium" ? "k-md" : l === "over" ? "k-hi" : ""; }
+  function render() {
+    var pk = read(), unit = $("#up-unit").value, r = UP.analyze(pk, unit);
+    $("#up-title").textContent = String($("#up-co").value || "Untitled company").replace(/\s*\(.*\)\s*$/, "");
+    $("#up-sub").textContent = pk.map(function (p) { return p.name + " $" + UP.fmt(p.price || 0); }).join(", ") + " a month";
+    var b = $("#up-badge");
+    b.textContent = r.dead + " dead end" + (r.dead === 1 ? "" : "s") + ", " + r.weak + " weak, " + r.steps.length + " steps";
+    b.className = "k-badge" + (r.dead ? " k-hi" : r.weak ? " k-md" : " k-ok");
+    $("#up-path").innerHTML = r.steps.map(function (s, i) {
+      var changed = last[i] && last[i] !== s.strength; last[i] = s.strength;
+      var sc = { strong: "k-ok", medium: "k-md", weak: "up-w", dead: "k-hi" }[s.strength];
+      return '<li class="up-' + s.strength + (changed && !reduce ? " k-flash" : "") + '"><div class="up-hd"><b>' + esc(s.from) + '<span class="up-arrow" aria-hidden="true">&rarr;</span><span class="k-vh"> to </span>' + esc(s.to) + '</b><span><span class="k-chip ' + sc + '">' + UP.WORD[s.strength] + "</span>" + (s.jump ? '<span class="k-chip">' + s.jump.toFixed(1) + "x price</span>" : "") + "</span></div>" +
+        '<dl class="up-trig"><dt>Usage</dt><dd><span class="k-chip ' + chip(s.lu) + '">' + esc(UP.lvWord(s.lu, s.su)) + "</span></dd>" +
+        "<dt>Seats</dt><dd><span class=\"k-chip " + chip(s.ls) + '">' + esc(UP.lvWord(s.ls, s.ss)) + "</span></dd>" +
+        "<dt>Features</dt><dd>" + (s.newF.length ? s.newF.map(function (f) { return '<span class="k-chip">' + esc(f) + "</span>"; }).join("") : '<span class="k-m">nothing new</span>') + "</dd></dl></li>";
+    }).join("");
+    $("#up-flags").innerHTML = r.flags.length ? r.flags.map(function (f) { return '<li class="k-f-' + (f.sev === "high" ? "hi" : "md") + '"><span>' + (f.sev === "high" ? "Fix" : "Check") + "</span>" + esc(f.text) + "</li>"; }).join("") : '<li class="k-f-ok"><span>Clear</span>Every step has a push a typical customer feels.</li>';
+    root._r = { pk: pk, r: r };
+  }
+  load(EXAMPLE); render();
+  root.addEventListener("input", render);
+  $("#up-copy").addEventListener("click", function () { copyText(UP.toText($("#up-co").value, root._r.pk, root._r.r), this); });
+  $("#up-copyai").addEventListener("click", function () { copyText(UP.PROMPT + "\n\n" + UP.toText($("#up-co").value, root._r.pk, root._r.r), this); });
+  $("#up-reset").addEventListener("click", function () { last = {}; load(EXAMPLE); render(); });
+  var pr = document.getElementById("up-prompt"); if (pr) pr.textContent = UP.PROMPT + "\n\n[the map goes here]";
+  var pb = document.getElementById("upp-copyprompt"); if (pb) pb.addEventListener("click", function () { copyText(UP.PROMPT, this); });
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-discount-guardrails.html"><span>TL-26 previous</span>Discount guardrails</a><a href="tool-churn-signals.html" style="text-align:right"><span>TL-28 next</span>Churn signals</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

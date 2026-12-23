@@ -1,0 +1,10 @@
+{
+ "code": "TL-23",
+ "title": "Positioning map",
+ "slug": "tool-positioning-map",
+ "file": "tools/positioning-map/page.html",
+ "section": "tools",
+ "group": "D",
+ "card": "Plots competitors on two buyer-chosen axes, finds the open space buyers want, and drafts a positioning statement for it.",
+ "result": "Open space found; the made-up product moves 4 right and 3 up to own it"
+}

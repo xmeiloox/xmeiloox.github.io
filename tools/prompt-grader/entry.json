@@ -1,0 +1,1 @@
+{"code": "TL-19", "title": "Launch prompt grader", "slug": "tool-prompt-grader", "file": "tools/prompt-grader/page.html", "section": "tools", "group": "A", "card": "Grades several outputs of one launch prompt against my rubric and picks the version to ship, with the reason.", "result": "Version B ships at 100 of 100; A fails 3 deal breakers"}

@@ -1,0 +1,56 @@
+/* ==========================================================================
+   THEME FILE. Every color, font and corner radius on the site lives here.
+   The site ships with the spec sheet look (the first block). The other
+   presets are quiet variations of it. To switch every page, change the
+   first line of assets/site.js. THEMES.md explains it in plain words.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+/* PRESET: spec (default). Mei's spec sheet, with the exact values of her first spec sheet site:
+   white sheet, near-black ink, thin rules, blueprint cobalt signal. It follows the
+   visitor's light or dark setting. */
+:root,
+:root[data-theme="spec"] {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #0f1316);       /* page background */
+  --plate: light-dark(#eef1f4, #191f23);    /* panels, tiles and figure backgrounds */
+  --ink: light-dark(#14181a, #e9eceb);      /* main text and heavy rules */
+  --mute: light-dark(#566065, #9aa4a8);     /* secondary text */
+  --line: light-dark(#b4bbbd, #3a4245);     /* hairlines and borders */
+  --sig: light-dark(#2446b5, #8ea6ff);      /* signal color: codes, links, accents */
+  --sig-soft: light-dark(#dfe5f6, #1e2a4d); /* light tint of the signal */
+  --sigsoft: var(--sig-soft);
+  --on-sig: light-dark(#ffffff, #0f1316);   /* text placed on the signal color */
+  --sans: "IBM Plex Sans", Arial, sans-serif;                          /* reading text */
+  --cond: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif; /* titles and figures */
+  --mono: "IBM Plex Mono", "Courier New", monospace;                    /* sheet codes */
+  --head: var(--cond);
+  --head-weight: 600;
+  --hatch: repeating-linear-gradient(135deg, transparent 0 6px, var(--line) 6px 7px); /* marks samples */
+  --radius: 0px;        /* corner rounding; the spec sheet uses none */
+}
+
+/* PRESET: spec-light. The spec sheet, always light. */
+:root[data-theme="spec-light"] { color-scheme: light; }
+
+/* PRESET: spec-dark. The spec sheet, always dark. */
+:root[data-theme="spec-dark"] { color-scheme: dark; }
+
+/* PRESET: spec-magenta. The same sheet with a magenta signal. */
+:root[data-theme="spec-magenta"] {
+  --sig: light-dark(#b5136b, #ec65ab);
+  --sig-soft: light-dark(#f6dbe8, #3a1a2b);
+}
+
+/* PRESET: spec-green. The same sheet with a deep green signal. */
+:root[data-theme="spec-green"] {
+  --sig: light-dark(#1f6b4a, #5fc79a);
+  --sig-soft: light-dark(#d8ebe1, #173326);
+}
+
+/* PRESET: spec-ink. The same sheet in ink only, no color. */
+:root[data-theme="spec-ink"] {
+  --sig: light-dark(#14181a, #e9eceb);
+  --sig-soft: light-dark(#e4e7e5, #2a3133);
+}

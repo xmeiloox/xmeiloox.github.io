@@ -1,0 +1,10 @@
+{
+ "code": "TL-27",
+ "title": "Upgrade path",
+ "slug": "tool-upgrade-path",
+ "file": "tools/upgrade-path/page.html",
+ "section": "tools",
+ "group": "E",
+ "card": "Maps what pushes a customer from each package to the next (usage limits, seats, features) and flags dead ends.",
+ "result": "1 dead end and 1 weak step in 3 upgrades"
+}

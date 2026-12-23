@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing and packaging lab | Mei Loo</title>
+<meta name="description" content="Plans price A/B tests with break-even and test length, builds packages for named buyers, checks the pricing page and lays out the change plan for every team.">
+<meta name="claude:search" content="Plans price A/B tests with break-even and test length, builds packages for named buyers, checks the pricing page and lays out the change plan for every team.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+.ppl{--p-sig:var(--sig,#2446b5);--p-ink:var(--ink,#14181a);--p-mute:var(--mute,#566065);--p-line:var(--line,#b4bbbd);--p-plate:var(--plate,#eef1f4);--p-bg:var(--bg,#fff);--p-soft:var(--sig-soft,#dfe5f7);--p-on:var(--on-sig,#fff);--p-mono:var(--mono,"IBM Plex Mono",monospace);--p-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",sans-serif);color:var(--p-ink);font-size:15px;line-height:1.5}
+.ppl *{box-sizing:border-box}
+.ppl .tabs{display:flex;flex-wrap:wrap;gap:0;border-bottom:2px solid var(--p-ink);margin:0 0 18px}
+.ppl .tabs button{font:600 14px var(--p-cond);letter-spacing:.02em;background:var(--p-bg);color:var(--p-mute);border:1px solid var(--p-line);border-bottom:0;padding:9px 14px;margin:0 4px -2px 0;cursor:pointer;min-height:44px;transition:background .25s,color .25s,transform .2s}
+.ppl .tabs button .n{font:500 12px var(--p-mono);color:var(--p-sig);margin-right:6px}
+.ppl .tabs button:hover{color:var(--p-ink);transform:translateY(-2px)}
+.ppl .tabs button[aria-selected=true]{background:var(--p-ink);color:var(--p-bg);border-color:var(--p-ink)}
+.ppl .tabs button[aria-selected=true] .n{color:var(--p-bg)}
+.ppl [role=tabpanel]{animation:pplIn .35s ease both}
+@keyframes pplIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ppl h3{font:600 17px var(--p-cond);text-transform:uppercase;letter-spacing:.04em;border-bottom:1px solid var(--p-line);padding-bottom:4px;margin:24px 0 10px}
+.ppl h4{font:600 15px var(--p-cond);margin:14px 0 6px}
+.ppl .hint{color:var(--p-mute);font-size:14px;margin:4px 0 12px}
+.ppl .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px 16px}
+.ppl label{display:block;font:500 12.5px var(--p-mono);color:var(--p-mute)}
+.ppl input[type=text],.ppl input[type=number],.ppl select,.ppl textarea{display:block;width:100%;margin-top:4px;font:15px var(--sans,"IBM Plex Sans",Arial,sans-serif);color:var(--p-ink);background:var(--p-bg);border:1px solid var(--p-line);padding:7px 8px;min-height:40px}
+.ppl textarea{min-height:64px;resize:vertical}
+.ppl input:focus,.ppl select:focus,.ppl textarea:focus,.ppl button:focus-visible{outline:2px solid var(--p-sig);outline-offset:1px}
+.ppl .btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.ppl .btn{font:500 14px var(--sans,"IBM Plex Sans",Arial,sans-serif);background:var(--p-bg);color:var(--p-ink);border:1px solid var(--p-ink);padding:8px 14px;cursor:pointer;min-height:44px;transition:background .2s,color .2s,transform .2s}
+.ppl .btn:hover{border-color:var(--p-sig);color:var(--p-sig);transform:translateY(-1px)}
+.ppl .btn.go{background:var(--p-ink);color:var(--p-bg)}
+.ppl .btn.go:hover{background:var(--p-sig);color:var(--p-on)}
+.ppl .btn.small{min-height:34px;padding:4px 10px;font-size:13px}
+.ppl .wrap{overflow-x:auto;max-width:100%}
+.ppl table{border-collapse:collapse;width:100%;font-size:14px}
+.ppl th,.ppl td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--p-line);vertical-align:top}
+.ppl th{font:600 12px var(--p-mono);text-transform:uppercase;color:var(--p-mute);border-bottom:1px solid var(--p-ink)}
+.ppl td.num,.ppl th.num{text-align:right;font-family:var(--p-mono)}
+.ppl td.up{background:var(--p-soft)}
+.ppl td.down{color:var(--p-mute)}
+.ppl td.base{font-weight:600}
+.ppl td input[type=text],.ppl td input[type=number],.ppl td select{min-height:34px;padding:4px 6px;margin:0}
+.ppl td.c{text-align:center}
+.ppl input[type=checkbox],.ppl input[type=radio]{width:18px;height:18px;accent-color:var(--p-sig)}
+.ppl .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--p-line);border:1px solid var(--p-line);margin:14px 0}
+.ppl .strip div{background:var(--p-plate);padding:10px 12px}
+.ppl .strip b{display:block;font:700 26px/1.1 var(--p-cond);color:var(--p-sig)}
+.ppl .strip span{font-size:13px;color:var(--p-mute)}
+.ppl .rec{border-left:3px solid var(--p-sig);background:var(--p-plate);padding:12px 14px;margin:12px 0}
+.ppl .rec p{margin:0 0 8px}.ppl .rec p:last-child{margin:0}
+.ppl ul.flags{list-style:none;padding:0;margin:8px 0}
+.ppl ul.flags li{position:relative;padding:8px 10px 8px 96px;border-bottom:1px solid var(--p-line);animation:pplIn .3s ease both}
+.ppl ul.flags li .tag{position:absolute;left:8px;top:9px;font:600 11px var(--p-mono);text-transform:uppercase;padding:2px 6px;border:1px solid var(--p-ink)}
+.ppl ul.flags li.fix .tag{background:var(--p-sig);color:var(--p-on);border-color:var(--p-sig)}
+.ppl ul.flags li.watch .tag{background:var(--p-soft)}
+.ppl ul.flags li.ok .tag{border-color:var(--p-line);color:var(--p-mute)}
+.ppl .verdict{font:700 34px/1 var(--p-cond);margin:10px 0;letter-spacing:.02em}
+.ppl .verdict.flag{color:var(--p-sig)}
+.ppl .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.ppl .box{border:1px solid var(--p-line);padding:12px 14px;background:var(--p-bg);transition:transform .2s,box-shadow .2s}
+.ppl .box:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--p-line)}
+.ppl .box h4{margin-top:0}
+.ppl .box ul{padding-left:18px;margin:6px 0}
+.ppl .pk{border:1px solid var(--p-line);padding:12px;margin:0 0 12px;background:var(--p-bg)}
+.ppl .pk.hl{border:2px solid var(--p-sig)}
+.ppl .pk .top{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}
+.ppl .pk .top b{font:600 18px var(--p-cond)}
+.ppl .pk .top .meta{font:500 12.5px var(--p-mono);color:var(--p-mute)}
+.ppl .chart{width:100%;height:auto;display:block;margin:8px 0;background:var(--p-plate)}
+.ppl .chart text{font:11px var(--p-mono);fill:var(--p-mute)}
+.ppl .chart .ln{fill:none;stroke-width:2.2}
+.ppl .chart .ax{stroke:var(--p-line);stroke-width:1}
+.ppl .draw{stroke-dasharray:100;stroke-dashoffset:100;animation:pplDraw 1.1s ease forwards}
+.ppl .still .draw,.ppl .still .pop,.ppl .still ul.flags li{animation:none;stroke-dashoffset:0;opacity:1}
+@keyframes pplDraw{to{stroke-dashoffset:0}}
+.ppl .pop{opacity:0;animation:pplPop .4s ease forwards}
+@keyframes pplPop{to{opacity:1}}
+.ppl .meter{height:10px;background:var(--p-plate);border:1px solid var(--p-line);margin:6px 0 12px}
+.ppl .meter i{display:block;height:100%;background:var(--p-sig);transition:width .5s ease}
+.ppl .check{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--p-line)}
+.ppl .check span{font-size:14px}
+.ppl .gate{border:1.5px dashed var(--p-ink);padding:10px 12px;margin:12px 0;background:var(--p-soft)}
+.ppl .gate b{font-family:var(--p-cond)}
+.ppl .tminus{font:600 12.5px var(--p-mono);color:var(--p-sig);white-space:nowrap}
+.ppl .prompt{border:1px solid var(--p-line);background:var(--p-plate);padding:10px 12px;margin:10px 0}
+.ppl .prompt pre{white-space:pre-wrap;font:13px/1.45 var(--p-mono);margin:6px 0 0;max-height:220px;overflow:auto}
+.ppl .copied{font:500 12px var(--p-mono);color:var(--p-sig);margin-left:8px}
+.ppl .sr{position:absolute;left:-9999px}
+@media (max-width:600px){.ppl ul.flags li{padding-left:10px;padding-top:30px}.ppl .verdict{font-size:28px}}
+@media (prefers-reduced-motion:reduce){.ppl *,.ppl [role=tabpanel]{animation:none!important;transition:none!important}.ppl .draw{stroke-dashoffset:0}.ppl .pop{opacity:1}}
+.ppl .chart{max-width:760px}
+.ppl label.check{font:15px/1.45 var(--sans,"IBM Plex Sans",Arial,sans-serif);color:var(--p-ink)}
+.tlpp .tlpp-dl{margin:18px 0 8px;border-top:1px solid var(--line,#b4bbbd)}
+.tlpp .tlpp-dl dt{font:600 14px var(--cond,"IBM Plex Sans Condensed",sans-serif);text-transform:uppercase;letter-spacing:.05em;color:var(--sig,#2446b5);margin:16px 0 6px}
+.tlpp .tlpp-dl dd{margin:0 0 8px;max-width:72ch}
+.tlpp .tlpp-try{margin-top:30px}
+.tlpp .tlpp-note{font-size:14px;color:var(--mute,#566065);border-left:2px solid var(--sig,#2446b5);padding-left:10px;margin:0 0 18px}
+.tlpp .summary dd{max-width:72ch}
+.tlpp .ppl{margin-top:10px}
+</style>
+<div class="tb" aria-label="Sheet title block"><div class="in"><dl><div><dt>Sheet</dt><dd class="c">TL-PP</dd></div><div class="t"><dt>Title</dt><dd>Pricing and packaging lab</dd></div><div><dt>Section</dt><dd>TL-1 Tool library, Pricing and packaging</dd></div><div><dt>By</dt><dd>Mei Loo, product marketing</dd></div></dl></div></div>
+<section class="band tlpp" aria-labelledby="tlpp-h"><div class="in">
+<p class="code" style="color:var(--sig)" data-reveal>TL-PP · Pricing and packaging</p>
+<h1 id="tlpp-h" style="font-size:clamp(36px,5.4vw,64px);max-width:20ch" data-reveal>Pricing and packaging lab</h1>
+<p class="role" style="font:500 21px/1.4 var(--cond);max-width:62ch;margin-top:14px" data-reveal>Pricing work asks one question: how do we earn more for what we sell? The answer needs A/B tests on price and packages built for named buyers. It also needs a pricing page that sends each buyer to the right package, and a change plan that reaches every team. This lab puts all four in one place. I built it with Claude from the way I run pricing and packaging work.</p>
+<div class="fig" data-reveal><ol class="aiflow" data-flow aria-label="How a pricing change moves through the lab"><li data-step>Plan the price test</li><li data-step>Build the packages</li><li data-step>Check the pricing page</li><li data-step="approve">Leadership yes</li><li data-step>Change plan by team</li><li data-step>Launch and read</li></ol>
+<p class="cap">How a pricing change runs. The outlined step is where leadership decides, and the plan waits there.</p></div>
+<div class="aistrip" data-reveal>
+<div><b data-count="4">4</b><span>working tools in one lab: price test, packages, page check, change plan</span></div>
+<div><b data-count="7">7</b><span>teams in the change plan, each with its own tasks in weeks before launch</span></div>
+<div><b data-count="12">12</b><span>readiness checks before the go or no-go</span></div>
+<div><b data-count="3">3</b><span>AI drafts I review: package names, page copy, customer notice</span></div>
+</div>
+
+<dl class="summary tlpp-dl" data-reveal>
+<dt>What it does for a PMM</dt>
+<dd><b>Price test planner.</b> Shows the new MRR at each test price if conversion drops 10, 20 or 50 percent, and the break-even point for each price. Then it works out how many weeks a fair test needs with the traffic we have. It tells me which prices to test and what could still go wrong.</dd>
+<dd><b>Package builder.</b> Features go into packages, and each package gets a named buyer and a sales motion. The builder flags what a pricing review would catch: too many add-ons, a package nobody owns, two packages that overlap, features nobody can buy. It also lays out what self-serve needs (a public price, a trial, upgrade prompts) next to what sales-led needs (a quote, discount rules).</dd>
+<dd><b>Pricing page check.</b> For each package: is the value clear, does it name who it is for, and is there a clear reason to move up. It also checks that the highlighted package is the one built for most visitors. It builds on my <a href="../work/tool-pricing-page-check.html">pricing page check</a>, which tests a page against a price survey.</dd>
+<dd><b>Migration and change plan.</b> A move from one pricing model to another touches billing, the CRM and quoting, sales scripts and battlecards, the pricing page, help articles and every existing customer. The plan lists what Finance, Product, Engineering, Ops, Sales, Support and Marketing each change, counted in weeks before launch. The grandfathering choice is built in.</dd>
+<dt>Where I approve</dt>
+<dd>Leadership signs off on the model, the prices, the grandfathering choice and the revenue goal before any team starts. I pick which prices go into the test and read the result. No package name, page line or customer email ships until I have edited and approved it. The go or no-go waits on the readiness checklist.</dd>
+<dt>Where AI helps</dt>
+<dd>Three optional prompts fill in from the lab as it stands: package names, value statements and page copy, and the notice email to existing customers. I paste them into Claude, ChatGPT, Gemini or Grok to get a fast first draft, then review every draft against the buyer and the numbers.</dd>
+<dt>Where it breaks</dt>
+<dd>The math counts new MRR from new signups. It does not see churn, upgrades or sales-led discounts, so a winning price still needs two billing cycles of retention data. The sample size is an estimate for a simple even split. The page check reads words, so a clear sentence can still promise the wrong thing. The change plan is a starting list that each team adjusts. The AI prompts can invent features unless someone checks the draft against the package.</dd>
+</dl>
+
+<h2 style="font-size:clamp(24px,2.6vw,30px);margin:8px 0 6px" data-reveal>Try it</h2>
+<p class="tlpp-note">Runs here in your browser. Every name and price is invented: Quillmarsh is a made-up booking app for fitness studios. Change any number and the lab updates as you type. <a href="../tools/pricing-packaging-lab/index.html" target="_blank" rel="noopener">Open it full screen</a>.</p>
+<div class="ppl" id="ppl">
+<div style="margin-bottom:14px;max-width:640px"><label>Product being priced<input type="text" id="ppl-product" value="Quillmarsh, a made-up booking and payments app for fitness studios"></label></div>
+<div class="tabs" role="tablist" aria-label="Pricing and packaging lab">
+<button role="tab" id="ppl-t1" aria-controls="ppl-p1" aria-selected="true"><span class="n">01</span>Price test planner</button>
+<button role="tab" id="ppl-t2" aria-controls="ppl-p2" aria-selected="false" tabindex="-1"><span class="n">02</span>Package builder</button>
+<button role="tab" id="ppl-t3" aria-controls="ppl-p3" aria-selected="false" tabindex="-1"><span class="n">03</span>Pricing page check</button>
+<button role="tab" id="ppl-t4" aria-controls="ppl-p4" aria-selected="false" tabindex="-1"><span class="n">04</span>Migration and change plan</button>
+</div>
+
+<section role="tabpanel" id="ppl-p1" aria-labelledby="ppl-t1">
+<p class="hint">How far can the price go before the revenue gain disappears, and how long does a fair test take to prove it? Enter what you know today.</p>
+<div class="grid">
+<label>Current price per month<input type="number" id="ppl-cur" value="39" min="1" step="1"></label>
+<label>Test prices, separated by commas<input type="text" id="ppl-tests" value="49, 59"></label>
+<label>Visitors who see the price each week<input type="number" id="ppl-vis" value="2400" min="1" step="50"></label>
+<label>Current conversion to paid, %<input type="number" id="ppl-conv" value="4" min="0.1" max="99" step="0.1"></label>
+<label>Drop in conversion you expect, %<input type="number" id="ppl-exp" value="20" min="0" max="95" step="1"></label>
+<label>Trial length before paying, days<input type="number" id="ppl-trial" value="14" min="0" step="1"></label>
+<label>Size the test to catch<select id="ppl-size"><option value="be">A drop to the break-even point</option><option value="10">A 10% drop</option><option value="20">A 20% drop</option><option value="30">A 30% drop</option></select></label>
+<label>Confidence<select id="ppl-confl"><option value="90">90%</option><option value="95" selected>95%</option><option value="99">99%</option></select></label>
+<label>Chance to catch a real drop<select id="ppl-pow"><option value="80" selected>80%</option><option value="90">90%</option></select></label>
+<label>Longest test you can run, weeks<input type="number" id="ppl-max" value="8" min="2" step="1"></label>
+</div>
+<div id="ppl-o1" aria-live="polite"></div>
+<div class="btns"><button class="btn go" data-copy="test">Copy plan</button><span class="copied" data-copied="test"></span></div>
+</section>
+
+<section role="tabpanel" id="ppl-p2" aria-labelledby="ppl-t2" hidden>
+<p class="hint">List the features, put each one in a package, name who each package is for, and pick how it is sold. The builder flags the problems a pricing review would catch.</p>
+<div class="btns"><button class="btn small" id="ppl-s-draft">Load sample: first draft</button><button class="btn small" id="ppl-s-fixed">Load sample: revised</button></div>
+<div class="grid">
+<label>Packaging style<select id="ppl-mode"><option value="atomized">Atomized: packages plus paid add-ons</option><option value="holistic">Holistic: everything inside packages</option></select></label>
+<label>Audiences, separated by commas<input type="text" id="ppl-aud"></label>
+<label>Free trial for self-serve, days<input type="number" id="ppl-trialpk" value="14" min="0"></label>
+<label>Rep can discount up to, %<input type="number" id="ppl-d1" value="10" min="0" max="90"></label>
+<label>Manager can approve up to, %<input type="number" id="ppl-d2" value="20" min="0" max="90"></label>
+</div>
+<h4>Packages, lowest first</h4>
+<div class="wrap"><table id="ppl-pkt"></table></div>
+<div class="btns"><button class="btn small" id="ppl-addpk">Add package</button></div>
+<h4>Features</h4>
+<div class="wrap"><table id="ppl-ftt"></table></div>
+<div class="btns"><button class="btn small" id="ppl-addft">Add feature</button></div>
+<div id="ppl-o2" aria-live="polite"></div>
+<div class="btns"><button class="btn go" data-copy="pack">Copy plan</button><span class="copied" data-copied="pack"></span></div>
+</section>
+
+<section role="tabpanel" id="ppl-p3" aria-labelledby="ppl-t3" hidden>
+<p class="hint">Uses the packages from the package builder. Write what each one says on the page, mark the one you highlight, and pick who most visitors are.</p>
+<div class="grid"><label>Most visitors to this page are<select id="ppl-main"></select></label></div>
+<div class="btns"><button class="btn small" id="ppl-c-draft">Load sample page copy: first draft</button><button class="btn small" id="ppl-c-fixed">Load sample page copy: revised</button></div>
+<div id="ppl-cards"></div>
+<div id="ppl-o3" aria-live="polite"></div>
+<div class="btns"><button class="btn go" data-copy="page">Copy plan</button><span class="copied" data-copied="page"></span></div>
+</section>
+
+<section role="tabpanel" id="ppl-p4" aria-labelledby="ppl-t4" hidden>
+<p class="hint">Moving every customer from one pricing model to another is a change program, not a launch. Pick the move and the choices leadership must make, and the plan lays out what each team changes and when, counted in weeks before launch.</p>
+<div class="grid">
+<label>Moving from<select id="ppl-from"><option value="flat">One flat price per account</option><option value="seat">Price per seat</option><option value="tier" selected>Tiered packages</option><option value="usage">Usage based</option><option value="free">Free tier plus paid</option></select></label>
+<label>Moving to<select id="ppl-to"><option value="flat">One flat price per account</option><option value="seat">Price per seat</option><option value="tier">Tiered packages</option><option value="usage">Usage based</option><option value="hybrid" selected>Packages plus usage</option><option value="free">Free tier plus paid</option></select></label>
+<label>How it is sold<select id="ppl-motion"><option value="both" selected>Self-serve and sales-led</option><option value="plg">Self-serve only</option><option value="slg">Sales-led only</option></select></label>
+<label>Existing customers<select id="ppl-gf"><option value="term" selected>Keep their price for a set time, then move</option><option value="renewal">Move at their next renewal</option><option value="forever">Keep their price for good</option><option value="now">Move at launch, with a credit</option></select></label>
+<label>Notice to existing customers, weeks<input type="number" id="ppl-notice" value="6" min="1" max="12"></label>
+<label>Price protection length, months<input type="number" id="ppl-protect" value="6" min="1" max="24"></label>
+</div>
+<div id="ppl-o4" aria-live="polite"></div>
+<div class="btns"><button class="btn go" data-copy="move">Copy plan</button><span class="copied" data-copied="move"></span></div>
+</section>
+
+<h3>AI drafts, I review</h3>
+<p class="hint">Optional. Each prompt fills in from the lab as it stands. Paste it into Claude, ChatGPT, Gemini or Grok. The draft comes back to me, and nothing goes on a page or to a customer until I have edited and approved it.</p>
+<div id="ppl-prompts"></div>
+</div>
+
+<script>
+/* Pricing and packaging lab: the math behind the price test planner.
+   Plain functions, no outside libraries. The test page checks every one. */
+var PPLMath = (function () {
+  // z values for common confidence and power choices
+  var Z_CONF = { 90: 1.644854, 95: 1.959964, 99: 2.575829 };
+  var Z_POWER = { 80: 0.841621, 90: 1.281552 };
+
+  // New monthly recurring revenue added by one week of visitors
+  function weeklyNewMrr(visitorsPerWeek, conversion, price, drop) {
+    return visitorsPerWeek * conversion * (1 - (drop || 0)) * price;
+  }
+
+  // Conversion at which a new price earns exactly what the current price earns
+  function breakEvenConversion(conversion, currentPrice, testPrice) {
+    return conversion * currentPrice / testPrice;
+  }
+
+  // Largest share of buyers you can lose at the new price before revenue falls
+  function breakEvenDrop(currentPrice, testPrice) {
+    return 1 - currentPrice / testPrice;
+  }
+
+  // People needed in each group to tell conversion p1 from p2 (two-sided test)
+  function samplePerArm(p1, p2, confidence, power) {
+    var za = Z_CONF[confidence || 95], zb = Z_POWER[power || 80];
+    if (!(p1 > 0 && p1 < 1 && p2 > 0 && p2 < 1) || p1 === p2) return Infinity;
+    var pBar = (p1 + p2) / 2;
+    var top = za * Math.sqrt(2 * pBar * (1 - pBar)) + zb * Math.sqrt(p1 * (1 - p1) + p2 * (1 - p2));
+    return Math.ceil(top * top / ((p1 - p2) * (p1 - p2)));
+  }
+
+  // Weeks of traffic needed when traffic is split evenly across all groups.
+  // Never less than two full weeks, so both weekday and weekend buyers are in.
+  function weeksOfTraffic(perArm, arms, visitorsPerWeek) {
+    if (!isFinite(perArm) || visitorsPerWeek <= 0) return Infinity;
+    return Math.max(2, Math.ceil(perArm * arms / visitorsPerWeek));
+  }
+
+  // Extra weeks to wait after the last visitor, when buyers pay after a trial
+  function lagWeeks(trialDays) {
+    return Math.ceil((trialDays || 0) / 7);
+  }
+
+  return { weeklyNewMrr: weeklyNewMrr, breakEvenConversion: breakEvenConversion,
+    breakEvenDrop: breakEvenDrop, samplePerArm: samplePerArm, weeksOfTraffic: weeksOfTraffic,
+    lagWeeks: lagWeeks, Z_CONF: Z_CONF, Z_POWER: Z_POWER };
+})();
+if (typeof module !== "undefined") module.exports = PPLMath;
+
+(function () {
+var M = PPLMath;
+var root = document.getElementById("ppl");
+if (!root) return;
+var $ = function (id) { return document.getElementById("ppl-" + id); };
+var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+var money = function (x) { return "$" + Math.round(x).toLocaleString("en-US"); };
+var pct = function (x, d) { return (x * 100).toFixed(d == null ? 0 : d) + "%"; };
+var num = function (id, dflt) { var v = parseFloat($(id).value); return isFinite(v) ? v : dflt; };
+var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var texts = {};
+
+/* Tabs */
+var tabs = root.querySelectorAll("[role=tab]");
+function pick(tab) {
+  tabs.forEach(function (t) {
+    var on = t === tab; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+  });
+  if (tab.id === "ppl-t3") renderCards();
+  FRESH["o" + tab.id.slice(-1)] = true;
+  runAll();
+}
+tabs.forEach(function (t, i) {
+  t.addEventListener("click", function () { pick(t); });
+  t.addEventListener("keydown", function (e) {
+    var k = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (k) { var n = tabs[(i + k + tabs.length) % tabs.length]; n.focus(); pick(n); }
+  });
+});
+
+/* 01 Price test planner */
+function planTest() {
+  var cur = num("cur", 39), vis = num("vis", 0), conv = num("conv", 4) / 100, exp = num("exp", 0) / 100;
+  var conf = +$("confl").value, pow = +$("pow").value, maxW = num("max", 8), trial = num("trial", 0), size = $("size").value;
+  var tests = $("tests").value.split(",").map(function (s) { return parseFloat(s); })
+    .filter(function (p) { return isFinite(p) && p > 0 && p !== cur; });
+  tests = tests.filter(function (p, i) { return tests.indexOf(p) === i; }).sort(function (a, b) { return a - b; });
+  var o = $("o1");
+  if (!tests.length || !(conv > 0 && conv < 1) || vis <= 0) { o.innerHTML = '<p class="rec">Enter a current price, at least one different test price, weekly visitors and a conversion rate between 0 and 100.</p>'; texts.test = ""; return; }
+  var drops = [0, 0.1, 0.2, 0.3, 0.4, 0.5];
+  var base = M.weeklyNewMrr(vis, conv, cur, 0);
+  var rows = tests.map(function (p) {
+    var be = M.breakEvenDrop(cur, p);
+    var target = size === "be" ? M.breakEvenConversion(conv, cur, p) : conv * (1 - size / 100);
+    var n = be > 0 || size !== "be" ? M.samplePerArm(conv, target, conf, pow) : Infinity;
+    return { price: p, be: be, beConv: M.breakEvenConversion(conv, cur, p), n: n, expMrr: M.weeklyNewMrr(vis, conv, p, exp) };
+  });
+  var grid = '<table><tr><th>Price</th>' + drops.map(function (d) { return '<th class="num">' + (d ? "-" + pct(d) : "No drop") + "</th>"; }).join("") + '<th class="num">Break-even drop</th><th class="num">Break-even conversion</th></tr>';
+  grid += '<tr><td class="base">' + money(cur) + ' now</td>' + drops.map(function (d) { return '<td class="num ' + (d ? "down" : "base") + '">' + money(M.weeklyNewMrr(vis, conv, cur, d)) + "</td>"; }).join("") + '<td class="num">-</td><td class="num">' + pct(conv, 2) + "</td></tr>";
+  rows.forEach(function (r) {
+    grid += "<tr><td>" + money(r.price) + "</td>" + drops.map(function (d) { var v = M.weeklyNewMrr(vis, conv, r.price, d); return '<td class="num ' + (v > base ? "up" : "down") + '">' + money(v) + "</td>"; }).join("") +
+      '<td class="num">' + (r.be > 0 ? pct(r.be) : "none") + '</td><td class="num">' + pct(r.beConv, 2) + "</td></tr>";
+  });
+  grid += "</table>";
+
+  // Fit the test inside the time limit: drop the slowest prices first
+  var keep = rows.filter(function (r) { return isFinite(r.n); }).slice();
+  var weeksFor = function (set) { var worst = Math.max.apply(null, set.map(function (r) { return r.n; })); return M.weeksOfTraffic(worst, set.length + 1, vis); };
+  var allWeeks = keep.length ? weeksFor(keep) : Infinity;
+  var cut = [];
+  while (keep.length > 1 && weeksFor(keep) > maxW) { keep.sort(function (a, b) { return a.n - b.n; }); cut.push(keep.pop()); }
+  var fits = keep.length && weeksFor(keep) <= maxW;
+  var lag = M.lagWeeks(trial);
+  var best = rows.slice().sort(function (a, b) { return b.expMrr - a.expMrr; })[0];
+  var losers = rows.filter(function (r) { return exp > r.be; });
+  var big = rows.filter(function (r) { return r.price > cur * 2; });
+  var wk = function (w) { return w === Infinity ? "too long to measure" : w + (w === 1 ? " week" : " weeks"); };
+
+  var strip = '<div class="strip">' +
+    "<div><b>" + money(base) + "</b><span>new MRR added each week at today's price</span></div>" +
+    "<div><b>" + money(best.expMrr) + "</b><span>at " + money(best.price) + " if conversion drops " + pct(exp) + "</span></div>" +
+    "<div><b>" + wk(allWeeks) + "</b><span>to test every price you listed, before the trial wait</span></div>" +
+    "<div><b>" + (isFinite(rows[0].n) ? rows[0].n.toLocaleString("en-US") : "-") + "</b><span>visitors needed in each group for " + money(rows[0].price) + "</span></div></div>";
+
+  var sizeWords = size === "be" ? "conversion really fell to the break-even point" : "conversion really fell " + size + "%";
+  var explain = '<h4>How long a fair test takes, in plain words</h4><p>Each price gets its own group of visitors, and the current price is the control group. To trust the answer, every group needs enough visitors that a real change shows up and random noise does not. Here each group is sized so that if ' + sizeWords + ', the test would catch it about ' + pow / 10 + ' times in 10, and it would cry wolf about ' + Math.round(100 - conf) + ' times in 100. With ' + (rows.length + 1) + ' groups sharing ' + Math.round(vis).toLocaleString("en-US") + ' visitors a week, that takes ' + wk(allWeeks) + ' of traffic' + (lag ? ', plus ' + wk(lag) + ' for the last trials to turn into paid accounts' : '') + '. No test runs under two weeks, so weekday and weekend buyers are both in it.</p>';
+
+  var rec = '<div class="rec"><p><b>Recommendation.</b> ';
+  if (fits && !cut.length) rec += "Test " + keep.map(function (r) { return money(r.price); }).join(" and ") + " against " + money(cur) + " for " + wk(weeksFor(keep)) + (lag ? " of new signups, then wait " + wk(lag) + " before reading paid conversion." : " of new signups.");
+  else if (fits) rec += "Testing every price would take " + wk(allWeeks) + ", longer than your limit of " + wk(maxW) + ". Drop " + cut.map(function (r) { return money(r.price); }).join(" and ") + (size === "be" ? ", which needs the most visitors because its break-even drop is smallest," : ", which needs the most visitors,") + " and test " + keep.map(function (r) { return money(r.price); }).join(" and ") + " for " + wk(weeksFor(keep)) + ".";
+  else rec += "Even one test price needs " + wk(weeksFor(keep)) + ", longer than your limit. Test a bigger jump, test on a higher-traffic page or segment, or read the result as a direction rather than proof.";
+  rec += "</p><p>At the " + pct(exp) + " drop you expect, " + money(best.price) + " earns the most new MRR: " + money(best.expMrr) + " a week against " + money(base) + " today.";
+  if (losers.length) rec += " At that drop, " + losers.map(function (r) { return money(r.price); }).join(" and ") + " would earn less than today, because its break-even drop is " + losers.map(function (r) { return pct(r.be); }).join(" and ") + ".";
+  rec += "</p></div>";
+
+  var cav = "<h4>Caveats before anyone signs off</h4><ul>" +
+    "<li>This counts new MRR only. A higher price can raise churn and lower upgrades later, so read retention and expansion for at least two billing cycles before calling a winner.</li>" +
+    "<li>Show each visitor one price everywhere: ads, page, checkout and emails. Keep existing customers and sales-led deals out of the test.</li>" +
+    "<li>Read paid conversion, not trial starts, and do not stop early because one price looks ahead after a few days.</li>" +
+    "<li>The expected drop is a guess until the test runs. The grid shows what happens if the guess is wrong.</li>" +
+    (big.length ? "<li>" + big.map(function (r) { return money(r.price); }).join(" and ") + " is more than double today's price. A jump that size is a packaging question: change what the buyer gets, then test.</li>" : "") +
+    "</ul>";
+
+  o.innerHTML = strip + '<div class="wrap">' + grid + "</div>" + chart(cur, rows, vis, conv, base) + explain + rec + cav;
+  animate(o);
+  texts.test = "PRICE TEST PLAN\nProduct: " + $("product").value + "\nCurrent price: " + money(cur) + " a month. Test prices: " + tests.map(money).join(", ") +
+    "\nVisitors a week: " + vis + ". Current conversion: " + pct(conv, 1) + "\n\nBreak-even\n" + rows.map(function (r) { return "- " + money(r.price) + ": can lose up to " + pct(r.be) + " of buyers (conversion down to " + pct(r.beConv, 2) + ") and still match today's revenue"; }).join("\n") +
+    "\n\nTest length: " + wk(allWeeks) + " for every price" + (lag ? ", plus " + wk(lag) + " trial wait" : "") + ". " + (isFinite(rows[0].n) ? rows[0].n + " visitors per group for " + money(rows[0].price) + "." : "") +
+    "\n\n" + o.querySelector(".rec").innerText + "\n\nCaveats\n" + Array.prototype.map.call(o.querySelectorAll("ul li"), function (li) { return "- " + li.innerText; }).join("\n");
+}
+
+function chart(cur, rows, vis, conv, base) {
+  var W = 640, H = 260, L = 64, R = 16, T = 16, B = 40, maxD = 0.6;
+  var top = Math.max.apply(null, rows.map(function (r) { return M.weeklyNewMrr(vis, conv, r.price, 0); }).concat(base)) * 1.08;
+  var x = function (d) { return L + (W - L - R) * d / maxD; }, y = function (v) { return T + (H - T - B) * (1 - v / top); };
+  var s = '<svg class="chart" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="New MRR per week at each price as conversion drops. Each line crosses the dashed line at its break-even drop.">';
+  for (var d = 0; d <= maxD + 1e-9; d += 0.1) s += '<line class="ax" x1="' + x(d) + '" x2="' + x(d) + '" y1="' + T + '" y2="' + (H - B) + '"/><text x="' + x(d) + '" y="' + (H - B + 16) + '" text-anchor="middle">' + (d ? "-" : "") + Math.round(d * 100) + "%</text>";
+  s += '<text x="' + (L + (W - L - R) / 2) + '" y="' + (H - 6) + '" text-anchor="middle">drop in conversion</text>';
+  s += '<text x="' + (L - 6) + '" y="' + (y(base) + 4) + '" text-anchor="end">' + money(base) + "</text>";
+  s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(base) + '" y2="' + y(base) + '" stroke="var(--p-ink)" stroke-dasharray="5 4" stroke-width="1.2"/>';
+  var shades = [1, 0.7, 0.45, 0.3];
+  rows.forEach(function (r, i) {
+    var v0 = M.weeklyNewMrr(vis, conv, r.price, 0), v1 = M.weeklyNewMrr(vis, conv, r.price, maxD);
+    s += '<path class="ln draw" pathLength="100" d="M' + x(0) + " " + y(v0) + " L" + x(maxD) + " " + y(v1) + '" stroke="var(--p-sig)" stroke-opacity="' + shades[i % 4] + '" style="animation-delay:' + i * 0.25 + 's"/>';
+    s += '<text class="pop" x="' + (x(0) + 6) + '" y="' + (y(v0) - 6) + '" style="animation-delay:' + (0.6 + i * 0.25) + 's">' + money(r.price) + "</text>";
+    if (r.be > 0 && r.be <= maxD) s += '<circle class="pop" cx="' + x(r.be) + '" cy="' + y(base) + '" r="5" fill="var(--p-bg)" stroke="var(--p-sig)" stroke-width="2" style="animation-delay:' + (1 + i * 0.25) + 's"><title>' + money(r.price) + " breaks even at a " + pct(r.be) + " drop</title></circle>";
+  });
+  s += '<path class="ln draw" pathLength="100" d="M' + x(0) + " " + y(base) + " L" + x(maxD) + " " + y(M.weeklyNewMrr(vis, conv, cur, maxD)) + '" stroke="var(--p-mute)"/>';
+  return s + "</svg>";
+}
+
+var FRESH = { o1: true, o2: false, o3: false, o4: false };
+function animate(el) {
+  el.classList.toggle("still", reduce || !FRESH[el.id.slice(4)]);
+  FRESH[el.id.slice(4)] = false;
+}
+
+/* 02 Package builder */
+var SAMPLES = {
+  draft: {
+    mode: "atomized", aud: "Solo instructors, Growing studios, Multi-location brands",
+    packs: [["Starter", 39, "Solo instructors", "plg"], ["Studio", 79, "Growing studios", "plg"], ["Studio Pro", 89, "Growing studios", "plg"], ["Network", 129, "Multi-location brands", "slg"]],
+    feats: [["Online booking", [1, 1, 1, 1], 0], ["Card payments", [1, 1, 1, 1], 0], ["Memberships and class packs", [0, 1, 1, 1], 0], ["Automated reminders", [0, 1, 1, 1], 0],
+      ["Waitlists", [0, 0, 1, 1], 0], ["Staff payroll reports", [0, 0, 0, 1], 0], ["Multi-location dashboard", [0, 0, 0, 1], 0], ["Gift cards", [0, 0, 0, 0], 0],
+      ["Branded member app", [0, 0, 0, 0], 1], ["Text message campaigns", [0, 0, 0, 0], 1], ["On-demand video library", [0, 0, 0, 0], 1], ["Priority support", [0, 0, 0, 1], 1]]
+  },
+  fixed: {
+    mode: "atomized", aud: "Solo instructors, Growing studios, Multi-location brands",
+    packs: [["Starter", 39, "Solo instructors", "plg"], ["Studio", 79, "Growing studios", "plg"], ["Network", 129, "Multi-location brands", "slg"]],
+    feats: [["Online booking", [1, 1, 1], 0], ["Card payments", [1, 1, 1], 0], ["Gift cards", [1, 1, 1], 0], ["Memberships and class packs", [0, 1, 1], 0], ["Automated reminders", [0, 1, 1], 0],
+      ["Waitlists", [0, 1, 1], 0], ["Text message campaigns", [0, 1, 1], 0], ["Staff payroll reports", [0, 0, 1], 0], ["Multi-location dashboard", [0, 0, 1], 0], ["Priority support", [0, 0, 1], 0],
+      ["Branded member app", [0, 0, 0], 1], ["On-demand video library", [0, 0, 0], 1]]
+  }
+};
+var S = { packs: [], feats: [] };
+function load(k) {
+  var d = SAMPLES[k];
+  $("mode").value = d.mode; $("aud").value = d.aud;
+  S.packs = d.packs.map(function (p) { return { name: p[0], price: p[1], aud: p[2], motion: p[3] }; });
+  S.feats = d.feats.map(function (f) { return { name: f[0], in: f[1].map(Boolean), addon: !!f[2] }; });
+  loadCopy(k); renderTables(); runAll();
+}
+function auds() { return $("aud").value.split(",").map(function (s) { return s.trim(); }).filter(Boolean); }
+function renderTables() {
+  var a = auds(), atom = $("mode").value === "atomized";
+  var opt = function (list, v) { return list.map(function (x) { return '<option' + (x === v ? " selected" : "") + ">" + esc(x) + "</option>"; }).join(""); };
+  var h = '<tr><th>Package</th><th class="num">Price a month</th><th>Who it is for</th><th>How it is sold</th><th></th></tr>';
+  S.packs.forEach(function (p, i) {
+    h += '<tr><td><input type="text" aria-label="Package name" data-pk="' + i + '" data-k="name" value="' + esc(p.name) + '"></td>' +
+      '<td><input type="number" aria-label="Price" data-pk="' + i + '" data-k="price" value="' + p.price + '" style="width:90px"></td>' +
+      '<td><select aria-label="Audience" data-pk="' + i + '" data-k="aud"><option value=""' + (p.aud ? "" : " selected") + '>No buyer named</option>' + opt(a, p.aud) + "</select></td>" +
+      '<td><select aria-label="Sales motion" data-pk="' + i + '" data-k="motion"><option value="plg"' + (p.motion === "plg" ? " selected" : "") + '>Self-serve</option><option value="slg"' + (p.motion === "slg" ? " selected" : "") + ">Sales-led</option></select></td>" +
+      '<td><button class="btn small" data-delpk="' + i + '" aria-label="Remove ' + esc(p.name) + '">Remove</button></td></tr>';
+  });
+  $("pkt").innerHTML = h;
+  var f = "<tr><th>Feature</th>" + S.packs.map(function (p) { return '<th class="c">' + esc(p.name) + "</th>"; }).join("") + (atom ? '<th class="c">Paid add-on</th>' : "") + "<th></th></tr>";
+  S.feats.forEach(function (ft, i) {
+    f += '<tr><td><input type="text" aria-label="Feature name" data-ft="' + i + '" data-k="name" value="' + esc(ft.name) + '"></td>' +
+      S.packs.map(function (p, j) { return '<td class="c"><input type="checkbox" aria-label="' + esc(ft.name + " in " + p.name) + '" data-ft="' + i + '" data-in="' + j + '"' + (ft.in[j] ? " checked" : "") + "></td>"; }).join("") +
+      (atom ? '<td class="c"><input type="checkbox" aria-label="' + esc(ft.name) + ' sold as add-on" data-ft="' + i + '" data-k="addon"' + (ft.addon ? " checked" : "") + "></td>" : "") +
+      '<td><button class="btn small" data-delft="' + i + '" aria-label="Remove ' + esc(ft.name) + '">Remove</button></td></tr>';
+  });
+  $("ftt").innerHTML = f;
+}
+root.addEventListener("input", function (e) {
+  var t = e.target;
+  if (t.dataset.ck != null || t.id === "ppl-main") return;
+  if (t.dataset.pk != null) { var p = S.packs[+t.dataset.pk]; p[t.dataset.k] = t.dataset.k === "price" ? parseFloat(t.value) || 0 : t.value; if (t.dataset.k === "name") relabel(); }
+  else if (t.dataset.ft != null) { var f = S.feats[+t.dataset.ft]; if (t.dataset.in != null) f.in[+t.dataset.in] = t.checked; else if (t.dataset.k === "addon") f.addon = t.checked; else f.name = t.value; }
+  else if (t.dataset.cp != null) { COPY[t.dataset.cp] = COPY[t.dataset.cp] || {}; COPY[t.dataset.cp][t.dataset.k] = t.type === "radio" ? true : t.value; if (t.type === "radio") { hl = t.dataset.cp; renderCards(); } }
+  if (t.id === "ppl-mode" || t.id === "ppl-aud") { renderTables(); renderCards(); }
+  runAll();
+});
+function relabel() { var th = $("ftt").querySelectorAll("th.c"); S.packs.forEach(function (p, j) { if (th[j]) th[j].textContent = p.name; }); }
+root.addEventListener("click", function (e) {
+  var t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.delpk != null) { var i = +t.dataset.delpk; S.packs.splice(i, 1); S.feats.forEach(function (f) { f.in.splice(i, 1); }); renderTables(); renderCards(); runAll(); }
+  if (t.dataset.delft != null) { S.feats.splice(+t.dataset.delft, 1); renderTables(); runAll(); }
+  if (t.dataset.copy) copy(t.dataset.copy);
+  if (t.dataset.copyp != null) copyText(PROMPTS[+t.dataset.copyp], t.nextElementSibling);
+});
+$("addpk").onclick = function () { var last = S.packs[S.packs.length - 1]; S.packs.push({ name: "New package", price: last ? Math.round(last.price * 1.6) : 39, aud: "", motion: "plg" }); S.feats.forEach(function (f) { f.in.push(false); }); renderTables(); renderCards(); runAll(); };
+$("addft").onclick = function () { S.feats.push({ name: "New feature", in: S.packs.map(function () { return false; }), addon: false }); renderTables(); runAll(); };
+$("s-draft").onclick = function () { load("draft"); };
+$("s-fixed").onclick = function () { load("fixed"); };
+
+function feats(i) { return S.feats.filter(function (f) { return f.in[i]; }).map(function (f) { return f.name; }); }
+function analyzePacks() {
+  var out = [], atom = $("mode").value === "atomized", P = S.packs, a = auds();
+  var add = function (lvl, area, text) { out.push({ lvl: lvl, area: area, text: text }); };
+  var addons = atom ? S.feats.filter(function (f) { return f.addon; }) : [];
+  if (P.length > 4) add("fix", "Over-atomized", P.length + " packages is more than most buyers can compare on one page. Three or four, each for a named buyer, is easier to choose from.");
+  if (addons.length > 3) add("fix", "Over-atomized", addons.length + " paid add-ons (" + addons.map(function (f) { return f.name; }).join(", ") + "). Past three, the real price is hard to see before checkout. Fold the most-wanted ones into a package.");
+  if (!atom && S.feats.some(function (f) { return f.addon; })) add("ok", "Note", "Some features are marked as add-ons, but holistic packaging ignores add-ons. They count only if a package includes them.");
+  P.forEach(function (p, i) {
+    if (!p.aud) add("fix", "No clear buyer", p.name + " names no buyer. If nobody can say who it is for, sales cannot sell it and the page cannot highlight it.");
+    for (var j = i + 1; j < P.length; j++) {
+      if (p.aud && p.aud === P[j].aud && p.motion === P[j].motion) add("fix", "No clear buyer", p.name + " and " + P[j].name + " are both for " + p.aud + ", sold the same way. Buyers will stall between them. Merge them or point one at another audience.");
+      var fi = feats(i), fj = feats(j);
+      if (fi.length && fi.join("|") === fj.join("|")) add("fix", "Overlap", p.name + " and " + P[j].name + " include exactly the same features. Only the price differs.");
+    }
+    if (i > 0) {
+      var lower = feats(i - 1), upper = feats(i);
+      var lost = lower.filter(function (f) { return upper.indexOf(f) < 0; });
+      var gained = upper.filter(function (f) { return lower.indexOf(f) < 0; });
+      if (lost.length) add("fix", "Gap", p.name + " drops " + lost.join(", ") + ", which the cheaper " + P[i - 1].name + " has. An upgrade should never take something away.");
+      if (gained.length === 1) add("watch", "Overlap", p.name + " adds only " + gained[0] + " over " + P[i - 1].name + " for " + money(p.price - P[i - 1].price) + " more. One feature is a thin reason to move up; make sure it is the one that buyer needs most.");
+      if (gained.length === 0 && lost.length) add("fix", "Gap", p.name + " adds nothing over " + P[i - 1].name + ". There is no reason to move up.");
+      if (p.price <= P[i - 1].price) add("fix", "Gap", p.name + " costs no more than " + P[i - 1].name + ". Order packages from lowest to highest price.");
+    }
+  });
+  S.feats.forEach(function (f) {
+    var inAny = f.in.some(Boolean);
+    if (!inAny && !(atom && f.addon)) add("fix", "Gap", f.name + " is in no package" + (atom ? " and is not sold as an add-on" : "") + ". Nobody can buy it.");
+    if (inAny && atom && f.addon) add("watch", "Overlap", f.name + " is in " + P.filter(function (p, j) { return f.in[j]; }).map(function (p) { return p.name; }).join(", ") + " and also sold as an add-on. Say plainly which packages need to buy it.");
+  });
+  a.forEach(function (x) { if (!P.some(function (p) { return p.aud === x; })) add("fix", "Gap", x + " is a named audience with no package built for them."); });
+  var plg = P.filter(function (p) { return p.motion === "plg"; }), slg = P.filter(function (p) { return p.motion === "slg"; });
+  if (plg.length && slg.length) { var firstS = P.findIndex(function (p) { return p.motion === "slg"; }); if (P.slice(firstS).some(function (p) { return p.motion === "plg"; })) add("watch", "Motion", "A self-serve package sits above a sales-led one. Buyers usually expect the hand-off to sales at the top of the ladder."); }
+  return out;
+}
+function packOut() {
+  var o = $("o2"), flags = analyzePacks();
+  var order = { fix: 0, watch: 1, ok: 2 };
+  flags.sort(function (a, b) { return order[a.lvl] - order[b.lvl]; });
+  var fixN = flags.filter(function (f) { return f.lvl === "fix"; }).length;
+  var h = "<h3>What a pricing review would flag</h3>" + '<div class="verdict' + (fixN ? " flag" : "") + '">' + (fixN ? fixN + " to fix" : "Clean") + "</div>";
+  h += flags.length ? '<ul class="flags">' + flags.map(function (f, i) { return '<li class="' + f.lvl + '" style="animation-delay:' + i * 0.05 + 's"><span class="tag">' + (f.lvl === "fix" ? "Fix" : f.lvl === "watch" ? "Watch" : "Note") + "</span><b>" + esc(f.area) + ".</b> " + esc(f.text) + "</li>"; }).join("") + "</ul>" : "<p>No over-atomizing, every package has a buyer, no overlap and no gaps.</p>";
+  var plg = S.packs.filter(function (p) { return p.motion === "plg"; }), slg = S.packs.filter(function (p) { return p.motion === "slg"; });
+  var d1 = num("d1", 10) / 100, d2 = num("d2", 20) / 100, trial = num("trialpk", 14);
+  var addons = $("mode").value === "atomized" ? S.feats.filter(function (f) { return f.addon; }).map(function (f) { return f.name; }) : [];
+  h += "<h3>Self-serve and sales-led, side by side</h3><div class=\"two\">";
+  h += '<div class="box"><h4>Self-serve (product-led): ' + (plg.length ? esc(plg.map(function (p) { return p.name; }).join(", ")) : "no packages") + "</h4><ul>" +
+    "<li>Price shown on the page, buy with a card, no call needed.</li>" +
+    "<li>" + (trial ? trial + "-day free trial, ending in a plain choice of package." : "No trial: the first month or a free tier has to do the convincing.") + "</li>" +
+    "<li>The product shows the upgrade: a limit message or locked feature that names the package that unlocks it.</li>" +
+    (addons.length ? "<li>Add-ons (" + esc(addons.join(", ")) + ") bought in the product, with the price shown before checkout.</li>" : "") +
+    "<li>Monthly or yearly billing, with the yearly saving stated in money, not only a percentage.</li></ul></div>";
+  h += '<div class="box"><h4>Sales-led: ' + (slg.length ? esc(slg.map(function (p) { return p.name; }).join(", ")) : "no packages") + "</h4><ul>" +
+    "<li>Page shows a starting price and a talk to sales button, not a checkout.</li>" +
+    "<li>Quote built in the CRM from the price book, with a yearly contract.</li>" +
+    "<li>Discount rules: a rep can give up to " + pct(d1) + ", a manager approves up to " + pct(d2) + ", and Finance approves anything deeper.</li>" +
+    (slg.length ? "<li>Lowest price without Finance: " + slg.map(function (p) { return esc(p.name) + " " + money(p.price * (1 - d1)) + " (rep) or " + money(p.price * (1 - d2)) + " (manager)"; }).join("; ") + ".</li>" : "") +
+    "<li>Sales-led onboarding and a named contact, which is part of what the higher price pays for.</li></ul></div></div>";
+  o.innerHTML = h; animate(o);
+  texts.pack = "PACKAGING PLAN\nProduct: " + $("product").value + "\nStyle: " + $("mode").selectedOptions[0].text + "\n\nPackages\n" +
+    S.packs.map(function (p, i) { return "- " + p.name + ", " + money(p.price) + " a month, for " + (p.aud || "no buyer named") + ", " + (p.motion === "plg" ? "self-serve" : "sales-led") + ": " + feats(i).join(", "); }).join("\n") +
+    (addons.length ? "\nPaid add-ons: " + addons.join(", ") : "") + "\n\nFlags\n" + (flags.length ? flags.map(function (f) { return "- " + (f.lvl === "fix" ? "Fix" : f.lvl === "watch" ? "Watch" : "Note") + ", " + f.area + ": " + f.text; }).join("\n") : "- None") +
+    "\n\nDiscount rules: rep up to " + pct(d1) + ", manager up to " + pct(d2) + ", Finance beyond that.";
+}
+
+/* 03 Pricing page check */
+var COPY = {}, hl = null;
+var COPIES = {
+  draft: { main: "Growing studios", hl: "Network", c: {
+    "Starter": ["Robust, all-in-one, best-in-class scheduling platform", "", "Start free trial", ""],
+    "Studio": ["Booking, payments, memberships, class packs, reminders, waitlists", "Growing studios", "Start free trial", "Need waitlists?"],
+    "Studio Pro": ["Everything in Studio, plus more power", "Growing studios", "Start free trial", ""],
+    "Network": ["Run every location from one place and see which ones grow", "Studio brands with two or more locations", "Start free trial", ""] } },
+  fixed: { main: "Growing studios", hl: "Studio", c: {
+    "Starter": ["Take bookings and card payments online so you stop chasing clients by text", "Solo instructors teaching under 20 classes a week", "Start free trial", "Selling memberships or class packs moves you to Studio"],
+    "Studio": ["Fill every class and keep members coming back with memberships, reminders and waitlists", "Growing studios with a front desk and regular members", "Start free trial", "Opening a second location moves you to Network"],
+    "Network": ["Run every location from one place and see which ones grow", "Studio brands with two or more locations", "Talk to sales", ""] } }
+};
+function loadCopy(k) { var d = COPIES[k]; COPY = {}; hl = d.hl; Object.keys(d.c).forEach(function (n) { var c = d.c[n]; COPY[n] = { value: c[0], who: c[1], cta: c[2], up: c[3] }; }); MAIN = d.main; }
+var MAIN = "";
+function renderCards() {
+  var a = auds(); var sel = $("main"); MAIN = MAIN || a[0] || "";
+  sel.innerHTML = a.map(function (x) { return "<option" + (x === MAIN ? " selected" : "") + ">" + esc(x) + "</option>"; }).join("");
+  sel.onchange = function () { MAIN = sel.value; runAll(); };
+  $("cards").innerHTML = S.packs.map(function (p, i) {
+    var c = COPY[p.name] || {}, top = i === S.packs.length - 1;
+    var f = function (k, label, ph) { return '<label>' + label + '<input type="text" data-cp="' + esc(p.name) + '" data-k="' + k + '" value="' + esc(c[k] || "") + '" placeholder="' + esc(ph) + '"></label>'; };
+    return '<div class="pk' + (hl === p.name ? " hl" : "") + '"><div class="top"><b>' + esc(p.name) + '</b><span class="meta">' + money(p.price) + " a month, " + (p.motion === "plg" ? "self-serve" : "sales-led") + ", for " + esc(p.aud || "no buyer named") + '</span><label style="margin-left:auto"><input type="radio" name="ppl-hl" data-cp="' + esc(p.name) + '" data-k="hl"' + (hl === p.name ? " checked" : "") + "> Highlighted on the page</label></div>" +
+      '<div class="grid">' + f("value", "Value statement", "What this buyer gets, in their words") + f("who", "Who it is for line", "Who should pick this") + f("cta", "Button text", "Start free trial or Talk to sales") + (top ? "" : f("up", "Reason to move up", "What sends a buyer to the next package")) + "</div></div>";
+  }).join("");
+}
+var JARGON = ["robust", "seamless", "leverage", "synergy", "best-in-class", "powerful", "all-in-one", "cutting-edge", "world-class", "next-gen", "revolutionary", "more power", "unlock", "supercharge"];
+function checkPage() {
+  var P = S.packs, rows = [], block = 0, fix = 0;
+  var hlPack = P.find(function (p) { return p.name === hl; });
+  P.forEach(function (p, i) {
+    var c = COPY[p.name] || {}, out = [];
+    var v = (c.value || "").trim(), words = v ? v.split(/\s+/).length : 0, lv = v.toLowerCase();
+    var jar = JARGON.filter(function (j) { return lv.indexOf(j) >= 0; });
+    var valueOk = true;
+    if (!v) { out.push(["fix", "No value statement. A buyer cannot tell what this package does for them."]); block++; valueOk = false; }
+    else {
+      if (jar.length) { out.push(["fix", "Value statement leans on words that say nothing: " + jar.join(", ") + ". Name the result instead."]); valueOk = false; }
+      if ((v.match(/,/g) || []).length >= 3) { out.push(["fix", "Value statement reads as a feature list. Lead with what the buyer gets, then list features below it."]); valueOk = false; }
+      if (/^everything in/i.test(v)) { out.push(["fix", "Value statement only points at another package. Say what is new and why it matters."]); valueOk = false; }
+      if (words > 22) { out.push(["watch", "Value statement runs " + words + " words. Under 20 reads in one glance."]); }
+    }
+    if (!(c.who || "").trim()) { out.push(["fix", "No who it is for line. Buyers self-select faster when the page names them."]); }
+    var cta = (c.cta || "").toLowerCase();
+    if (p.motion === "slg" && !/(talk|contact|demo|sales|call|quote)/.test(cta)) out.push(["fix", "Sales-led package with a self-serve button. Use talk to sales or book a demo so the buyer lands in a quote, not a checkout."]);
+    if (p.motion === "plg" && /(talk|contact|demo|sales|quote)/.test(cta)) out.push(["watch", "Self-serve package sends buyers to sales. That adds a step a card buyer did not ask for."]);
+    if (i < P.length - 1) {
+      var next = P[i + 1], fence = feats(i + 1).filter(function (f) { return feats(i).indexOf(f) < 0; });
+      var up = (c.up || "").trim(), lu = up.toLowerCase();
+      if (!up) out.push(["fix", "No reason to move up to " + next.name + ". Name the limit or need that sends a buyer there."]);
+      else if (!/\d/.test(up) && !fence.some(function (f) { return f.toLowerCase().split(/\s+/).some(function (w) { return w.length > 3 && lu.indexOf(w) >= 0; }); }) && lu.indexOf(next.name.toLowerCase()) < 0)
+        out.push(["watch", "The reason to move up does not name a limit or a feature " + next.name + " adds" + (fence.length ? " (" + fence.join(", ") + ")" : "") + "."]);
+      var jump = next.price / p.price;
+      if (jump > 2.5 && next.motion === "plg") out.push(["watch", next.name + " costs " + jump.toFixed(1) + " times " + p.name + ". A jump that big on a self-serve page needs a value step to match, or a package in between."]);
+    }
+    out.forEach(function (x) { if (x[0] === "fix") fix++; });
+    rows.push({ p: p, out: out, valueOk: valueOk });
+  });
+  var top = [];
+  if (!hlPack) { top.push(["fix", "No package is highlighted. Most visitors need a suggested starting point."]); block++; }
+  else {
+    if (hlPack.aud !== MAIN) { top.push(["fix", "The highlighted package, " + hlPack.name + ", is for " + (hlPack.aud || "no named buyer") + ", but most visitors are " + MAIN + ". Highlight the package built for them."]); fix++; }
+    if (hlPack.motion === "slg" && P.some(function (p) { return p.motion === "plg"; })) { top.push(["watch", "The highlighted package is sales-led on a page most people buy from by card. Highlighting it sends the main audience to a call."]); }
+    if (hlPack.aud === MAIN) top.push(["ok", "The highlighted package, " + hlPack.name + ", is built for the main audience, " + MAIN + "."]);
+  }
+  return { rows: rows, top: top, verdict: block ? "Not ready" : fix ? "Fix first" : "Ready", n: fix + block };
+}
+function pageOut() {
+  var o = $("o3"), r = checkPage();
+  var li = function (x, i) { return '<li class="' + x[0] + '" style="animation-delay:' + i * 0.05 + 's"><span class="tag">' + (x[0] === "fix" ? "Fix" : x[0] === "watch" ? "Watch" : "Good") + "</span>" + esc(x[1]) + "</li>"; };
+  var h = '<h3>Page verdict</h3><div class="verdict' + (r.verdict === "Ready" ? "" : " flag") + '">' + r.verdict + "</div>";
+  h += '<div class="wrap"><table><tr><th>Package</th><th>Value clear</th><th>Who it is for</th><th>Clear path up</th></tr>' + r.rows.map(function (x, i) {
+    var c = COPY[x.p.name] || {}, last = i === r.rows.length - 1;
+    var pathOk = last || !x.out.some(function (o) { return /move up|costs .* times/.test(o[1]); });
+    return "<tr><td>" + esc(x.p.name) + "</td><td>" + (x.valueOk ? "Yes" : "No") + "</td><td>" + ((c.who || "").trim() ? "Yes" : "No") + "</td><td>" + (last ? "Top package" : pathOk ? "Yes" : "No") + "</td></tr>";
+  }).join("") + "</table></div>";
+  h += '<h4>Highlight</h4><ul class="flags">' + r.top.map(li).join("") + "</ul>";
+  r.rows.forEach(function (x) { if (x.out.length) h += "<h4>" + esc(x.p.name) + '</h4><ul class="flags">' + x.out.map(li).join("") + "</ul>"; });
+  o.innerHTML = h; animate(o);
+  texts.page = "PRICING PAGE CHECK\nProduct: " + $("product").value + "\nMain audience: " + MAIN + "\nVerdict: " + r.verdict + "\n\n" + r.top.map(function (x) { return "- " + x[1]; }).join("\n") + "\n\n" +
+    r.rows.map(function (x) { return x.p.name + "\n" + (x.out.length ? x.out.map(function (y) { return "- " + (y[0] === "fix" ? "Fix: " : "Watch: ") + y[1]; }).join("\n") : "- No issues"); }).join("\n\n");
+}
+
+/* 04 Migration and change plan */
+var MODEL = { flat: "one flat price per account", seat: "price per seat", tier: "tiered packages", usage: "usage-based pricing", hybrid: "packages plus usage", free: "a free tier plus paid packages" };
+function movePlan() {
+  var from = $("from").value, to = $("to").value, motion = $("motion").value, gf = $("gf").value, notice = Math.round(num("notice", 6)), prot = Math.round(num("protect", 6));
+  var usage = to === "usage" || to === "hybrid", seat = to === "seat", free = to === "free";
+  var sales = motion !== "plg", self = motion !== "slg";
+  var gfText = { term: "existing customers keep their price for " + prot + " months, then move", renewal: "existing customers move at their next renewal", forever: "existing customers keep their price for good", now: "everyone moves at launch, existing customers get a credit" }[gf];
+  var T = [];
+  var t = function (team, w, task) { T.push({ team: team, w: w, task: task }); };
+  t("Finance", 11, "Model revenue under " + MODEL[from] + " and " + MODEL[to] + ": new MRR, churn from the change and the cost of the grandfathering choice (" + gfText + ").");
+  t("Finance", 8, "Review revenue recognition and sales tax for the new plans" + (usage ? ", including how usage is billed in arrears" : "") + ".");
+  t("Finance", 3, "Set the baseline: MRR, expansion and churn by plan, so the first read compares like with like.");
+  t("Finance", -4, "First read against the model. Bring the numbers to the leadership review.");
+  t("Product", 11, "Define each package: what it includes, its limits and the entitlement that turns each feature on.");
+  if (self) t("Product", 8, "Write the in-product limit messages and upgrade prompts, each naming the package that unlocks the feature.");
+  t("Product", 4, "In-product notice for existing customers, shown " + notice + " weeks before their change.");
+  if (usage) t("Product", 6, "Usage meter customers can see, with alerts before they reach a threshold, so nobody gets a surprise bill.");
+  t("Product", -2, "Watch usage near the new limits and flag accounts about to hit one.");
+  t("Engineering", 10, "Billing system: new plans, prices, proration and yearly options" + (seat ? ", plus seat counting and true-ups" : "") + (usage ? ", plus metering and usage invoices" : "") + ".");
+  t("Engineering", 8, "Entitlements per package, switched on by plan so the product matches the pricing page.");
+  t("Engineering", 6, "Migration run for existing accounts, tested on a copy of real billing records first.");
+  if (gf !== "now") t("Engineering", 4, "Keep grandfathered plans billable and flagged, with the date each one moves" + (gf === "forever" ? " (none, they stay)" : "") + ".");
+  if (free) t("Engineering", 6, "Free tier limits and abuse controls, so free accounts cannot use paid capacity.");
+  t("Engineering", 1, "Switch a small group first, check invoices by hand, then switch everyone.");
+  if (sales) {
+    t("Ops", 9, "CRM: new products and price book, old price book kept for open deals only.");
+    t("Ops", 7, "Quoting tool and discount approval rules for the new packages" + (usage ? ", including committed usage and overage rates" : "") + ".");
+    t("Ops", 5, "Reports and dashboards by plan, ready before the first deal closes.");
+    t("Ops", 2, "Freeze the old price book for new deals.");
+    t("Sales", 7, "New pitch and talk track: why the model changed, written from the buyer's side.");
+    t("Sales", 5, "Battlecards updated: how we compare after the change, and objections with tested answers.");
+    t("Sales", 4, "Role play and sign-off for every rep before they can quote the new packages.");
+    t("Sales", 3, "Plan for open deals and renewals: which quotes are honored, until when, and who approves exceptions.");
+  } else {
+    t("Ops", 6, "Plan and payment data mapped so reports and the customer record show the new plans.");
+    t("Sales", 4, "If anyone helps self-serve buyers upgrade, brief them on the new packages and the upgrade path.");
+  }
+  t("Support", 6, "Help articles and a billing FAQ for the new " + MODEL[to] + ".");
+  t("Support", 4, "Saved replies and an escalation path for billing complaints and refund requests.");
+  t("Support", 2, "Extra cover planned for launch week and the weeks when existing customers move.");
+  t("Support", -1, "Tag every ticket about the change and review them daily with Product and Marketing.");
+  t("Marketing", 6, "Pricing page and comparison table" + (self ? ", with prices and self-serve buttons" : ", with talk to sales on every package") + ".");
+  t("Marketing", 5, "Existing-customer communication plan: notice email, reminder, in-product message and the answer page.");
+  t("Marketing", notice, "Notice email to existing customers: what changes, when, what it costs them and what they keep (" + gfText + ").");
+  t("Marketing", 2, "Reminder to existing customers, and updated trial and onboarding emails for new signups.");
+  t("Marketing", 0, "Pricing page live; ads, website copy and sales decks switched the same day.");
+  t("Marketing", -3, "Short survey to customers who moved: was the change clear, did anything surprise them.");
+  T.sort(function (a, b) { return b.w - a.w; });
+  var teams = ["Finance", "Product", "Engineering", "Ops", "Sales", "Support", "Marketing"];
+  var lbl = function (w) { return w > 0 ? "T-" + w : w === 0 ? "Launch" : "T+" + -w; };
+  var h = '<div class="strip"><div><b>' + teams.length + "</b><span>teams with changes</span></div><div><b>" + T.length + "</b><span>tasks in the plan</span></div><div><b>T-12</b><span>leadership sign-off, before anything starts</span></div><div><b>T-" + notice + "</b><span>notice to existing customers</span></div></div>";
+  h += '<div class="gate"><b>Leadership alignment, T-12.</b> Finance, Product, Sales and Marketing leaders agree on the new model (' + esc(MODEL[from]) + " to " + esc(MODEL[to]) + "), the price points, the grandfathering choice (" + esc(gfText) + "), the revenue goal and who decides exceptions. Nothing below starts until this yes. A second go or no-go at T-2 reads the readiness checklist.</div>";
+  h += timeline(T, teams);
+  h += '<div class="wrap"><table><tr><th>When</th><th>Team</th><th>What changes</th></tr>' + T.map(function (x) { return '<tr><td class="tminus">' + lbl(x.w) + "</td><td>" + x.team + "</td><td>" + esc(x.task) + "</td></tr>"; }).join("") + "</table></div>";
+  var checks = ["Leadership signed off on model, prices, grandfathering and the revenue goal", "Billing tested end to end on test accounts, including upgrades, downgrades and refunds",
+    "Every package's entitlements match the pricing page", sales ? "New CRM price book live, old one frozen for new deals" : "Customer record shows the new plans",
+    sales ? "Quote approvals and discount rules tested" : "Upgrade path tested from every package", sales ? "Every rep signed off on the new pitch and battlecards" : "Anyone helping buyers is briefed",
+    "Help articles and billing FAQ published", "Support saved replies and escalation path ready", "Existing customers got notice at least " + notice + " weeks ahead",
+    gf === "now" ? "Credits applied to every existing account" : "Grandfathered accounts flagged in billing" + (sales ? " and the CRM" : ""), "Rollback plan written and owned", "Dashboards ready for the first read"];
+  var done = CHECKED.filter(Boolean).length;
+  h += "<h3>Readiness checklist for the T-2 go or no-go</h3>" + '<div class="meter" aria-hidden="true"><i style="width:' + Math.round(100 * done / checks.length) + '%"></i></div><p class="hint" id="ppl-ready">' + done + " of " + checks.length + " ready</p>" +
+    checks.map(function (c, i) { return '<label class="check"><input type="checkbox" data-ck="' + i + '"' + (CHECKED[i] ? " checked" : "") + "><span>" + esc(c) + "</span></label>"; }).join("");
+  var o = $("o4"); o.innerHTML = h; animate(o);
+  o.querySelectorAll("[data-ck]").forEach(function (b) { b.onchange = function () { CHECKED[+b.dataset.ck] = b.checked; var d = CHECKED.filter(Boolean).length; o.querySelector(".meter i").style.width = Math.round(100 * d / checks.length) + "%"; $("ready").textContent = d + " of " + checks.length + " ready"; texts.move = moveText(); }; });
+  var moveText = function () { return "PRICING MODEL CHANGE PLAN\nProduct: " + $("product").value + "\nFrom " + MODEL[from] + " to " + MODEL[to] + ". Sold: " + $("motion").selectedOptions[0].text + ".\nExisting customers: " + gfText + ". Notice: " + notice + " weeks.\n\nLEADERSHIP ALIGNMENT, T-12: model, prices, grandfathering, revenue goal, who decides exceptions. Nothing starts until this yes.\nGO OR NO-GO, T-2: readiness checklist below.\n\n" +
+    teams.map(function (tm) { return tm.toUpperCase() + "\n" + T.filter(function (x) { return x.team === tm; }).map(function (x) { return "- " + lbl(x.w) + ": " + x.task; }).join("\n"); }).join("\n\n") +
+    "\n\nREADINESS CHECKLIST\n" + checks.map(function (c, i) { return "[" + (CHECKED[i] ? "x" : " ") + "] " + c; }).join("\n"); };
+  texts.move = moveText();
+  MOVE = { from: MODEL[from], to: MODEL[to], gf: gfText, notice: notice };
+}
+var CHECKED = [], MOVE = {};
+function timeline(T, teams) {
+  var W = 660, rowH = 24, L = 92, R = 14, top = 22, H = top + teams.length * rowH + 26, min = -4, max = 12;
+  var x = function (w) { return L + (W - L - R) * (max - w) / (max - min); };
+  var s = '<svg class="chart" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Timeline of tasks by team, counted in weeks before launch">';
+  for (var w = max; w >= min; w -= 2) s += '<line class="ax" x1="' + x(w) + '" x2="' + x(w) + '" y1="' + (top - 6) + '" y2="' + (H - 22) + '"/><text x="' + x(w) + '" y="' + (H - 8) + '" text-anchor="middle">' + (w > 0 ? "T-" + w : w === 0 ? "Launch" : "T+" + -w) + "</text>";
+  s += '<line x1="' + x(0) + '" x2="' + x(0) + '" y1="' + (top - 10) + '" y2="' + (H - 22) + '" stroke="var(--p-ink)" stroke-width="1.5"/>';
+  s += '<line x1="' + x(12) + '" x2="' + x(12) + '" y1="' + (top - 10) + '" y2="' + (H - 22) + '" stroke="var(--p-sig)" stroke-dasharray="4 3" stroke-width="1.5"/><text x="' + (x(12) + 4) + '" y="' + (top - 10) + '" style="fill:var(--p-sig)">leadership yes</text>';
+  teams.forEach(function (tm, i) {
+    var y = top + i * rowH + rowH / 2, ws = T.filter(function (q) { return q.team === tm; }).map(function (q) { return q.w; });
+    if (!ws.length) return;
+    s += '<text x="' + (L - 8) + '" y="' + (y + 4) + '" text-anchor="end">' + tm + "</text>";
+    var a = Math.max.apply(null, ws), b = Math.min.apply(null, ws);
+    s += '<path class="draw" pathLength="100" d="M' + x(a) + " " + y + " L" + x(b) + " " + y + '" stroke="var(--p-sig)" stroke-width="3" fill="none" style="animation-delay:' + i * 0.12 + 's"/>';
+    ws.forEach(function (w) { s += '<circle class="pop" cx="' + x(w) + '" cy="' + y + '" r="4.5" fill="var(--p-bg)" stroke="var(--p-sig)" stroke-width="2" style="animation-delay:' + (0.5 + i * 0.12) + 's"/>'; });
+  });
+  return s + "</svg>";
+}
+
+/* Prompts */
+var PROMPTS = [];
+function prompts() {
+  var prod = $("product").value, pk = S.packs.map(function (p, i) { return "- " + p.name + " (" + money(p.price) + " a month, for " + (p.aud || "buyer not named yet") + ", " + (p.motion === "plg" ? "self-serve" : "sales-led") + "): " + feats(i).join(", "); }).join("\n");
+  PROMPTS = [
+    "You are helping a product marketer name software packages.\nProduct: " + prod + "\nPackages, lowest first:\n" + pk + "\n\nSuggest three sets of package names. Rules: plain words a buyer would say out loud, the order of value is obvious from the names alone, no made-up words, no superlatives. For each set, one sentence on why it fits these buyers. Do not change prices, features or audiences. I will choose and edit.",
+    "You are helping a product marketer write pricing page copy.\nProduct: " + prod + "\nPackages, lowest first:\n" + pk + "\n\nFor each package write: a value statement under 20 words that names the result for that buyer, a who it is for line, button text (start a trial for self-serve, talk to sales for sales-led), and for every package except the top one, the limit or need that should move a buyer up. No jargon such as seamless, robust or powerful. Do not invent features or numbers. I will review every line before it goes live.",
+    "You are helping a product marketer draft a notice email to existing customers about a pricing change.\nProduct: " + prod + "\nThe change: from " + (MOVE.from || "") + " to " + (MOVE.to || "") + ".\nWhat existing customers get: " + (MOVE.gf || "") + ".\nThe email goes out " + (MOVE.notice || "") + " weeks before the change.\n\nWrite a short, plain, honest email: what changes, when, what it means for their bill, what they keep, and how to ask questions. No pressure tactics and no spin. Leave [brackets] for dates, amounts and links that I will fill in. Then list the three questions customers are most likely to reply with, so Support can prepare answers. I will edit and approve before anything is sent."
+  ];
+  var titles = ["Package names", "Value statements and page copy", "Existing-customer notice email"];
+  $("prompts").innerHTML = PROMPTS.map(function (p, i) { return '<div class="prompt"><b>' + titles[i] + '</b> <button class="btn small" data-copyp="' + i + '">Copy prompt</button><span class="copied"></span><pre>' + esc(p) + "</pre></div>"; }).join("");
+}
+
+/* Copy */
+function copyText(text, note) {
+  var ok = function () { if (note) { note.textContent = "Copied"; setTimeout(function () { note.textContent = ""; }, 1800); } };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(ok, fallback); else fallback();
+  function fallback() { var ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); ok(); } catch (e) { if (note) note.textContent = "Select and copy by hand"; } document.body.removeChild(ta); }
+}
+function copy(k) { copyText(texts[k] || "", root.querySelector('[data-copied="' + k + '"]')); }
+
+/* Run */
+var timer;
+function runAll() { clearTimeout(timer); timer = setTimeout(function () { planTest(); packOut(); pageOut(); movePlan(); prompts(); }, 120); }
+["cur", "tests", "vis", "conv", "exp", "trial", "size", "confl", "pow", "max", "trialpk", "d1", "d2", "from", "to", "motion", "gf", "notice", "protect", "product"].forEach(function (id) { $(id).addEventListener("input", runAll); $(id).addEventListener("change", runAll); });
+$("c-draft").onclick = function () { loadCopy("draft"); renderCards(); runAll(); };
+$("c-fixed").onclick = function () { loadCopy("fixed"); renderCards(); runAll(); };
+load("draft"); renderCards();
+})();
+</script>
+</div></section></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-gtm-brief-builder.html"><span>TL-GB previous</span>GTM brief builder</a><a href="tool-plg-motion-builder.html" style="text-align:right"><span>TL-PLG next</span>PLG motion builder</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

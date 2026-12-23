@@ -1,0 +1,62 @@
+{
+ "note": "One sample per entry. Add a file name in image (served from assets/img) and the waiting slot becomes a finished piece. A url (a public page) shows the piece as published with a link.",
+ "samples": [
+  {
+   "type": "White paper · Housecall Pro",
+   "title": "Franchise white paper with a customer case study",
+   "kind": "White paper",
+   "proves": "Builds an industry point of view with market data and a named customer.",
+   "fits": "Franchise, segment and enterprise PMM, content",
+   "image": "franchise-paper-cover.jpg",
+   "link": "work/case-hcp-franchise.html"
+  },
+  {
+   "type": "Direct mail · Housecall Pro",
+   "title": "Win-back postcard for midsize businesses",
+   "kind": "Direct mail creative",
+   "proves": "A win-back message built on a then and now comparison.",
+   "fits": "Demand gen, lifecycle, SMB and mid-market",
+   "image": "hcp-pc2f.jpg",
+   "link": "work/case-hcp-segments.html"
+  },
+  {
+   "type": "Ad creative · Mozilla",
+   "title": "Firefox app ad creative",
+   "kind": "Ad creative",
+   "proves": "App ad creative that ran in more than one language. I ran the campaign; design by others.",
+   "fits": "Mobile, growth, international",
+   "image": "firefox-ad-1.jpg",
+   "link": "work/case-firefox-mobile.html"
+  },
+  {
+   "type": "Launch post · Smith.ai",
+   "title": "Launch post for an AI quality testing workspace",
+   "kind": "Launch blog",
+   "proves": "Launches an AI product by naming the buyer's problem first.",
+   "fits": "AI PMM, launch, content",
+   "image": "",
+   "link": "",
+   "url": "https://smith.ai/blog/quality-studio-ai-receptionist"
+  },
+  {
+   "type": "Launch post · Smith.ai",
+   "title": "Launch post for law firm call flows",
+   "kind": "Launch blog",
+   "proves": "Positions a feature for one industry.",
+   "fits": "Vertical PMM, launch, content",
+   "image": "",
+   "link": "",
+   "url": "https://smith.ai/blog/caller-type-identification-law-firms"
+  },
+  {
+   "type": "Launch post · Smith.ai",
+   "title": "Launch post for retaining clients on the first call",
+   "kind": "Launch blog",
+   "proves": "Sells a workflow feature through the buyer's moment of value.",
+   "fits": "Vertical PMM, workflow products",
+   "image": "",
+   "link": "",
+   "url": "https://smith.ai/blog/retain-clients-on-the-first-call"
+  }
+ ]
+}

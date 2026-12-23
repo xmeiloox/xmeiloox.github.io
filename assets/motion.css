@@ -1,0 +1,81 @@
+/* Motion layer. Every effect here is switched off for visitors who ask for reduced motion. */
+
+/* Scroll reveals: items rise and fade in once as they enter the screen. */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.seen{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.08s}.js .rv.d2{transition-delay:.16s}.js .rv.d3{transition-delay:.24s}
+
+/* Section codes draw a short signal rule as the sheet arrives. */
+.sh .code{position:relative}
+.js .sh.rv .code::after{content:"";position:absolute;left:0;bottom:-8px;height:2px;width:0;background:var(--sig);transition:width .9s .25s ease}
+.js .sh.rv.seen .code::after{width:42px}
+
+/* Drawn lines: any svg.draw strokes itself in when it enters the screen. */
+.js svg.draw .ln{stroke-dasharray:var(--len,1200);stroke-dashoffset:var(--len,1200);transition:stroke-dashoffset 1.6s cubic-bezier(.4,.1,.2,1)}
+.js svg.draw.seen .ln{stroke-dashoffset:0}
+.js svg.draw .fade{opacity:0;transition:opacity .6s ease 1.1s}
+.js svg.draw.seen .fade{opacity:1}
+
+/* Card hover lifts. */
+.lift,.cards .card,.cases a,.grid>div,.slot.on,.proof a,.roles6>a{transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease}
+.lift:hover,.cards .card:hover,.cases a:hover,.grid>div:hover,.slot.on:hover,.roles6>a:hover{transform:translateY(-4px);box-shadow:0 10px 24px -14px color-mix(in srgb,var(--ink) 55%,transparent);background-color:var(--bg)}
+.proof a:hover{transform:translateY(-3px)}
+
+/* Blueprint grid behind the hero, drifting slowly. */
+.hero6{position:relative;overflow:hidden;isolation:isolate}
+.hero6::before{content:"";position:absolute;inset:-60px;z-index:-1;
+  background-image:
+    linear-gradient(color-mix(in srgb,var(--sig) 16%,transparent) 1px,transparent 1px),
+    linear-gradient(90deg,color-mix(in srgb,var(--sig) 16%,transparent) 1px,transparent 1px),
+    linear-gradient(color-mix(in srgb,var(--sig) 7%,transparent) 1px,transparent 1px),
+    linear-gradient(90deg,color-mix(in srgb,var(--sig) 7%,transparent) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 90% at 70% 40%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(ellipse 80% 90% at 70% 40%,#000 30%,transparent 78%);
+  animation:gridDrift 40s linear infinite}
+@keyframes gridDrift{to{transform:translate(120px,120px)}}
+
+/* Number counters on the proof strip (the numbers are filled by motion.js). */
+.proof b{font-variant-numeric:tabular-nums}
+
+/* Animated flow diagrams: steps light up in order and the human approval step holds. */
+.flow{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:0;margin:8px 0 4px;counter-reset:fs;position:relative}
+.flow .st{position:relative;padding:14px 12px 12px;border:1px solid var(--line);background:var(--bg);margin-right:22px;transition:border-color .35s,background-color .35s,color .35s,box-shadow .35s;counter-increment:fs}
+.flow .st:last-child{margin-right:0}
+.flow .st::before{content:counter(fs,decimal-leading-zero);display:block;font:500 11.5px var(--mono);color:var(--mute);margin-bottom:6px}
+.flow .st b{display:block;font:600 15.5px/1.2 var(--cond)}
+.flow .st small{display:block;font-size:13px;color:var(--mute);line-height:1.35;margin-top:4px}
+.flow .st:not(:last-child)::after{content:"";position:absolute;top:50%;right:-23px;width:22px;height:2px;background:linear-gradient(90deg,var(--sig) 0 50%,var(--line) 50% 100%);background-size:200% 100%;background-position:100% 0;transition:background-position .45s ease}
+.flow .st.done::after{background-position:0 0}
+.flow .st.on{border-color:var(--sig);background:var(--sig-soft);box-shadow:0 0 0 3px color-mix(in srgb,var(--sig) 22%,transparent)}
+.flow .st.done{border-color:var(--sig)}
+.flow .st.done::before,.flow .st.on::before{color:var(--sig)}
+.flow .st.human{border-style:dashed}
+.flow .st.human .wait{display:inline-block;margin-top:8px;font:500 11.5px var(--mono);color:var(--sig);opacity:0}
+.flow .st.human.on .wait{opacity:1;animation:pulse 1s ease-in-out infinite}
+.flow .st.human.on{border-style:solid;box-shadow:0 0 0 4px color-mix(in srgb,var(--sig) 30%,transparent)}
+@keyframes pulse{50%{opacity:.35}}
+.flowcap{font-size:13.5px;color:var(--mute);margin:10px 0 0}
+@media(max-width:760px){
+  .flow{grid-template-columns:minmax(0,1fr)}
+  .flow .st{margin:0 0 18px}
+  .flow .st:not(:last-child)::after{top:auto;bottom:-19px;right:auto;left:22px;width:2px;height:18px;background:linear-gradient(180deg,var(--sig) 0 50%,var(--line) 50% 100%);background-size:100% 200%;background-position:0 100%}
+  .flow .st.done::after{background-position:0 0}
+}
+
+/* Reading progress rule under the code row. */
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--sig);z-index:20}
+
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+  .js svg.draw .ln{stroke-dashoffset:0;transition:none}
+  .js svg.draw .fade{opacity:1;transition:none}
+  .hero6::before{animation:none}
+  .lift:hover,.cards .card:hover,.cases a:hover,.grid>div:hover,.slot.on:hover,.roles6>a:hover,.proof a:hover{transform:none}
+  .flow .st.human.on .wait{animation:none}
+  .progress{display:none}
+}
+
+/* Reduced motion: the approval label is shown, not animated. Print: nothing stays hidden. */
+@media (prefers-reduced-motion:reduce){.flow .st.human .wait{opacity:1}}
+@media print{.js .rv{opacity:1!important;transform:none!important}}

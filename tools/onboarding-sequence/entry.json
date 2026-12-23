@@ -1,0 +1,10 @@
+{
+ "code": "TL-29",
+ "title": "Onboarding sequence",
+ "slug": "tool-onboarding-sequence",
+ "file": "tools/onboarding-sequence/page.html",
+ "section": "tools",
+ "group": "F",
+ "card": "Builds a welcome and onboarding email sequence from activation steps, timed in days after sign-up, one goal per email.",
+ "result": "8 emails over 12 days, one goal each"
+}

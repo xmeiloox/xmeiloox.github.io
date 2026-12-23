@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I manage agents | Mei Loo</title>
+<meta name="description" content="Rules, one record, independent review, my approval, and the real misses and their fixes.">
+<meta name="claude:search" content="Rules, one record, independent review, my approval, and the real misses and their fixes.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai" aria-current="page"><span>AI-1</span>AI</a><a href="../index.html#tools"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><div class="tb" aria-label="Sheet title block"><div class="in"><dl><div><dt>Sheet</dt><dd class="c">AI-2</dd></div><div class="t"><dt>Title</dt><dd>How I manage agents</dd></div><div><dt>Section</dt><dd>AI-1 How I build and market with AI</dd></div><div><dt>By</dt><dd>Mei Loo, product marketing</dd></div></dl></div></div>
+<section class="band"><div class="in">
+<p class="code" style="color:var(--sig)" data-reveal>AI-2 · Agents and PMM operations</p>
+<h1 style="font-size:clamp(36px,5.4vw,64px);max-width:20ch" data-reveal>How I manage agents</h1>
+<p class="role" style="font:500 21px/1.4 var(--cond);max-width:62ch;margin-top:14px" data-reveal>I built an AI chief of staff in Claude to run my own work. I manage it the way I would manage a team, with written rules, one record everyone works from, a review by a step that did not do the work, and my approval before anything goes out.</p>
+
+<div class="fig" data-reveal>
+<svg class="diag" viewBox="0 0 860 210" role="img" aria-labelledby="ma-fig">
+<title id="ma-fig">The loop: rules and record are read first, the work is done, a separate step reviews it, I approve, the action happens, and any miss changes the rules.</title>
+<rect x="10" y="20" width="130" height="56" fill="none" stroke="currentColor"/><text x="22" y="44">Rules and</text><text x="22" y="62">record</text>
+<rect x="180" y="20" width="130" height="56" fill="none" stroke="currentColor"/><text x="192" y="44">Chat reads</text><text x="192" y="62">them first</text>
+<rect x="350" y="20" width="130" height="56" fill="none" stroke="currentColor"/><text x="362" y="44">Does the</text><text x="362" y="62">work</text>
+<rect x="520" y="20" width="130" height="56" fill="none" stroke="currentColor"/><text x="532" y="44">Second step</text><text x="532" y="62">reviews it</text>
+<rect x="690" y="20" width="150" height="56" fill="none" stroke="currentColor" stroke-dasharray="5 4" stroke-width="2"/><text x="702" y="44">My yes, one tap</text><text x="702" y="62">on one page</text>
+<rect x="690" y="134" width="150" height="56" fill="none" stroke="currentColor"/><text x="702" y="158">Act, then link</text><text x="702" y="176">to the result</text>
+<rect x="350" y="134" width="210" height="56" fill="none" stroke="currentColor"/><text x="362" y="158">Miss log: first cause</text><text x="362" y="176">and a fix to the step</text>
+<path data-draw class="sig" d="M140 48H180M310 48H350M480 48H520M650 48H690M765 76V134M690 162H560M350 162H75V76"/>
+</svg>
+<p class="cap">The loop every task runs through. Drawn for this site from how my system works.</p>
+</div>
+
+<div class="prose">
+<h2 data-reveal>Written rules</h2>
+<p>It runs on a rules file I wrote in plain language. Every new chat reads the rules and the record before it does anything, so no chat works from memory or a guess.</p>
+<h2 data-reveal>One record</h2>
+<p>A written record holds my goals, open items, decisions and a log of its own mistakes. Scheduled jobs keep it current, such as a weekly review scored against my goals.</p>
+<h2 data-reveal>Review by a step that did not write the work</h2>
+<p>The agent that wrote something never grades it. In my launch content workflow, a reviewer agent that never saw the drafts checks each claim against the brief before I see it. In my research agent, every tailored brief is built from one master document and graded against its target before I review it.</p>
+<h2 data-reveal>My approval</h2>
+<p>Decisions come to me on one page as choices I answer with one tap. Nothing is sent, bought or deleted without my yes on the exact action.</p>
+<ol class="aiflow" data-flow aria-label="A decision, from draft to action"><li data-step>Draft</li><li data-step>Review</li><li data-step>Decisions page</li><li data-step="approve">My yes</li><li data-step>Act</li><li data-step>Link result</li></ol>
+<h2 data-reveal>What went wrong, and the fix</h2>
+<table class="stack"><thead><tr><th>What happened</th><th>First cause</th><th>Fix</th></tr></thead><tbody>
+<tr data-reveal><td data-l="What happened">Two chats ran at once and one redid the other's work</td><td data-l="First cause">The second chat did not read the day's log first</td><td data-l="Fix">Every chat now reads the day's log before it starts</td></tr>
+<tr data-reveal><td data-l="What happened">My research agent built early briefs for job postings that had closed</td><td data-l="First cause">The check read stored copies of postings</td><td data-l="Fix">A live check against each company's own job board comes first</td></tr>
+</tbody></table>
+<p>Each miss goes in the log with its first cause and a fix to the step that failed. The miss log is how the system gets better.</p>
+<h2 data-reveal>What this means on a marketing team</h2>
+<p>The same habits carry over to marketing agents on a team. Write the rules down. Keep one source of product facts that every agent reads. Have a different step review the work. Keep a person on anything a customer sees.</p>
+<p>At Smith.ai that looked like a product usage dashboard the team used, and agentic workflows across Slack, meeting notes, Google Workspace and ClickUp.</p>
+</div>
+<div class="next"><a class="btn p" href="../work/ai-product-marketing.html">AI-3 AI product marketing</a><a class="btn" href="../work/tool-launch-agent-workflow.html">TL-4 Try the launch agent workflow</a><a class="btn" href="../index.html#ai">AI-1 How I build and market with AI</a></div>
+</div></section></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="../index.html#ai"><span>AI-1</span>Back to AI</a><a href="ai-product-marketing.html" style="text-align:right"><span>AI-3 next</span>AI product marketing</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

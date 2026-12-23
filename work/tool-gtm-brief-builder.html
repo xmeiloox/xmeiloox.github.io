@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTM brief builder | Mei Loo</title>
+<meta name="description" content="Builds a full go-to-market brief that shapes itself to the launch stage and focus, and flags the gaps.">
+<meta name="claude:search" content="Builds a full go-to-market brief that shapes itself to the launch stage and focus, and flags the gaps.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#gb{--g-sig:var(--sig,#2446b5);--g-soft:var(--sig-soft,#dfe5f6);--g-ink:var(--ink,#14181a);--g-mute:var(--mute,#566065);--g-line:var(--line,#b4bbbd);--g-plate:var(--plate,#eef1f4);--g-bg:var(--bg,#ffffff);--g-mono:var(--mono,"IBM Plex Mono",monospace);--g-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--g-ink);background:var(--g-bg);color:var(--g-ink);margin:18px 0 10px}
+#gb *{box-sizing:border-box}
+#gb .gb-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--g-line);background:var(--g-plate);font:500 12.5px var(--g-mono);color:var(--g-mute)}
+#gb .gb-cap b{color:var(--g-sig);font-weight:500}
+#gb form{padding:16px;border-right:1px solid var(--g-line);background:var(--g-plate)}
+#gb fieldset{border:0;margin:0 0 14px;padding:0}
+#gb legend,#gb .gb-lab{display:block;font:600 14px var(--g-cond);margin:0 0 6px;padding:0}
+#gb .gb-hint{display:block;font-size:12.5px;color:var(--g-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#gb .gb-seg{display:flex;flex-wrap:wrap;gap:6px}
+#gb .gb-seg label{position:relative;cursor:pointer}
+#gb .gb-seg input{position:absolute;opacity:0;width:1px;height:1px}
+#gb .gb-seg span{display:inline-block;padding:6px 10px;min-height:34px;border:1px solid var(--g-line);background:var(--g-bg);font-size:13.5px;transition:background .2s,color .2s,border-color .2s}
+#gb .gb-seg input:checked+span{background:var(--g-sig);border-color:var(--g-sig);color:#fff}
+#gb .gb-seg input:focus-visible+span{outline:2px solid var(--g-sig);outline-offset:2px}
+#gb .gb-f{margin:0 0 12px}
+#gb .gb-f input,#gb .gb-f textarea{width:100%;font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--g-line);background:var(--g-bg);color:var(--g-ink)}
+#gb .gb-f textarea{min-height:62px;resize:vertical}
+#gb .gb-f input:focus,#gb .gb-f textarea:focus{outline:2px solid var(--g-sig);outline-offset:-1px;border-color:var(--g-sig)}
+#gb .gb-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#gb button{font:600 14px var(--g-cond);padding:8px 14px;min-height:40px;border:1px solid var(--g-ink);background:var(--g-bg);color:var(--g-ink);cursor:pointer;transition:transform .2s,background .2s}
+#gb button.gb-pri{background:var(--g-sig);border-color:var(--g-sig);color:#fff}
+#gb button:hover{transform:translateY(-2px)}
+#gb .gb-out{padding:18px 20px 22px;min-width:0}
+#gb .gb-tb{display:grid;grid-template-columns:1fr auto;gap:4px 16px;border-bottom:2px solid var(--g-ink);padding-bottom:10px;margin-bottom:12px}
+#gb .gb-tb h3{margin:0;font:600 22px/1.15 var(--g-cond)}
+#gb .gb-tb small{display:block;font:500 12px var(--g-mono);color:var(--g-sig);letter-spacing:.04em;margin-bottom:4px}
+#gb #gb-co{font-size:13px;color:var(--g-mute)}
+#gb #gb-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+#gb #gb-meta span{font:500 12px var(--g-mono);border:1px solid var(--g-line);padding:2px 7px}
+#gb .gb-gc{align-self:start;font:500 12.5px var(--g-mono);padding:3px 8px;border:1px solid var(--g-line);white-space:nowrap}
+#gb .gb-gc.gb-hi{border-color:#b3261e;color:#b3261e}
+#gb .gb-gc.gb-md{border-color:var(--g-sig);color:var(--g-sig)}
+#gb .gb-gc.gb-ok{border-color:#1f6b4a;color:#1f6b4a}
+#gb .gb-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--g-line);padding:10px 0;font-size:14.5px}
+#gb .gb-sec>h4{margin:0;font:600 13px/1.3 var(--g-cond);text-transform:uppercase;letter-spacing:.03em}
+#gb .gb-sec>h4 span{display:block;font:500 11.5px var(--g-mono);color:var(--g-sig);letter-spacing:0;text-transform:none}
+#gb .gb-sec p{margin:0}
+#gb .gb-metric{margin-top:6px!important;font-size:14px}
+#gb .gb-miss{font:500 12px var(--g-mono);color:#b3261e;border:1px dashed #b3261e;padding:1px 6px}
+#gb .gb-wsg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+#gb .gb-ws{border:1px solid var(--g-line);padding:9px 11px;font-size:13.5px;transition:opacity .3s,border-color .3s,background .3s}
+#gb .gb-ws.gb-req{border-color:var(--g-ink);border-left:4px solid var(--g-sig)}
+#gb .gb-ws.gb-light{border-left:4px solid var(--g-line)}
+#gb .gb-ws.gb-skip{opacity:.62;border-style:dashed}
+#gb .gb-wsh{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+#gb .gb-wsh b{font:600 14.5px/1.2 var(--g-cond)}
+#gb .gb-lv{font:500 11.5px var(--g-mono);white-space:nowrap}
+#gb .gb-req .gb-lv{color:var(--g-sig)}
+#gb .gb-own{color:var(--g-mute);margin:4px 0 0!important;font-size:12.5px}
+#gb .gb-why{margin:4px 0 0!important;font-size:12.5px;color:var(--g-sig)}
+#gb .gb-note{margin:4px 0 0!important;color:var(--g-mute)}
+#gb .gb-ws ul{margin:6px 0 0;padding-left:17px}
+#gb .gb-ws li{margin:2px 0}
+#gb .gb-flash{animation:gbflash 1.1s ease}
+@keyframes gbflash{0%{background:var(--g-soft);transform:translateY(-3px)}100%{background:transparent;transform:none}}
+#gb .gb-tl{list-style:none;margin:0;padding:0 0 0 14px;position:relative}
+#gb .gb-tl::before{content:"";position:absolute;left:3px;top:6px;bottom:6px;width:2px;background:var(--g-line)}
+#gb .gb-tl li{position:relative;display:grid;grid-template-columns:118px minmax(0,1fr);gap:8px;padding:3px 0;font-size:13.5px}
+#gb .gb-tl li::before{content:"";position:absolute;left:-14px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--g-bg);border:2px solid var(--g-sig)}
+#gb .gb-tl li.gb-t0::before{background:var(--g-sig);width:10px;height:10px;left:-15px;top:8px}
+#gb .gb-tl li.gb-t0{font-weight:600}
+#gb .gb-tl li.gb-after::before{border-color:var(--g-mute)}
+#gb .gb-tw{font:500 12px var(--g-mono);color:var(--g-sig);padding-top:2px}
+#gb .gb-tl small{display:block;color:var(--g-mute);font-size:12.5px;font-weight:400}
+#gb .gb-ck{list-style:none;margin:0;padding:0;columns:2 260px;column-gap:18px}
+#gb .gb-ck li{break-inside:avoid;font-size:13.5px;margin:0 0 4px}
+#gb .gb-ck input{accent-color:var(--g-sig);margin-right:4px}
+#gb .gb-gaps{list-style:none;margin:0;padding:0}
+#gb .gb-gaps li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--g-sig);background:var(--g-plate)}
+#gb .gb-gaps li.gb-g-high{border-left-color:#b3261e}
+#gb .gb-gaps li.gb-g-ok{border-left-color:#1f6b4a}
+#gb .gb-gaps li span{display:inline-block;font:500 11.5px var(--g-mono);margin-right:8px;color:var(--g-mute)}
+#gb .gb-gaps li.gb-g-high span{color:#b3261e}
+@media(max-width:880px){#gb{grid-template-columns:minmax(0,1fr)}#gb form{border-right:0;border-bottom:1px solid var(--g-line)}#gb .gb-sec{grid-template-columns:minmax(0,1fr);gap:4px}#gb .gb-tl li{grid-template-columns:minmax(0,1fr);gap:0}}
+@media(prefers-reduced-motion:reduce){#gb .gb-flash{animation:none}#gb button:hover{transform:none}#gb .gb-ws,#gb .gb-seg span{transition:none}}
+.gbp-tb h1{margin:6px 0 10px}
+.gbp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.gbp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.gbp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.gbp-svg{max-width:760px;margin:10px 0 0}
+.gbp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.gbp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.gbp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.gbp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.gbp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+</style>
+<div class="sh gbp-tb" data-reveal><span class="code">TL-GB</span><h1>GTM brief builder</h1>
+<p>The go-to-market brief is the launch document I own as a PMM. Once Product and Engineering set a timeline for alpha, beta or general availability, I start it. It covers the goal, the feature, the market, why we are doing it, who it is for and the activation plan. This tool builds the brief from short answers and shapes it to the launch. A retention launch for current customers needs a different plan from a push for new signups.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-GB · HOW A BRIEF MOVES</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Roadmap and stage set</b><small>Product and Engineering agree on alpha, beta or general availability</small></div>
+<div class="st" data-step><b>I answer the questions</b><small>Stage, focus, goal, audience, why now, market</small></div>
+<div class="st" data-step><b>The brief takes shape</b><small>Workstreams set to required, lighter or skipped, gaps flagged</small></div>
+<div class="st human" data-step="approve"><b>I review and approve</b><small>I close the gaps and sign off with Product</small><span class="wait">waits for my yes</span></div>
+<div class="st" data-step><b>AI drafts messaging</b><small>Optional, in Claude, ChatGPT, Gemini or Grok</small></div>
+<div class="st human" data-step="approve"><b>I edit and ship</b><small>Nothing reaches a customer before I read it</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The tool and the AI step draft. I decide what goes in the brief and what goes out.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-GB.1</span><h2>What it does for a PMM</h2></div>
+<div class="gbp-cols" data-reveal>
+<p><b>It asks the questions a launch needs answered.</b> Stage, focus, how customers buy, what changes for current customers and whether onboarding changes. Then the goal, a success metric, the audience, why now and what customers use today.</p>
+<p><b>It sets each workstream to required, lighter or skipped.</b> Acquisition, sales enablement and materials, sales operations and CRM updates, onboarding, and adoption for existing customers. Each comes with an owner by role and the work that team needs.</p>
+<p><b>It flags what is missing before anyone else finds it.</b> No audience, no success metric, enablement with no materials, and existing-customer impact that nobody has checked.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-GB.2</span><h2>Try it</h2><p>The example is a made-up company with a made-up feature. Change the stage or the focus and watch the activation plan reshape itself. The timeline counts back from launch day, so the plan still holds when the date moves.</p></div>
+
+<div id="gb" data-reveal>
+<div class="gb-cap"><span>TL-GB · GTM BRIEF BUILDER</span><b>sample launch, made-up company</b></div>
+<form onsubmit="return false" aria-label="Brief inputs">
+<fieldset><legend>Release stage</legend><div class="gb-seg">
+<label><input type="radio" name="stage" value="alpha"><span>Alpha</span></label>
+<label><input type="radio" name="stage" value="beta"><span>Beta</span></label>
+<label><input type="radio" name="stage" value="ga"><span>General availability</span></label></div></fieldset>
+<fieldset><legend>GTM focus</legend><div class="gb-seg">
+<label><input type="radio" name="focus" value="acq"><span>New signups and acquisition</span></label>
+<label><input type="radio" name="focus" value="ret"><span>Retention and adoption</span></label>
+<label><input type="radio" name="focus" value="both"><span>Both</span></label></div></fieldset>
+<fieldset><legend>How customers buy it</legend><div class="gb-seg">
+<label><input type="radio" name="motion" value="sales"><span>Through sales</span></label>
+<label><input type="radio" name="motion" value="self"><span>On their own</span></label></div></fieldset>
+<fieldset><legend>Change for existing customers<span class="gb-hint">Ask Product if you are not sure.</span></legend><div class="gb-seg">
+<label><input type="radio" name="impact" value="none"><span>None</span></label>
+<label><input type="radio" name="impact" value="some"><span>Some</span></label>
+<label><input type="radio" name="impact" value="major"><span>Big</span></label>
+<label><input type="radio" name="impact" value="unknown"><span>Not sure</span></label></div></fieldset>
+<fieldset><legend>Does onboarding change?</legend><div class="gb-seg">
+<label><input type="radio" name="onboarding" value="yes"><span>Yes</span></label>
+<label><input type="radio" name="onboarding" value="no"><span>No</span></label>
+<label><input type="radio" name="onboarding" value="unknown"><span>Not sure</span></label></div></fieldset>
+<div class="gb-f"><label class="gb-lab" for="gb-company">Company</label><input id="gb-company" name="company"></div>
+<div class="gb-f"><label class="gb-lab" for="gb-feature">The feature<span class="gb-hint">What it is and what it does, in one sentence.</span></label><textarea id="gb-feature" name="feature"></textarea></div>
+<div class="gb-f"><label class="gb-lab" for="gb-goal">Goal</label><textarea id="gb-goal" name="goal"></textarea></div>
+<div class="gb-f"><label class="gb-lab" for="gb-metric">Success metric<span class="gb-hint">One number, a target and when you check it.</span></label><input id="gb-metric" name="metric"></div>
+<div class="gb-f"><label class="gb-lab" for="gb-audience">Who it is for<span class="gb-hint">Segment, role and the problem they have.</span></label><textarea id="gb-audience" name="audience"></textarea></div>
+<div class="gb-f"><label class="gb-lab" for="gb-why">Why now</label><textarea id="gb-why" name="whyNow"></textarea></div>
+<div class="gb-f"><label class="gb-lab" for="gb-land">Market landscape<span class="gb-hint">What customers use today instead.</span></label><textarea id="gb-land" name="landscape"></textarea></div>
+<div class="gb-f"><label class="gb-lab" for="gb-window">Launch window<span class="gb-hint">Relative to launch day, such as T minus 6 weeks.</span></label><input id="gb-window" name="window"></div>
+<div class="gb-f"><label class="gb-lab" for="gb-mat">Sales materials planned</label><input id="gb-mat" name="materials"></div>
+<div class="gb-btns"><button type="button" id="gb-reset">Load the example</button><button type="button" id="gb-clear">Start blank</button></div>
+</form>
+<div class="gb-out" aria-live="polite">
+<div class="gb-tb"><div><small>GO-TO-MARKET BRIEF</small><h3 id="gb-title"></h3><span id="gb-co"></span></div><span id="gb-gapcount" class="gb-gc"></span><div id="gb-meta"></div></div>
+<div class="gb-sec"><h4><span>01</span>Goal</h4><div id="gb-s-goal"></div></div>
+<div class="gb-sec"><h4><span>02</span>The feature</h4><div id="gb-s-feature"></div></div>
+<div class="gb-sec"><h4><span>03</span>Market landscape</h4><div id="gb-s-land"></div></div>
+<div class="gb-sec"><h4><span>04</span>Why we are doing this</h4><div id="gb-s-why"></div></div>
+<div class="gb-sec"><h4><span>05</span>Who it is for</h4><div id="gb-s-aud"></div></div>
+<div class="gb-sec"><h4><span>06</span>Activation plan</h4><div id="gb-s-ws" class="gb-wsg"></div></div>
+<div class="gb-sec"><h4><span>07</span>Timeline</h4><ol id="gb-s-tl" class="gb-tl"></ol></div>
+<div class="gb-sec"><h4><span>08</span>Readiness</h4><ul id="gb-s-ck" class="gb-ck"></ul></div>
+<div class="gb-sec"><h4><span>09</span>Gaps to close</h4><ul id="gb-s-gaps" class="gb-gaps"></ul></div>
+<div class="gb-btns"><button type="button" class="gb-pri" id="gb-copy">Copy brief</button><button type="button" id="gb-copyai">Copy brief with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-GB.3</span><h2>How the focus changes the brief</h2><p>Every launch is different. Some aim at retention for current customers. Others aim at new signups, onboarding and acquisition. The tool starts from the focus and the stage, then adjusts for how customers buy and what changes for the people already using the product.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag gbp-svg" data-draw viewBox="0 0 760 250" role="img" aria-label="At general availability, a new-signup launch needs acquisition, enablement, CRM and onboarding in full and adoption lighter. A retention launch skips acquisition, needs enablement and adoption in full, and keeps CRM and onboarding lighter. Both needs all five in full.">
+<text class="fade" x="200" y="20" style="font-weight:600">New signups</text>
+<text class="fade" x="380" y="20" style="font-weight:600">Retention and adoption</text>
+<text class="fade" x="560" y="20" style="font-weight:600">Both</text>
+<text class="fade" x="0" y="56">Acquisition</text>
+<line class="ln sig" x1="200" y1="52" x2="350" y2="52" style="stroke-width:8"/>
+<line class="fade" x1="380" y1="52" x2="530" y2="52" style="stroke:var(--mute,#566065);stroke-width:1;stroke-dasharray:3 4;stroke:var(--mute,#566065)"/><text class="fade" x="380" y="46" style="fill:var(--mute,#566065)">skipped</text>
+<line class="ln sig" x1="560" y1="52" x2="710" y2="52" style="stroke-width:8"/>
+<text class="fade" x="0" y="96">Sales enablement</text>
+<line class="ln sig" x1="200" y1="92" x2="350" y2="92" style="stroke-width:8"/>
+<line class="ln sig" x1="380" y1="92" x2="530" y2="92" style="stroke-width:8"/>
+<line class="ln sig" x1="560" y1="92" x2="710" y2="92" style="stroke-width:8"/>
+<text class="fade" x="0" y="136">Sales ops and CRM</text>
+<line class="ln sig" x1="200" y1="132" x2="350" y2="132" style="stroke-width:8"/>
+<line class="ln" x1="380" y1="132" x2="455" y2="132" style="stroke-width:8;stroke:var(--line,#b4bbbd)"/>
+<line class="ln sig" x1="560" y1="132" x2="710" y2="132" style="stroke-width:8"/>
+<text class="fade" x="0" y="176">Onboarding</text>
+<line class="ln sig" x1="200" y1="172" x2="350" y2="172" style="stroke-width:8"/>
+<line class="ln" x1="380" y1="172" x2="455" y2="172" style="stroke-width:8;stroke:var(--line,#b4bbbd)"/>
+<line class="ln sig" x1="560" y1="172" x2="710" y2="172" style="stroke-width:8"/>
+<text class="fade" x="0" y="216">Adoption, current customers</text>
+<line class="ln" x1="200" y1="212" x2="275" y2="212" style="stroke-width:8;stroke:var(--line,#b4bbbd)"/>
+<line class="ln sig" x1="380" y1="212" x2="530" y2="212" style="stroke-width:8"/>
+<line class="ln sig" x1="560" y1="212" x2="710" y2="212" style="stroke-width:8"/>
+<text class="fade" x="0" y="246" style="fill:var(--mute,#566065)">Long bar: required. Short bar: lighter. Dotted: skipped.</text>
+</svg>
+
+<p class="flowcap">At general availability, with a sales team selling it and some change for current customers.</p></div>
+<div class="gbp-cols" data-reveal>
+<p><b>New signups.</b> Acquisition, sales enablement, CRM updates and onboarding are all required. Current customers get a short note and a help article.</p>
+<p><b>Retention and adoption.</b> Acquisition drops out. The rollout plan for current customers moves to the center of the brief. It covers waves or opt in, in-app and email messages, talking points for customer success and an adoption check-in. Reps still get a talk track for renewals and upsell.</p>
+<p><b>Both.</b> All five workstreams are required, and the timeline gets longer because more teams need training before launch day.</p>
+<p><b>Earlier stages ask for less.</b> An alpha skips acquisition and onboarding and tracks the hand-picked group in the CRM. A beta adds a waitlist page, a recruit message and a rule for what reps may promise yet.</p>
+<p><b>Answers move it too.</b> Self-serve buying lightens sales enablement and CRM work. A big change for current customers moves adoption up. If onboarding does not change, that workstream drops out with a note to confirm it with the onboarding lead.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-GB.4</span><h2>Where I approve</h2></div>
+<div class="gbp-cols" data-reveal>
+<p><b>The brief is mine.</b> The tool sets a starting plan. I decide whether each workstream is required, and I change the owners to the people on my team.</p>
+<p><b>Gaps get closed before sign-off.</b> I take each flag to the person who can answer it. Product confirms the impact on current customers, and the onboarding lead confirms setup.</p>
+<p><b>Sign-off happens with Product.</b> The goal, audience, scope and success metric are agreed before any material gets drafted, so nobody writes copy for a feature that changes.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-GB.5</span><h2>Where AI helps</h2><p>This step is optional. When the brief is approved, I copy it with the prompt below and paste it into Claude, ChatGPT, Gemini or Grok. The prompt asks for a positioning statement, three key messages with proof and a short announcement. It also asks for a talk track for reps and a list of what is missing. It tells the AI to use only the facts in the brief and to mark every claim that needs a source. I review every line before any of it is used.</p></div>
+<div class="gbp-prompt" data-reveal><div class="gbp-ph"><span>THE PROMPT</span><button type="button" id="gbp-copyprompt">Copy the prompt</button></div><pre id="gb-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-GB.6</span><h2>Where it breaks</h2></div>
+<div class="gbp-cols" data-reveal>
+<p><b>It only knows what I tell it.</b> If the audience is vague or the market landscape is a guess, the brief looks finished and is still wrong. The flags catch empty answers, not weak ones.</p>
+<p><b>The levels are a starting point.</b> A pricing change, a regulated market or a partner launch needs more workstreams. Legal review, partner enablement and support staffing are not in this version yet.</p>
+<p><b>AI drafts can overreach.</b> Even with the rule to use only the brief, a model can add a number or a claim that sounds right. So every draft comes back to me before it goes anywhere.</p>
+</div>
+
+<script>
+/* GTM brief builder: the rules. Same logic on the portfolio page, the standalone tool and the test page. */
+var GB = (function () {
+  var STAGES = {
+    alpha: { name: "Alpha", opens: "Alpha opens to a small, hand-picked group", who: "a few hand-picked customers or design partners" },
+    beta: { name: "Beta", opens: "Beta opens", who: "a wider set of customers who opt in" },
+    ga: { name: "General availability", opens: "General availability", who: "every customer the plan includes" }
+  };
+  var FOCUS = {
+    acq: "New signups and acquisition",
+    ret: "Retention and adoption for existing customers",
+    both: "Both: new signups and existing customers"
+  };
+  var LEVEL_WORD = { req: "Required", light: "Lighter", skip: "Skipped" };
+  var ORDER = ["req", "light", "skip"];
+  function down(l) { return ORDER[Math.min(2, ORDER.indexOf(l) + 1)]; }
+  function up(l) { return ORDER[Math.max(0, ORDER.indexOf(l) - 1)]; }
+
+  /* Base level for each workstream by focus, then by stage: [alpha, beta, ga]. */
+  var BASE = {
+    acquisition: { acq: ["skip", "light", "req"], ret: ["skip", "skip", "skip"], both: ["skip", "light", "req"] },
+    enablement: { acq: ["light", "light", "req"], ret: ["light", "light", "req"], both: ["light", "req", "req"] },
+    salesops: { acq: ["light", "light", "req"], ret: ["skip", "light", "light"], both: ["light", "light", "req"] },
+    onboarding: { acq: ["skip", "light", "req"], ret: ["skip", "skip", "light"], both: ["skip", "light", "req"] },
+    adoption: { acq: ["skip", "skip", "light"], ret: ["req", "req", "req"], both: ["light", "req", "req"] }
+  };
+  var STAGE_IX = { alpha: 0, beta: 1, ga: 2 };
+
+  var WS = {
+    acquisition: {
+      title: "Acquisition", owner: "Growth or demand gen lead, with the PMM on messaging",
+      req: ["Launch message and proof points for the new audience", "Landing page and signup path updated", "Paid, organic, email and partner plan with budget", "Launch post or announcement and press decision"],
+      light: ["Waitlist or beta signup page", "Short recruit message for the beta group", "Hold paid spend until the results are in"],
+      skip: "Not in scope at this stage. Nothing goes out to new prospects yet."
+    },
+    enablement: {
+      title: "Sales enablement and materials", owner: "PMM, with the sales enablement lead",
+      req: ["Pitch and talk track: who it is for, the problem, the proof", "One-pager and demo script", "Objection handling and competitive notes", "Training session and a short recording for reps who miss it", "Pricing and packaging answer, if anything changes"],
+      light: ["Short brief for account teams on what it is and who is in the group", "FAQ for questions from customers in the group", "Rule for what reps may and may not promise yet"],
+      skip: "Not in scope at this stage."
+    },
+    salesops: {
+      title: "Sales operations and CRM updates", owner: "Sales ops or RevOps lead",
+      req: ["Product, plan or add-on set up in the CRM and billing", "Fields to track interest, trials and adoption", "Lead source and campaign tracking for launch traffic", "Routing rules for new inbound leads", "Dashboard for the success metric"],
+      light: ["CRM flag for accounts in the alpha or beta group", "Simple view of who is in, who is active and who gave feedback"],
+      skip: "No CRM changes at this stage."
+    },
+    onboarding: {
+      title: "Onboarding impact", owner: "Onboarding or implementation lead, with customer success enablement",
+      req: ["Decide where the feature shows up in setup and first use", "Update setup guides, help articles and in-app tips", "Train the onboarding team: what changed, what to say, what to watch for", "Materials the onboarding team needs: walkthrough, FAQ, screenshots"],
+      light: ["Confirm whether new accounts see it during setup", "Short note to the onboarding team so they are not surprised"],
+      skip: "No change to onboarding at this stage."
+    },
+    adoption: {
+      title: "Adoption and rollout for existing customers", owner: "Lifecycle marketing and customer success lead",
+      req: ["Decide the rollout: everyone at once, in waves, or opt in", "In-app and email messages for current customers", "Customer success talking points and a plan for accounts at risk", "Adoption metric, a check-in point and a feedback loop", "Change notice if anything they rely on moves or breaks"],
+      light: ["Short note to current customers when it reaches them", "Help article and release note"],
+      skip: "Current customers are not part of this stage."
+    }
+  };
+  var WS_KEYS = ["acquisition", "enablement", "salesops", "onboarding", "adoption"];
+
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+
+  function parseWeeks(win) {
+    var t = clean(win).toLowerCase();
+    if (!t) return null;
+    var m = t.match(/(\d+)\s*(week|wk|w\b)/);
+    if (m) return Math.max(1, Math.min(26, parseInt(m[1], 10)));
+    var d = t.match(/(\d+)\s*(day|d\b)/);
+    if (d) return Math.max(1, Math.round(parseInt(d[1], 10) / 7));
+    var mo = t.match(/(\d+)\s*(month|mo\b)/);
+    if (mo) return Math.max(1, Math.min(26, parseInt(mo[1], 10) * 4));
+    return null;
+  }
+  function looksLikeDate(win) {
+    var t = clean(win).toLowerCase();
+    return /\b(19|20)\d\d\b/.test(t) || /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\b/.test(t) || /\b\d{1,2}[\/.]\d{1,2}\b/.test(t) || /\bq[1-4]\b/.test(t);
+  }
+
+  function levels(input) {
+    var stage = STAGE_IX[input.stage] == null ? 2 : STAGE_IX[input.stage];
+    var focus = BASE.acquisition[input.focus] ? input.focus : "both";
+    var out = {}, why = {};
+    WS_KEYS.forEach(function (k) {
+      out[k] = BASE[k][focus][stage];
+      why[k] = [];
+    });
+    if (input.motion === "self") {
+      if (out.enablement !== "skip") { out.enablement = down(out.enablement); why.enablement.push("Customers buy on their own, so reps need less."); }
+      if (out.salesops === "req") { out.salesops = "light"; why.salesops.push("Self-serve buying keeps CRM work small."); }
+    }
+    if (input.onboarding === "yes" && out.onboarding === "skip" && input.stage !== "alpha") { out.onboarding = "light"; why.onboarding.push("You said it changes onboarding."); }
+    if (input.onboarding === "yes" && out.onboarding === "light" && input.stage === "ga") { out.onboarding = "req"; why.onboarding.push("You said it changes onboarding, and every new account will see it."); }
+    if (input.onboarding === "no" && out.onboarding !== "skip") { out.onboarding = "skip"; why.onboarding.push("You said onboarding does not change. Confirm with the onboarding lead."); }
+    if (input.impact === "major" && out.adoption !== "req") { out.adoption = up(out.adoption); if (out.adoption === "skip") out.adoption = "light"; why.adoption.push("You said current customers feel a big change."); }
+    if (input.impact === "none" && out.adoption === "req") { out.adoption = "light"; why.adoption.push("You said current customers see no change, so a note is enough."); }
+    return { level: out, why: why };
+  }
+
+  function gaps(input, lv) {
+    var g = [];
+    var aud = clean(input.audience).toLowerCase();
+    if (!aud) g.push({ key: "audience", sev: "high", text: "No audience. Name who it is for: the segment, the role and the problem they have." });
+    else if (/^(everyone|all users|all customers|anyone|all)\.?$/.test(aud) || aud.split(" ").length < 3) g.push({ key: "audience", sev: "high", text: "The audience is too broad to plan against. Narrow it to a segment and a role." });
+    var met = clean(input.metric);
+    if (!met) g.push({ key: "metric", sev: "high", text: "No success metric. Pick the one number that says this worked, with a target and when you will check it." });
+    else if (!/\d/.test(met)) g.push({ key: "metric", sev: "med", text: "The success metric has no target number." });
+    if (lv.level.enablement !== "skip" && !clean(input.materials)) g.push({ key: "materials", sev: "high", text: "Sales enablement is in scope but no materials are listed. Reps need at least a talk track and an FAQ." });
+    if (input.impact === "unknown" || !input.impact) g.push({ key: "impact", sev: input.focus === "acq" ? "med" : "high", text: "Impact on existing customers is unknown. Ask Product what changes for current accounts before the rollout plan is set." });
+    if (input.onboarding === "unknown" || !input.onboarding) g.push({ key: "onboarding", sev: "med", text: "Onboarding impact is unknown. Check with the onboarding lead whether setup or first use changes." });
+    if (!clean(input.goal)) g.push({ key: "goal", sev: "high", text: "No goal. Say what the business wants from this launch." });
+    if (!clean(input.whyNow)) g.push({ key: "whynow", sev: "med", text: "No reason for now. Say what changed: a customer ask, a competitor move, a deal blocker or a roadmap bet." });
+    if (!clean(input.landscape)) g.push({ key: "landscape", sev: "med", text: "No market landscape. Name the alternatives customers use today, even if it is a spreadsheet." });
+    if (looksLikeDate(input.window)) g.push({ key: "window", sev: "med", text: "Write the launch window as a relative timeline, such as T minus 6 weeks, so the plan holds when the date moves." });
+    else if (parseWeeks(input.window) == null) g.push({ key: "window", sev: "med", text: "No launch window. Add how far out the launch is, such as T minus 6 weeks. The timeline uses 6 weeks until you do." });
+    return g;
+  }
+
+  function timeline(input, lv) {
+    var n = parseWeeks(input.window);
+    if (n == null || looksLikeDate(input.window)) n = 6;
+    var L = lv.level, st = STAGES[input.stage] || STAGES.ga;
+    var rows = [];
+    function at(w, what, who, ws) { if (!ws || L[ws] !== "skip") rows.push({ w: w, what: what, who: who }); }
+    function wk(frac) { return Math.max(1, Math.round(n * frac)); }
+    at(n, "Brief signed off: goal, audience, scope and metric", "PMM, with the product and engineering leads");
+    at(wk(0.8), "Positioning and messaging drafted and reviewed", "PMM");
+    at(wk(0.65), "CRM and tracking changes scoped", "Sales ops or RevOps", "salesops");
+    at(wk(0.55), "Materials drafted: talk track, one-pager, FAQ", "PMM", "enablement");
+    at(wk(0.5), "Setup guides and help content updated", "Onboarding lead", "onboarding");
+    at(wk(0.45), "Rollout plan and customer messages drafted", "Lifecycle marketing", "adoption");
+    at(wk(0.4), "Landing page, signup path and channel plan ready", "Growth lead", "acquisition");
+    at(wk(0.3), "Enablement session for sales and success", "PMM and sales enablement", "enablement");
+    at(wk(0.3), "Onboarding team trained", "Onboarding lead", "onboarding");
+    at(wk(0.2), "CRM changes live and tested", "Sales ops or RevOps", "salesops");
+    at(1, "Go or no-go: readiness checklist reviewed", "PMM runs it, product lead decides");
+    rows.push({ w: 0, what: st.opens, who: "Everyone on the launch" });
+    rows.push({ w: -2, what: "First read on the success metric and feedback", who: "PMM" });
+    rows.push({ w: -4, what: input.stage === "ga" ? "Launch readout to leadership" : "Decide what changes before the next stage", who: "PMM, with the product lead" });
+    rows.sort(function (a, b) { return b.w - a.w; });
+    rows.forEach(function (r) { r.t = r.w > 0 ? "T minus " + r.w + (r.w === 1 ? " week" : " weeks") : r.w === 0 ? "T" : "T plus " + (-r.w) + " weeks"; });
+    return { weeks: n, rows: rows };
+  }
+
+  function checklist(input, lv) {
+    var c = ["Goal, audience and success metric agreed with Product", "Scope and stage confirmed with Engineering", "Positioning and messaging approved by the PMM"];
+    if (lv.level.acquisition !== "skip") c.push("Launch channels and spend approved");
+    if (lv.level.enablement !== "skip") c.push("Reps trained and materials published where they look for them");
+    if (lv.level.salesops !== "skip") c.push("CRM fields and tracking tested end to end");
+    if (lv.level.onboarding !== "skip") c.push("Onboarding team trained and setup content updated");
+    if (lv.level.adoption !== "skip") c.push("Rollout plan and customer messages approved, success team briefed");
+    c.push("Support has the FAQ and knows who to escalate to");
+    c.push("Dashboard for the success metric is live before launch day");
+    if (input.stage !== "ga") c.push("Feedback loop set: where input goes and who reads it");
+    return c;
+  }
+
+  function build(input) {
+    var lv = levels(input);
+    var st = STAGES[input.stage] || STAGES.ga;
+    var ws = WS_KEYS.map(function (k) {
+      var l = lv.level[k], d = WS[k];
+      return { key: k, title: d.title, level: l, levelWord: LEVEL_WORD[l], owner: l === "skip" ? "" : d.owner, items: l === "skip" ? [] : d[l], note: l === "skip" ? d.skip : "", why: lv.why[k] };
+    });
+    return {
+      input: input, stage: st, focusName: FOCUS[input.focus] || FOCUS.both,
+      workstreams: ws, gaps: gaps(input, lv), timeline: timeline(input, lv), checklist: checklist(input, lv)
+    };
+  }
+
+  function v(s, fallback) { s = clean(s); return s || fallback; }
+
+  function toText(b) {
+    var i = b.input, out = [];
+    out.push("GO-TO-MARKET BRIEF: " + v(i.feature, "Untitled feature").split(/[,.]/)[0].toUpperCase());
+    out.push((i.company ? clean(i.company) + " | " : "") + "Stage: " + b.stage.name + " | Focus: " + b.focusName + " | Launch: " + (b.timeline.weeks) + " weeks out");
+    out.push("Owner: PMM. Product and engineering leads confirm scope. Sign-off by the PMM before anything ships.");
+    out.push("");
+    out.push("1. GOAL"); out.push(v(i.goal, "[missing]")); out.push("Success metric: " + v(i.metric, "[missing]")); out.push("");
+    out.push("2. THE FEATURE"); out.push(v(i.feature, "[missing]") + ". Available to " + b.stage.who + "."); out.push("");
+    out.push("3. MARKET LANDSCAPE"); out.push(v(i.landscape, "[missing]")); out.push("");
+    out.push("4. WHY WE ARE DOING THIS"); out.push(v(i.whyNow, "[missing]")); out.push("");
+    out.push("5. WHO IT IS FOR"); out.push(v(i.audience, "[missing]"));
+    out.push("Existing customers: " + ({ none: "no change for them", some: "some change for them", major: "a big change for them", unknown: "impact unknown" })[i.impact || "unknown"] + ".");
+    out.push("");
+    out.push("6. GO-TO-MARKET ACTIVATION");
+    b.workstreams.forEach(function (w) {
+      out.push("");
+      out.push(w.title + ": " + w.levelWord + (w.owner ? " | Owner: " + w.owner : ""));
+      w.why.forEach(function (y) { out.push("  Why: " + y); });
+      if (w.note) out.push("  " + w.note);
+      w.items.forEach(function (x) { out.push("  - " + x); });
+    });
+    if (clean(i.materials)) { out.push(""); out.push("Materials planned: " + clean(i.materials)); }
+    out.push(""); out.push("7. TIMELINE (relative to launch day, T)");
+    b.timeline.rows.forEach(function (r) { out.push("  " + r.t + ": " + r.what + " (" + r.who + ")"); });
+    out.push(""); out.push("8. READINESS CHECKLIST");
+    b.checklist.forEach(function (x) { out.push("  [ ] " + x); });
+    out.push(""); out.push("9. GAPS TO CLOSE");
+    if (!b.gaps.length) out.push("  None found.");
+    b.gaps.forEach(function (g) { out.push("  [" + (g.sev === "high" ? "Fix first" : "Check") + "] " + g.text); });
+    return out.join("\n");
+  }
+
+  var PROMPT = [
+    "You are helping a product marketing manager draft launch messaging.",
+    "Below is a go-to-market brief. Use only the facts in it. Do not invent numbers, customer names, quotes or features.",
+    "",
+    "Draft:",
+    "1. A positioning statement: for whom, the problem, what the feature does, why it is better than the alternatives named in the market landscape.",
+    "2. Three key messages, each with the proof point from the brief that supports it. If the brief has no proof for a message, say so.",
+    "3. A short launch announcement for the audience in the brief, under 150 words.",
+    "4. A talk track for reps: a two-sentence opener, three discovery questions and answers to the two objections you expect.",
+    "5. A list of anything in the brief that is missing or unclear and would weaken the messaging.",
+    "",
+    "Write in plain words. No hype. Mark every claim that needs a source.",
+    "",
+    "BRIEF:"
+  ].join("\n");
+
+  return { build: build, toText: toText, gaps: gaps, levels: levels, parseWeeks: parseWeeks, looksLikeDate: looksLikeDate, PROMPT: PROMPT, STAGES: STAGES, FOCUS: FOCUS };
+})();
+if (typeof module !== "undefined") module.exports = GB;
+
+(function () {
+  var root = document.getElementById("gb");
+  if (!root) return;
+  var EXAMPLE = {
+    company: "Wrenhollow (a made-up company)",
+    feature: "Rebook Assist, an AI assistant that texts a client open slots the moment they cancel a home service visit and rebooks them",
+    stage: "beta", focus: "both", motion: "sales", impact: "some", onboarding: "unknown",
+    goal: "Win back cancelled visits for current customers, and give sales a reason for new home service businesses to switch.",
+    metric: "25% of cancelled visits rebooked within 48 hours across beta accounts, checked at T plus 4 weeks",
+    audience: "Owners and office managers at home service businesses with 3 to 20 technicians who lose revenue to same-day cancellations",
+    whyNow: "Cancellations come up first in churn interviews, two competitors now advertise automated rebooking, and sales reports it in lost deals.",
+    landscape: "Most businesses rebook by phone or not at all. Two scheduling competitors send reminder texts but do not rebook. Some use a general chatbot that cannot see the calendar.",
+    window: "T minus 6 weeks to beta",
+    materials: "Talk track and beta FAQ"
+  };
+  var FIELDS = ["company", "feature", "goal", "metric", "audience", "whyNow", "landscape", "window", "materials"];
+  var CHOICES = ["stage", "focus", "motion", "impact", "onboarding"];
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var $ = function (s) { return root.querySelector(s); };
+  var last = {};
+
+  function load(data) {
+    FIELDS.forEach(function (k) { var el = root.querySelector('[name="' + k + '"]'); if (el) el.value = data[k] || ""; });
+    CHOICES.forEach(function (k) {
+      root.querySelectorAll('[name="' + k + '"]').forEach(function (r) { r.checked = r.value === data[k]; });
+    });
+  }
+  function read() {
+    var o = {};
+    FIELDS.forEach(function (k) { var el = root.querySelector('[name="' + k + '"]'); o[k] = el ? el.value : ""; });
+    CHOICES.forEach(function (k) { var r = root.querySelector('[name="' + k + '"]:checked'); o[k] = r ? r.value : ""; });
+    return o;
+  }
+
+  function render() {
+    var b = GB.build(read()), i = b.input;
+    var v = function (s) { s = String(s || "").trim(); return s ? esc(s) : '<span class="gb-miss">Missing</span>'; };
+    $("#gb-meta").innerHTML = "<span>" + esc(b.stage.name) + "</span><span>" + esc(b.focusName) + "</span><span>T minus " + b.timeline.weeks + " weeks</span>";
+    $("#gb-title").textContent = String(i.feature || "Untitled feature").split(/[,.]/)[0];
+    $("#gb-co").textContent = i.company || "";
+    $("#gb-s-goal").innerHTML = v(i.goal) + '<p class="gb-metric"><b>Success metric.</b> ' + v(i.metric) + "</p>";
+    $("#gb-s-feature").innerHTML = v(i.feature) + ". Available to " + esc(b.stage.who) + ".";
+    $("#gb-s-land").innerHTML = v(i.landscape);
+    $("#gb-s-why").innerHTML = v(i.whyNow);
+    var imp = { none: "No change for them.", some: "Some change for them.", major: "A big change for them.", unknown: "Impact on them is unknown." }[i.impact || "unknown"];
+    $("#gb-s-aud").innerHTML = v(i.audience) + '<p class="gb-metric"><b>Existing customers.</b> ' + esc(imp) + "</p>";
+
+    var wsHtml = b.workstreams.map(function (w) {
+      var changed = last[w.key] && last[w.key] !== w.level;
+      return '<div class="gb-ws gb-' + w.level + (changed && !reduce ? " gb-flash" : "") + '"><div class="gb-wsh"><b>' + esc(w.title) + '</b><span class="gb-lv">' + esc(w.levelWord) + "</span></div>" +
+        (w.owner ? '<p class="gb-own">Owner: ' + esc(w.owner) + "</p>" : "") +
+        w.why.map(function (y) { return '<p class="gb-why">' + esc(y) + "</p>"; }).join("") +
+        (w.note ? '<p class="gb-note">' + esc(w.note) + "</p>" : "") +
+        (w.items.length ? "<ul>" + w.items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") + "</div>";
+    }).join("");
+    $("#gb-s-ws").innerHTML = wsHtml;
+    b.workstreams.forEach(function (w) { last[w.key] = w.level; });
+
+    $("#gb-s-tl").innerHTML = b.timeline.rows.map(function (r) {
+      return '<li class="' + (r.w === 0 ? "gb-t0" : r.w < 0 ? "gb-after" : "") + '"><span class="gb-tw">' + esc(r.t) + "</span><span>" + esc(r.what) + "<small>" + esc(r.who) + "</small></span></li>";
+    }).join("");
+    $("#gb-s-ck").innerHTML = b.checklist.map(function (x, n) {
+      return '<li><label><input type="checkbox" id="gb-ck' + n + '"> ' + esc(x) + "</label></li>";
+    }).join("");
+    var high = b.gaps.filter(function (g) { return g.sev === "high"; }).length;
+    $("#gb-gapcount").textContent = b.gaps.length ? b.gaps.length + (b.gaps.length === 1 ? " gap" : " gaps") + (high ? ", " + high + " to fix first" : "") : "No gaps found";
+    $("#gb-gapcount").className = "gb-gc" + (high ? " gb-hi" : b.gaps.length ? " gb-md" : " gb-ok");
+    $("#gb-s-gaps").innerHTML = b.gaps.length ? b.gaps.map(function (g) {
+      return '<li class="gb-g-' + g.sev + '"><span>' + (g.sev === "high" ? "Fix first" : "Check") + "</span>" + esc(g.text) + "</li>";
+    }).join("") : '<li class="gb-g-ok"><span>Clear</span>Every section has what it needs. Read it once more before you send it.</li>';
+    root._brief = b;
+  }
+
+  function copyText(txt, btn) {
+    var done = function () { var o = btn.textContent; btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fallback = function () {
+      var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+  }
+
+  load(EXAMPLE);
+  render();
+  root.addEventListener("input", render);
+  root.addEventListener("change", function (e) { if (!/^gb-ck/.test(e.target.id || "")) render(); });
+  $("#gb-copy").addEventListener("click", function () { copyText(GB.toText(root._brief), this); });
+  $("#gb-copyai").addEventListener("click", function () { copyText(GB.PROMPT + "\n\n" + GB.toText(root._brief), this); });
+  $("#gb-reset").addEventListener("click", function () { last = {}; load(EXAMPLE); render(); });
+  $("#gb-clear").addEventListener("click", function () { last = {}; load({ stage: "ga", focus: "both", motion: "sales", impact: "unknown", onboarding: "unknown" }); render(); });
+  var pr = document.getElementById("gb-prompt");
+  if (pr) pr.textContent = GB.PROMPT + "\n\n[the brief goes here]";
+})();
+
+(function(){var b=document.getElementById("gbp-copyprompt");if(!b)return;b.addEventListener("click",function(){var t=GB.PROMPT,btn=this;var ok=function(){btn.textContent="Copied";setTimeout(function(){btn.textContent="Copy the prompt"},1600)};var fb=function(){var ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");ok()}catch(e){}document.body.removeChild(ta)};if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb()})})();
+
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="../index.html#tools"><span>TL-1</span>Back to Tools</a><a href="tool-pricing-packaging-lab.html" style="text-align:right"><span>TL-PP next</span>Pricing and packaging lab</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

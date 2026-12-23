@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onboarding sequence | Mei Loo</title>
+<meta name="description" content="Builds a welcome and onboarding email sequence from activation steps, timed in days after sign-up, one goal per email.">
+<meta name="claude:search" content="Builds a welcome and onboarding email sequence from activation steps, timed in days after sign-up, one goal per email.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#os{--k-sig:var(--sig,#2446b5);--k-soft:var(--sig-soft,#dfe5f6);--k-ink:var(--ink,#14181a);--k-mute:var(--mute,#566065);--k-line:var(--line,#b4bbbd);--k-plate:var(--plate,#eef1f4);--k-bg:var(--bg,#ffffff);--k-mono:var(--mono,"IBM Plex Mono",monospace);--k-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--k-bad:#b3261e;--k-ok:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);margin:18px 0 10px}
+#os *{box-sizing:border-box}
+#os .k-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--k-line);background:var(--k-plate);font:500 12.5px var(--k-mono);color:var(--k-mute)}
+#os .k-cap b{color:var(--k-sig);font-weight:500}
+#os .k-in{padding:16px;border-right:1px solid var(--k-line);background:var(--k-plate);min-width:0}
+#os .k-lab,#os legend{display:block;font:600 14px var(--k-cond);margin:0 0 6px;padding:0}
+#os fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+#os .k-hint{display:block;font-size:12.5px;color:var(--k-mute);font-weight:400;font-family:inherit;margin-top:1px}
+#os .k-f{margin:0 0 12px}
+#os input,#os textarea,#os select{width:100%;font:14px/1.4 inherit;font-family:inherit;padding:7px 9px;border:1px solid var(--k-line);background:var(--k-bg);color:var(--k-ink);min-width:0}
+#os input[type=checkbox]{width:auto;accent-color:var(--k-sig)}
+#os textarea{min-height:130px;resize:vertical}
+#os input:focus,#os textarea:focus,#os select:focus{outline:2px solid var(--k-sig);outline-offset:-1px;border-color:var(--k-sig)}
+#os .k-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+#os .k-seg{display:flex;flex-wrap:wrap;gap:6px}
+#os .k-seg label{position:relative;cursor:pointer}
+#os .k-seg input{position:absolute;opacity:0;width:1px;height:1px}
+#os .k-seg span{display:inline-block;padding:6px 10px;min-height:34px;border:1px solid var(--k-line);background:var(--k-bg);font-size:13.5px;transition:background .2s,color .2s,border-color .2s}
+#os .k-seg input:checked+span{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#os .k-seg input:focus-visible+span{outline:2px solid var(--k-sig);outline-offset:2px}
+#os .k-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#os button{font:600 14px var(--k-cond);padding:8px 14px;min-height:40px;border:1px solid var(--k-ink);background:var(--k-bg);color:var(--k-ink);cursor:pointer;transition:transform .2s,background .2s}
+#os button.k-pri{background:var(--k-sig);border-color:var(--k-sig);color:#fff}
+#os button:hover{transform:translateY(-2px)}
+#os .k-out{padding:18px 20px 22px;min-width:0}
+#os .k-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--k-ink);padding-bottom:10px;margin-bottom:12px}
+#os .k-tb h3{margin:0;font:600 22px/1.15 var(--k-cond)}
+#os .k-tb small{display:block;font:500 12px var(--k-mono);color:var(--k-sig);letter-spacing:.04em;margin-bottom:4px}
+#os .k-sub{font-size:13px;color:var(--k-mute)}
+#os .k-badge{align-self:start;font:500 12.5px var(--k-mono);padding:3px 8px;border:1px solid var(--k-line);white-space:nowrap}
+#os .k-badge.k-hi{border-color:var(--k-bad);color:var(--k-bad)}
+#os .k-badge.k-md{border-color:var(--k-sig);color:var(--k-sig)}
+#os .k-badge.k-ok{border-color:var(--k-ok);color:var(--k-ok)}
+#os .k-sec{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;border-top:1px solid var(--k-line);padding:10px 0;font-size:14.5px}
+#os .k-sec>h4{margin:0;font:600 13px/1.3 var(--k-cond);text-transform:uppercase;letter-spacing:.03em}
+#os .k-sec>h4 span{display:block;font:500 11.5px var(--k-mono);color:var(--k-sig);letter-spacing:0;text-transform:none}
+#os .k-sec p{margin:0 0 4px}
+#os .k-tw{overflow-x:auto;max-width:100%}
+#os table{border-collapse:collapse;width:100%;font-size:13.5px}
+#os th,#os td{border-bottom:1px solid var(--k-line);padding:6px 8px;text-align:left;vertical-align:top}
+#os th{font:600 12.5px var(--k-cond);text-transform:uppercase;letter-spacing:.03em;color:var(--k-mute)}
+#os td.k-num,#os th.k-num{text-align:right;font-family:var(--k-mono);white-space:nowrap}
+#os td input{padding:4px 6px;text-align:right;font-family:var(--k-mono);min-width:52px}
+#os .k-flags{list-style:none;margin:0;padding:0}
+#os .k-flags li{font-size:13.5px;padding:6px 8px 6px 10px;margin:0 0 6px;border-left:3px solid var(--k-sig);background:var(--k-plate)}
+#os .k-flags li.k-f-hi{border-left-color:var(--k-bad)}
+#os .k-flags li.k-f-ok{border-left-color:var(--k-ok)}
+#os .k-flags li span{display:inline-block;font:500 11.5px var(--k-mono);margin-right:8px;color:var(--k-mute)}
+#os .k-flags li.k-f-hi span{color:var(--k-bad)}
+#os .k-chip{display:inline-block;font:500 11.5px var(--k-mono);padding:1px 6px;border:1px solid var(--k-line);margin:0 4px 4px 0;white-space:nowrap}
+#os .k-chip.k-hi{border-color:var(--k-bad);color:var(--k-bad)}
+#os .k-chip.k-md{border-color:var(--k-sig);color:var(--k-sig)}
+#os .k-chip.k-ok{border-color:var(--k-ok);color:var(--k-ok)}
+#os .k-card{border:1px solid var(--k-line);padding:10px 12px;margin:0 0 8px;font-size:13.5px;transition:transform .2s,border-color .2s}
+#os .k-card:hover{transform:translateY(-2px);border-color:var(--k-ink)}
+#os .k-card h5{margin:0 0 4px;font:600 15px/1.25 var(--k-cond);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#os .k-card p{margin:3px 0 0}
+#os .k-card.k-l-hi{border-left:4px solid var(--k-bad)}
+#os .k-card.k-l-md{border-left:4px solid var(--k-sig)}
+#os .k-card.k-l-ok{border-left:4px solid var(--k-ok)}
+#os .k-m{color:var(--k-mute)}
+#os .k-bar{height:6px;background:var(--k-plate);margin:6px 0 2px;position:relative;overflow:hidden}
+#os .k-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--k-sig);transition:width .5s ease}
+#os .k-bar i.k-hi{background:var(--k-bad)}
+#os .k-bar i.k-ok{background:var(--k-ok)}
+#os .k-flash{animation:osflash 1.1s ease}
+@keyframes osflash{0%{background:var(--k-soft);transform:translateY(-3px)}100%{background:transparent;transform:none}}
+@media(max-width:880px){#os{grid-template-columns:minmax(0,1fr)}#os .k-in{border-right:0;border-bottom:1px solid var(--k-line)}#os .k-sec{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:reduce){#os .k-flash{animation:none}#os button:hover,#os .k-card:hover{transform:none}#os .k-seg span,#os .k-card,#os .k-bar i{transition:none}}
+.osp-tb h1{margin:6px 0 10px}
+.osp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.osp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.osp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.osp-svg{max-width:760px;width:100%;height:auto;margin:10px 0 0}
+.osp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.osp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.osp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.osp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.osp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+
+#os .os-tl{list-style:none;margin:0;padding:0 0 0 16px;position:relative}
+#os .os-tl::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--k-line)}
+#os .os-tl>li{position:relative;margin:0 0 10px}
+#os .os-tl>li::before{content:"";position:absolute;left:-16px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--k-bg);border:2px solid var(--k-sig)}
+#os .os-tl>li.os-aha::before{background:var(--k-sig)}
+#os .os-tl>li.os-trial::before{border-color:var(--k-mute)}
+#os .os-day{font:500 12px var(--k-mono);color:var(--k-sig)}
+#os .os-subj{font:600 15px/1.3 var(--k-cond);margin:2px 0 4px}
+#os .os-goal{font-size:13px;margin:0 0 4px}
+#os .os-goal b{font:600 12px var(--k-mono);color:var(--k-sig);margin-right:6px}
+#os .os-body{font-size:13.5px;margin:0}
+#os .os-meta{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+#os .os-strip{display:grid;grid-template-columns:repeat(var(--days,15),minmax(0,1fr));gap:2px;margin:6px 0 2px}
+#os .os-strip i{height:14px;background:var(--k-plate);display:block}
+#os .os-strip i.os-on{background:var(--k-sig)}
+#os .os-strip i.os-a{background:var(--k-ink)}
+#os .os-scale{display:flex;justify-content:space-between;font:500 11px var(--k-mono);color:var(--k-mute)}
+</style>
+<div class="sh osp-tb" data-reveal><span class="code">TL-29</span><h1>Onboarding sequence</h1>
+<p>A welcome sequence works when each email moves a new user one step closer to the moment the product pays off. This tool builds the sequence from the product's activation steps. Each email gets one goal, one button and a send day counted from sign-up. People who already did the step skip that email.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-29 · HOW A SEQUENCE GETS BUILT</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Activation steps in</b><small>From Product: what a new user must do, and by which day</small></div>
+<div class="st" data-step><b>The tool drafts the sequence</b><small>One email per step, timed from sign-up, with skip rules</small></div>
+<div class="st" data-step><b>Gaps flagged</b><small>Long silences, crowded days and steps with two actions</small></div>
+<div class="st human" data-step="approve"><b>I edit and approve</b><small>Copy, timing and the skip rules</small><span class="wait">waits for my yes</span></div>
+<div class="st human" data-step="approve"><b>Lifecycle builds and tests it</b><small>In the email tool, with a test account per path</small><span class="wait">waits for a yes</span></div>
+</div>
+<p class="flowcap">The tool drafts the plan and the first copy. I approve what a new user receives.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-29.1</span><h2>What it does for a PMM</h2></div>
+<div class="osp-cols" data-reveal>
+<p><b>It starts from activation, not from a calendar.</b> Each email maps to one step on the way to the value moment. A user who finishes a step early stops getting reminders about it.</p>
+<p><b>It keeps one goal per email.</b> Every email has a single goal, a single button and a send condition. Nothing asks a new user to do three things at once.</p>
+<p><b>It catches the common mistakes.</b> It flags silences long enough to forget the product and two emails on one day. It also flags steps that hide two actions and a value moment that lands after the trial ends.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-29.2</span><h2>Try it</h2><p>The example is a made-up invoicing app for freelance designers. Change a step, the value moment or the trial length and the sequence rebuilds.</p></div>
+
+<div id="os" data-reveal>
+<div class="k-cap"><span>TL-29 · ONBOARDING SEQUENCE</span><b>made-up company and product</b></div>
+<form class="k-in" onsubmit="return false" aria-label="Sequence inputs">
+<div class="k-f"><label class="k-lab" for="os-co">Product</label><input id="os-co" name="product"></div>
+<div class="k-f"><label class="k-lab" for="os-who">Who signs up<span class="k-hint">The person and the problem they came to fix</span></label><textarea id="os-who" name="who" rows="2" style="min-height:58px"></textarea></div>
+<div class="k-f"><label class="k-lab" for="os-steps">Activation steps<span class="k-hint">One per line, in order, starting with the day after sign-up it should happen by. Day 0 is sign-up day.</span></label><textarea id="os-steps" name="steps" rows="6"></textarea></div>
+<div class="k-f"><label class="k-lab" for="os-aha">The value moment<span class="k-hint">The step where the product pays off</span></label><select id="os-aha" name="aha"></select></div>
+<div class="k-row">
+<div class="k-f"><label class="k-lab" for="os-trial">Trial length<span class="k-hint">Days. 0 for no trial.</span></label><input id="os-trial" name="trial" type="number" min="0" max="90"></div>
+<fieldset><legend>Voice</legend><div class="k-seg">
+<label><input type="radio" name="voice" value="warm"><span>Warm</span></label>
+<label><input type="radio" name="voice" value="direct"><span>Direct</span></label></div></fieldset>
+</div>
+<div class="k-btns"><button type="button" id="os-reset">Load the example</button></div>
+</form>
+<div class="k-out" aria-live="polite">
+<div class="k-tb"><div><small>ONBOARDING EMAIL SEQUENCE</small><h3 id="os-title"></h3><span class="k-sub" id="os-sub"></span></div><span id="os-badge" class="k-badge"></span></div>
+<div class="k-sec"><h4><span>01</span>Send days</h4><div><div class="os-strip" id="os-strip" aria-hidden="true"></div><div class="os-scale" id="os-scale"></div><p class="k-m" id="os-stripcap" style="font-size:12.5px;margin-top:4px"></p></div></div>
+<div class="k-sec"><h4><span>02</span>The emails</h4><ol class="os-tl" id="os-list"></ol></div>
+<div class="k-sec"><h4><span>03</span>Check before it ships</h4><ul class="k-flags" id="os-flags"></ul></div>
+<div class="k-btns"><button type="button" class="k-pri" id="os-copy">Copy the sequence</button><button type="button" id="os-copyai">Copy the sequence with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-29.3</span><h2>How the sequence follows the user</h2><p>The emails follow the activation steps, not a fixed schedule. A user who reaches the value moment early skips ahead, and a user who stalls gets a help email instead of more reminders.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag osp-svg" data-draw viewBox="0 0 760 200" role="img" aria-label="Sign-up leads to a welcome email, then one email per activation step. Users who finish a step skip its email. After the value moment, users who reached it get a next-habit email and users who stalled get a help email. A trial reminder goes out before the trial ends.">
+<circle class="ln" cx="30" cy="80" r="10" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:2"/><text class="fade" x="8" y="112">sign-up</text>
+<line class="ln sig" x1="40" y1="80" x2="460" y2="80" style="stroke-width:2"/>
+<circle class="ln" cx="140" cy="80" r="7" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:2"/><text class="fade" x="112" y="62">welcome</text>
+<circle class="ln" cx="240" cy="80" r="7" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:2"/><text class="fade" x="216" y="62">step 2</text>
+<circle class="ln" cx="340" cy="80" r="7" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:2"/><text class="fade" x="316" y="62">step 3</text>
+<circle class="ln" cx="460" cy="80" r="11" style="fill:var(--sig,#2446b5);stroke:var(--sig,#2446b5);stroke-width:2"/><text class="fade" x="420" y="56">value moment</text>
+<path class="ln" d="M240 88 C 270 130, 310 130, 340 88" style="fill:none;stroke:var(--mute,#566065);stroke-width:1.5;stroke-dasharray:4 4"/><text class="fade" x="222" y="140" style="fill:var(--mute,#566065)">already done: skip</text>
+<line class="ln" x1="471" y1="80" x2="620" y2="40" style="stroke:#1f6b4a;stroke-width:2"/><text class="fade" x="626" y="44" style="fill:#1f6b4a">next habit</text>
+<line class="ln" x1="471" y1="84" x2="620" y2="120" style="stroke:#b3261e;stroke-width:2"/><text class="fade" x="626" y="124" style="fill:#b3261e">stalled: offer help</text>
+<line class="ln" x1="40" y1="180" x2="720" y2="180" style="stroke:var(--line,#b4bbbd);stroke-width:1"/><line class="ln" x1="640" y1="172" x2="640" y2="188" style="stroke:var(--mute,#566065);stroke-width:2"/><text class="fade" x="560" y="170" style="fill:var(--mute,#566065)">trial reminder</text>
+</svg>
+<p class="flowcap">Every email has a send condition, so each user only gets the emails that fit what they have done.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-29.4</span><h2>Where I approve</h2></div>
+<div class="osp-cols" data-reveal>
+<p><b>Product owns the steps, I own the words.</b> The activation steps and the value moment come from the product team's data. I write and approve the copy and the timing.</p>
+<p><b>I approve every send condition.</b> A wrong skip rule sends a new user a reminder for something they already did. I test each path with a test account before it goes live.</p>
+<p><b>The goal is activation, not opens.</b> I judge the sequence by how many new users reach the value moment and how fast. Open rates come second.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-29.5</span><h2>Where AI helps</h2><p>This step is optional. I copy the sequence with the prompt below into Claude, ChatGPT, Gemini or Grok. It drafts full copy for each email, keeping one goal and one button each, and gives two subject lines to test. It must not add features or claims that are not in the plan. I edit every email before it is built.</p></div>
+<div class="osp-prompt" data-reveal><div class="osp-ph"><span>THE PROMPT</span><button type="button" id="osp-copyprompt">Copy the prompt</button></div><pre id="os-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-29.6</span><h2>Where it breaks</h2></div>
+<div class="osp-cols" data-reveal>
+<p><b>Email is only one channel.</b> In-app guides, a checklist and a sales call often do more than email. This tool plans the email track only, so I line it up with the in-app plan by hand.</p>
+<p><b>The copy is a first draft.</b> The tool writes plain starter copy from templates. It does not know the product's voice or what a new user worries about, so it needs a real edit.</p>
+<p><b>One path for everyone.</b> Different roles often need different first steps. An admin and a team member should get separate sequences, and this version builds one.</p>
+</div>
+
+<script>
+var OS = (function () {
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+  function lc(s) { s = clean(s).replace(/[.!]+$/, ""); return s.charAt(0).toLowerCase() + s.slice(1); }
+  function parseSteps(txt) {
+    return String(txt || "").split(/\n/).map(clean).filter(Boolean).map(function (line) {
+      var m = line.match(/^day\s*(\d+)\s*[:,.\-]?\s*(.+)$/i);
+      return m ? { day: parseInt(m[1], 10), text: clean(m[2]).replace(/[.]+$/, ""), hasDay: true } : { day: null, text: line.replace(/[.]+$/, ""), hasDay: false };
+    });
+  }
+  function build(inp) {
+    var steps = parseSteps(inp.steps), flags = [], emails = [];
+    var product = clean(inp.product).replace(/\s*\(.*\)\s*$/, "") || "the product";
+    var who = clean(inp.who), warm = inp.voice !== "direct", trial = parseInt(inp.trial, 10) || 0;
+    var aha = Math.min(Math.max(0, parseInt(inp.aha, 10) || 0), Math.max(0, steps.length - 1));
+    if (!steps.length) return { emails: [], flags: [{ sev: "high", text: "Add the activation steps, one per line, each starting with its day, such as Day 0: Create your account." }], aha: -1, span: 0 };
+    var prev = 0;
+    steps.forEach(function (s, i) {
+      if (!s.hasDay) { flags.push({ sev: "med", text: "Step " + (i + 1) + " has no day. It is placed one day after the step before it." }); s.day = i === 0 ? 0 : prev + 1; }
+      if (s.day < prev) flags.push({ sev: "high", text: "Step " + (i + 1) + " comes before step " + i + " in time. Put the steps in the order a user does them." });
+      prev = Math.max(prev, s.day);
+      if (/\b(and|then|plus)\b/i.test(s.text)) flags.push({ sev: "med", text: "Step " + (i + 1) + " may ask for two actions: " + s.text + ". Split it so the email keeps one goal." });
+      if (s.text.split(" ").length > 12) flags.push({ sev: "med", text: "Step " + (i + 1) + " is long. A step a user can do in one sitting fits in a short line." });
+    });
+    var used = {};
+    function slot(d) { while (used[d]) d++; used[d] = true; return d; }
+    steps.forEach(function (s, i) {
+      var day = slot(s.day), first = i === 0, isAha = i === aha;
+      var subj = first ? (warm ? "Welcome to " + product + ". Start here" : "Your first step in " + product)
+        : isAha ? (warm ? "You are one step from the good part" : "Next: " + lc(s.text))
+        : (warm ? "Next up: " + lc(s.text) : "Step " + (i + 1) + ": " + lc(s.text));
+      var body = first
+        ? (who ? "You signed up because you are one of the " + lc(who) + ". " : "") + "The quickest way to see " + product + " work is to " + lc(s.text) + ". Everything else can wait until tomorrow."
+        : isAha ? product + " starts paying off at this step. Once you " + lc(s.text) + ", you will see why you signed up."
+        : "You are making progress. The next step is to " + lc(s.text) + ". It sets up what comes next.";
+      emails.push({ day: day, type: first ? "Welcome" : isAha ? "Value moment" : "Step " + (i + 1), goal: s.text, subject: subj, body: body, cta: s.text.split(" ").slice(0, 4).join(" "), when: first ? "Right after sign-up" : "Only if step " + (i + 1) + " is not done yet", aha: isAha, moved: day !== s.day, stepDay: s.day });
+    });
+    var ahaDay = emails[aha].day;
+    var next = steps[aha + 1];
+    emails.push({ day: slot(ahaDay + 2), type: "Stalled", goal: "Get stuck users to " + lc(steps[aha].text), subject: warm ? "Stuck? Reply and a person will help" : "Need help with " + lc(steps[aha].text) + "?", body: "If something is in the way of this step, reply to this email. A person on our team will help you " + lc(steps[aha].text) + ".", cta: "Get help", when: "Only if the value moment is not reached yet", aha: false });
+    if (next == null) emails.push({ day: slot(ahaDay + 3), type: "Next habit", goal: "Make " + product + " part of the week", subject: warm ? "Nice work. Here is what people do next" : "What to do after your first win", body: "You reached the step where " + product + " pays off. Here is one habit that keeps it paying off each week.", cta: "Set it up", when: "Only if the value moment is reached", aha: false });
+    if (trial > 0) {
+      var td = Math.max(0, trial - 2);
+      emails.push({ day: slot(td), type: "Trial ending", goal: "Choose a plan before the trial ends", subject: warm ? "Two days left in your trial" : "Your trial ends in two days", body: "Your trial ends soon. Pick the plan that fits, and everything you set up stays where it is.", cta: "Choose a plan", when: "Only if no plan is chosen yet", aha: false, trial: true });
+      if (ahaDay > trial) flags.push({ sev: "high", text: "The value moment is planned for day " + ahaDay + ", after the " + trial + "-day trial ends. Most users will decide before they see it. Move the step earlier or lengthen the trial." });
+      else if (ahaDay > trial - 3) flags.push({ sev: "med", text: "The value moment lands in the last days of the trial. Users have little time to feel it before they decide." });
+    }
+    emails.sort(function (a, b) { return a.day - b.day; });
+    emails.forEach(function (e) { if (e.moved) flags.push({ sev: "med", text: "Two steps fall on day " + e.stepDay + ". The email for " + lc(e.goal) + " moved to day " + e.day + " so each day has one email." }); });
+    for (var i = 1; i < emails.length; i++) if (emails[i].day - emails[i - 1].day > 5) flags.push({ sev: "med", text: "No email between day " + emails[i - 1].day + " and day " + emails[i].day + ". New users forget a product after a few quiet days." });
+    if (emails.length > 8) flags.push({ sev: "med", text: emails.length + " emails is a lot for a new user. Merge steps or move some to in-app messages." });
+    if (!who) flags.push({ sev: "med", text: "Say who signs up and the problem they came to fix. The welcome email uses it." });
+    var span = emails.length ? emails[emails.length - 1].day : 0;
+    return { emails: emails, flags: flags, aha: aha, ahaDay: ahaDay, span: span, product: product };
+  }
+  function toText(inp, r) {
+    var o = ["ONBOARDING EMAIL SEQUENCE: " + (r.product || "Untitled product").toUpperCase()];
+    o.push((clean(inp.who) ? "For: " + clean(inp.who) + ". " : "") + r.emails.length + " emails over " + r.span + " days. Send days count from sign-up (day 0).");
+    r.emails.forEach(function (e, i) {
+      o.push(""); o.push((i + 1) + ". DAY " + e.day + " | " + e.type.toUpperCase());
+      o.push("   Goal: " + e.goal); o.push("   Subject: " + e.subject); o.push("   Body: " + e.body); o.push("   Button: " + e.cta); o.push("   Send: " + e.when);
+    });
+    o.push(""); o.push("CHECK BEFORE IT SHIPS");
+    if (!r.flags.length) o.push("  Nothing flagged.");
+    r.flags.forEach(function (f) { o.push("  [" + (f.sev === "high" ? "Fix" : "Check") + "] " + f.text); });
+    return o.join("\n");
+  }
+  var PROMPT = [
+    "You are helping a product marketing manager write an onboarding email sequence.",
+    "Below is the plan: each email's send day, goal, starter subject, starter body, button and send condition. Use only the product facts in the plan. Do not add features, numbers, customer names or claims.",
+    "",
+    "For each email:",
+    "1. Write the body in under 90 words. Keep one goal and one button.",
+    "2. Give two subject lines to test, each under 45 characters.",
+    "3. Write one line of preview text.",
+    "",
+    "Then list any email where the goal is unclear or the step needs a screenshot or a short video.",
+    "Write in plain words. No hype. Mark anything that needs a fact from the product team.",
+    "",
+    "PLAN:"
+  ].join("\n");
+  return { build: build, toText: toText, parseSteps: parseSteps, PROMPT: PROMPT };
+})();
+if (typeof module !== "undefined") module.exports = OS;
+
+(function () {
+  var root = document.getElementById("os");
+  if (!root) return;
+  var EXAMPLE = {
+    product: "Marlowick (a made-up company)",
+    who: "Freelance designers who chase late payments by email",
+    steps: ["Day 0: Add your business details and logo", "Day 1: Create your first invoice from a template", "Day 2: Connect a payment method so clients can pay online", "Day 4: Send your first invoice to a real client", "Day 7: Get paid through Marlowick"].join("\n"),
+    aha: 4, trial: 14, voice: "warm"
+  };
+  var $ = function (s) { return root.querySelector(s); };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var lastSig = "";
+  function copyText(txt, btn) {
+    var o = btn.getAttribute("data-label") || btn.textContent; btn.setAttribute("data-label", o);
+    var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fallback = function () {
+      var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fallback); else fallback();
+  }
+  function fillAha(sel) {
+    var steps = OS.parseSteps($("#os-steps").value), cur = sel == null ? parseInt($("#os-aha").value, 10) : sel;
+    if (isNaN(cur)) cur = steps.length - 1;
+    cur = Math.min(Math.max(0, cur), Math.max(0, steps.length - 1));
+    $("#os-aha").innerHTML = steps.map(function (s, i) { return '<option value="' + i + '"' + (i === cur ? " selected" : "") + ">Step " + (i + 1) + ": " + esc(s.text) + "</option>"; }).join("");
+  }
+  function load(d) {
+    $("#os-co").value = d.product; $("#os-who").value = d.who; $("#os-steps").value = d.steps; $("#os-trial").value = d.trial;
+    root.querySelectorAll('[name="voice"]').forEach(function (r) { r.checked = r.value === d.voice; });
+    fillAha(d.aha);
+  }
+  function read() {
+    var v = root.querySelector('[name="voice"]:checked');
+    return { product: $("#os-co").value, who: $("#os-who").value, steps: $("#os-steps").value, aha: $("#os-aha").value, trial: $("#os-trial").value, voice: v ? v.value : "warm" };
+  }
+  function render() {
+    var inp = read(), r = OS.build(inp);
+    $("#os-title").textContent = r.product || "Untitled product";
+    $("#os-sub").textContent = (parseInt(inp.trial, 10) > 0 ? inp.trial + "-day trial" : "No trial") + ", " + (inp.voice === "direct" ? "direct" : "warm") + " voice";
+    var high = r.flags.filter(function (f) { return f.sev === "high"; }).length, b = $("#os-badge");
+    b.textContent = r.emails.length + " emails over " + r.span + " days";
+    b.className = "k-badge" + (high ? " k-hi" : r.flags.length ? " k-md" : " k-ok");
+    var days = Math.max(r.span, parseInt(inp.trial, 10) || 0) + 1, on = {};
+    r.emails.forEach(function (e) { on[e.day] = e.aha ? "os-a" : "os-on"; });
+    var strip = $("#os-strip"); strip.style.setProperty("--days", days);
+    var cells = ""; for (var d = 0; d < days; d++) cells += '<i class="' + (on[d] || "") + '"></i>'; strip.innerHTML = cells;
+    $("#os-scale").innerHTML = "<span>Day 0</span><span>Day " + (days - 1) + "</span>";
+    $("#os-stripcap").textContent = "Blue: a send day. Dark: the value moment" + (parseInt(inp.trial, 10) > 0 ? ". The strip runs to the end of the trial." : ".");
+    var sig = r.emails.map(function (e) { return e.day + e.type; }).join("|"), flash = lastSig && sig !== lastSig && !reduce; lastSig = sig;
+    $("#os-list").innerHTML = r.emails.map(function (e) {
+      return '<li class="' + (e.aha ? "os-aha" : e.trial ? "os-trial" : "") + '"><div class="k-card' + (e.aha ? " k-l-md" : "") + (flash ? " k-flash" : "") + '"><span class="os-day">Day ' + e.day + " · " + esc(e.type) + '</span><p class="os-subj">' + esc(e.subject) + '</p><p class="os-goal"><b>GOAL</b>' + esc(e.goal) + '</p><p class="os-body">' + esc(e.body) + '</p><div class="os-meta"><span class="k-chip k-md">Button: ' + esc(e.cta) + '</span><span class="k-chip">' + esc(e.when) + "</span></div></div></li>";
+    }).join("");
+    $("#os-flags").innerHTML = r.flags.length ? r.flags.map(function (f) { return '<li class="k-f-' + (f.sev === "high" ? "hi" : "md") + '"><span>' + (f.sev === "high" ? "Fix" : "Check") + "</span>" + esc(f.text) + "</li>"; }).join("") : '<li class="k-f-ok"><span>Clear</span>One goal per email, no long silences, and the value moment lands inside the trial.</li>';
+    root._r = { inp: inp, r: r };
+  }
+  load(EXAMPLE); render();
+  root.addEventListener("input", function (e) { if (e.target.id === "os-steps") fillAha(); render(); });
+  root.addEventListener("change", render);
+  $("#os-copy").addEventListener("click", function () { copyText(OS.toText(root._r.inp, root._r.r), this); });
+  $("#os-copyai").addEventListener("click", function () { copyText(OS.PROMPT + "\n\n" + OS.toText(root._r.inp, root._r.r), this); });
+  $("#os-reset").addEventListener("click", function () { lastSig = ""; load(EXAMPLE); render(); });
+  var pr = document.getElementById("os-prompt"); if (pr) pr.textContent = OS.PROMPT + "\n\n[the plan goes here]";
+  var pb = document.getElementById("osp-copyprompt"); if (pb) pb.addEventListener("click", function () { copyText(OS.PROMPT, this); });
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-churn-signals.html"><span>TL-28 previous</span>Churn signals</a><a href="tool-attribution-split.html" style="text-align:right"><span>TL-30 next</span>Attribution split</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>

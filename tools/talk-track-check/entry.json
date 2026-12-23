@@ -1,0 +1,10 @@
+{
+ "code": "TL-22",
+ "title": "Talk track check",
+ "slug": "tool-talk-track-check",
+ "file": "tools/talk-track-check/page.html",
+ "section": "tools",
+ "group": "C",
+ "card": "Checks a demo talk track or deck outline for the buyer problem first, one proof per claim, a clear ask and time per section.",
+ "result": "2 of 9 checks passed, 2 claims with no proof, 3 minutes over"
+}

@@ -1,0 +1,10 @@
+{
+ "code": "TL-26",
+ "title": "Discount guardrails",
+ "slug": "tool-discount-guardrails",
+ "file": "tools/discount-guardrails/page.html",
+ "section": "tools",
+ "group": "E",
+ "card": "Sets discount bands by deal size and approver, shows the lowest price and margin each approver can give, and flags deals outside policy.",
+ "result": "4 of 6 deals flagged outside policy"
+}

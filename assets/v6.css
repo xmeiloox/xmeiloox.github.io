@@ -1,0 +1,85 @@
+/* v6 components on top of theme.css, site.css and v5.css. */
+.hero6 .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero6 .who h1{font-size:clamp(44px,6.6vw,88px)}
+.hero6 .role{font:500 clamp(19px,2vw,24px)/1.35 var(--cond);margin:18px 0 14px;max-width:40ch}
+.hero6 .lede{max-width:56ch;color:var(--mute)}
+.hero6 .kicker{font:500 12.5px var(--mono);color:var(--sig);letter-spacing:.04em;margin:0 0 14px}
+.flowbox{border:1px solid var(--ink);background:color-mix(in srgb,var(--bg) 88%,transparent);padding:16px 16px 14px}
+.flowbox .fh{display:flex;justify-content:space-between;gap:12px;font:500 12px var(--mono);color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:12px}
+.flowbox .fh b{color:var(--sig);font-weight:500}
+.hero6 .flow{grid-template-columns:minmax(0,1fr)}
+.hero6 .flow .st{margin:0 0 14px;padding:10px 12px 10px 52px}
+.hero6 .flow .st::before{position:absolute;left:12px;top:12px;margin:0}
+.hero6 .flow .st:not(:last-child)::after{top:auto;bottom:-15px;right:auto;left:26px;width:2px;height:14px;background:linear-gradient(180deg,var(--sig) 0 50%,var(--line) 50% 100%);background-size:100% 200%;background-position:0 100%}
+.hero6 .flow .st.done::after{background-position:0 0}
+.hero6 .flow .st:last-child{margin-bottom:0}
+@media(max-width:900px){.hero6 .in{grid-template-columns:minmax(0,1fr)}}
+
+/* Contents table in two columns on wide screens */
+.idx2{columns:2 460px;column-gap:40px}
+.idx2 a.row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15px}
+.idx2 a.row span{font:500 13px var(--mono);color:var(--sig)}
+.idx2 a.row:hover b{color:var(--sig)}
+.idx2 a.row em{font-style:normal;color:var(--mute)}
+.idx2 h4{font:600 13px var(--mono);color:var(--mute);margin:14px 0 4px;break-after:avoid}
+
+/* Placeholder while a builder is still writing a section */
+.pending{border:1.5px dashed var(--line);background:var(--hatch);padding:22px;color:var(--mute);font:500 14px var(--mono)}
+.pending b{color:var(--sig);font-weight:500}
+
+/* Find your role */
+.roles6{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));border-top:1px solid var(--ink);border-left:1px solid var(--line)}
+.roles6 a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none}
+.roles6 a b{display:block;font:600 17px/1.2 var(--cond)}
+.roles6 a span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.roles6 a:hover b{color:var(--sig)}
+
+/* Experience */
+.exp{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));border-top:1px solid var(--ink)}
+.exp>div{padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
+.exp b{display:block;font:600 19px/1.2 var(--cond)}
+.exp span{display:block;font-size:14.5px;color:var(--mute);margin-top:3px}
+
+/* Inner page title block */
+.tb6{border-bottom:2px solid var(--ink)}
+.tb6 .crumb{font:500 12.5px var(--mono);color:var(--mute);margin:0 0 14px}
+.tb6 .crumb a{color:var(--sig);text-decoration:none}
+.tb6 h1{font-size:clamp(34px,5vw,62px);font-weight:700;margin:6px 0 0;max-width:22ch}
+.tb6 .sub{font:500 clamp(17px,1.8vw,21px)/1.4 var(--cond);margin:14px 0 0;max-width:60ch;color:var(--mute)}
+.tbgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);gap:clamp(20px,4vw,56px);align-items:end}
+@media(max-width:760px){.tbgrid{grid-template-columns:minmax(0,1fr)}}
+.pager{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:16px;margin-top:40px}
+.pager a{text-decoration:none;font:600 17px var(--cond)}
+.pager a span{display:block;font:500 12px var(--mono);color:var(--sig)}
+/* Flagship tools at the top of the tool library */
+.flag6{margin:0 0 30px}
+.flag6g{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.flag6g a{display:block;border:1.5px solid var(--ink);border-top:6px solid var(--sig);padding:16px 18px;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.flag6g a:hover{transform:translateY(-4px);box-shadow:0 12px 26px -14px color-mix(in srgb,var(--ink) 60%,transparent)}
+.flag6g .code{display:block;color:var(--sig);margin-bottom:6px}
+.flag6g b{display:block;font:700 22px/1.15 var(--cond)}
+.flag6g span:last-child{display:block;font-size:14.5px;color:var(--mute);margin-top:6px}
+@media (prefers-reduced-motion:reduce){.flag6g a:hover{transform:none}}
+/* Tables stack into labeled rows on phones */
+@media(max-width:600px){
+  table.idx thead{display:none}
+  table.idx tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}
+  table.idx td{display:block;border:0;padding:2px 0;width:auto!important;white-space:normal!important}
+  table.idx td[data-l]::before{content:attr(data-l);display:block;font:500 11.5px var(--mono);color:var(--mute)}
+}
+.allsheets{margin-top:16px;border-top:1px solid var(--ink);padding-top:10px}
+.allsheets summary{cursor:pointer;font:600 16px var(--cond);color:var(--sig);min-height:44px;display:flex;align-items:center}
+@media(max-width:600px){.summary{grid-template-columns:minmax(0,1fr);gap:2px 0}.summary dd{margin-bottom:12px}}
+
+/* Hiring-for strip: straight from the first screen to the proof for one role */
+.rolejump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:22px 0 0;scroll-margin-top:120px}
+.rolejump .code{color:var(--sig)}
+.rolejump b{font:600 16px var(--cond);margin-right:6px}
+.rolejump a{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid var(--line);font:500 14.5px var(--cond);text-decoration:none;color:var(--ink);transition:border-color .2s,background-color .2s,color .2s}
+.rolejump a:hover{border-color:var(--sig);background:var(--sig-soft)}
+.rolejump a.all{border-color:var(--ink);font-weight:600}
+@media(max-width:620px){.rolejump a{min-height:40px}}
+.flowcap a{font:500 12.5px var(--mono);color:var(--sig);white-space:nowrap}
+/* A role opened from the strip is marked so the eye lands on it */
+.roles>div:target{outline:2px solid var(--sig);outline-offset:-2px;background:var(--sig-soft)}
+.roles>div{scroll-margin-top:70px}

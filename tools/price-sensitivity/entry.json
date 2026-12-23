@@ -1,0 +1,10 @@
+{
+ "code": "TL-25",
+ "title": "Price sensitivity",
+ "slug": "tool-price-sensitivity",
+ "file": "tools/price-sensitivity/page.html",
+ "section": "tools",
+ "group": "E",
+ "card": "Reads a Van Westendorp price survey: four price questions in, the acceptable range and optimal price out, with the curves drawn.",
+ "result": "Acceptable price range and optimal price found from 84 clean answers"
+}

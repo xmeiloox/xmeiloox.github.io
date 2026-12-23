@@ -1,0 +1,47 @@
+/* AI and tool library parts. Colors and fonts come from theme.css; motion state classes come from motion.js
+   (it adds .is-on to a [data-reveal] block, .lit to each [data-step] in turn, .hold on the approval step). */
+.aiflow{list-style:none;margin:14px 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px 0;align-items:center;counter-reset:f}
+.aiflow li{position:relative;margin:0;padding:5px 9px;font:500 12.5px/1.25 var(--mono);color:var(--mute);border:1px solid var(--line);background:var(--bg);transition:background .35s,color .35s,border-color .35s}
+.aiflow li+li{margin-left:18px}
+.aiflow li+li::before{content:"";position:absolute;left:-18px;top:50%;width:18px;height:1px;background:var(--line);transition:background .35s}
+.aiflow li[data-step="approve"]{border:1.5px dashed var(--ink);color:var(--ink);font-weight:600}
+.aiflow li.lit{background:var(--sig);color:var(--on-sig);border-color:var(--sig)}
+.aiflow li.lit::before{background:var(--sig)}
+.aiflow li[data-step="approve"].lit,.aiflow li[data-step="approve"].hold{background:var(--sig-soft);color:var(--ink);border-style:solid;border-color:var(--sig)}
+.aiflow li[data-step="approve"].hold::after{content:"waits for a yes";position:absolute;left:0;top:100%;margin-top:3px;font:500 11px var(--mono);color:var(--sig);white-space:nowrap}
+.flowkey{font:500 12px var(--mono);color:var(--mute);margin:0 0 18px}
+.flowkey i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin:0 5px 0 12px;border:1px solid var(--line)}
+.flowkey i.k1{background:var(--sig);border-color:var(--sig)}
+.flowkey i.k2{border:1.5px dashed var(--ink)}
+.card .built{font:500 12.5px var(--mono);color:var(--mute);margin:0 0 8px}
+.card .go{display:inline-block;margin-top:10px;font:600 15px var(--cond)}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-3px)}
+.aistrip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);margin:0 0 26px}
+.aistrip div{padding:14px 14px 14px 0;border-bottom:1px solid var(--line)}
+.aistrip div+div{padding-left:14px;border-left:1px solid var(--line)}
+.aistrip b{display:block;font:700 clamp(28px,3vw,40px)/1 var(--cond)}
+.aistrip span{display:block;font-size:14px;color:var(--mute);margin-top:6px;line-height:1.35}
+@media(max-width:800px){.aistrip{grid-template-columns:repeat(2,minmax(0,1fr))}.aistrip div+div{border-left:0;padding-left:0}.aistrip div:nth-child(even){border-left:1px solid var(--line);padding-left:14px}}
+.lead3{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px 28px;margin:0 0 28px}
+.lead3 p{margin:0;font-size:16px;border-left:3px solid var(--sig);padding-left:12px}
+.lead3 b{font-family:var(--cond)}
+.tlgroup{margin:26px 0 8px;font:600 16px var(--cond);color:var(--sig);display:flex;gap:10px;align-items:baseline}
+.tlgroup .code{color:var(--mute)}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));border-top:1px solid var(--ink);border-left:1px solid var(--line)}
+.tl a{display:block;padding:16px 16px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s,transform .25s}
+.tl a:hover{background:var(--plate);transform:translateY(-2px)}
+.tl a:hover h3{color:var(--sig)}
+.tl .code{display:block;color:var(--sig);margin-bottom:4px}
+.tl h3{font-size:19px;margin:0 0 6px}
+.tl p{font-size:14.5px;margin:0 0 6px;color:var(--ink)}
+.tl small{display:block;font-size:13.5px;color:var(--mute);line-height:1.4}
+.tryit{border:1px solid var(--ink);margin:16px 0 8px;background:var(--bg)}
+.tryit .cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);font:500 12.5px var(--mono);color:var(--mute);background:var(--plate)}
+.tryit iframe{display:block;width:100%;height:760px;border:0;background:#fff}
+@media(max-width:700px){.tryit iframe{height:640px}}
+.diag{width:100%;height:auto;display:block;margin:10px 0}
+.diag text{font:500 12px var(--mono);fill:var(--ink)}
+.diag .sig{stroke:var(--sig)}
+.diag path,.diag line{fill:none;stroke:var(--ink);stroke-width:1.4}
+@media (prefers-reduced-motion:reduce){.card,.tl a{transition:none}.card:hover,.tl a:hover{transform:none}}

@@ -1,0 +1,10 @@
+{
+ "code": "TL-28",
+ "title": "Churn signals",
+ "slug": "tool-churn-signals",
+ "file": "tools/churn-signals/page.html",
+ "section": "tools",
+ "group": "F",
+ "card": "Scores made-up accounts on the churn signals I set and routes each one at risk to a save play with an owner.",
+ "result": "2 high risk, 4 to watch across 7 accounts"
+}

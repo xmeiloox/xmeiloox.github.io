@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talk track check | Mei Loo</title>
+<meta name="description" content="Checks a demo talk track or deck outline for the buyer problem first, one proof per claim, a clear ask and time per section.">
+<meta name="claude:search" content="Checks a demo talk track or deck outline for the buyer problem first, one proof per claim, a clear ask and time per section.">
+<link rel="icon" href="../assets/img/mei.jpg">
+<script src="../assets/theme.js"></script>
+<script src="../assets/motion.js"></script>
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/v5.css">
+<link rel="stylesheet" href="../assets/v6.css">
+<link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/part-ai-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="in"><a class="nm" href="../index.html">Mei Loo</a></div></header>
+<nav class="toc" aria-label="Sheets"><div class="scroll"><a href="../index.html#contents"><span>IX-1</span>Contents</a><a href="../index.html#ai"><span>AI-1</span>AI</a><a href="../index.html#tools" aria-current="page"><span>TL-1</span>Tools</a><a href="../index.html#roles"><span>FR-1</span>Initiatives I&#x27;ve led</a><a href="../index.html#cases"><span>CS-1</span>Case studies</a><a href="../index.html#samples"><span>WS-1</span>Work samples</a><a href="../index.html#guides"><span>FG-1</span>Field guides</a><a href="../index.html#skills"><span>SK-1</span>Skills</a><a href="../index.html#experience"><span>XP-1</span>Experience</a><a href="../index.html#proof"><span>PR-1</span>Proof</a></div></nav>
+<main id="main">
+<section class="band"><div class="in"><style>
+#tt{--t-sig:var(--sig,#2446b5);--t-soft:var(--sig-soft,#dfe5f6);--t-ink:var(--ink,#14181a);--t-mute:var(--mute,#566065);--t-line:var(--line,#b4bbbd);--t-plate:var(--plate,#eef1f4);--t-bg:var(--bg,#ffffff);--t-mono:var(--mono,"IBM Plex Mono",monospace);--t-cond:var(--cond,"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif);--t-bad:#b3261e;--t-ok:#1f6b4a;
+  display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);margin:18px 0 10px}
+#tt *{box-sizing:border-box}
+#tt .tt-cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--t-line);background:var(--t-plate);font:500 12.5px var(--t-mono);color:var(--t-mute)}
+#tt .tt-cap b{color:var(--t-sig);font-weight:500}
+#tt .tt-in{padding:16px;border-right:1px solid var(--t-line);background:var(--t-plate);min-width:0}
+#tt .tt-lab{display:block;font:600 14px var(--t-cond);margin:0 0 5px}
+#tt .tt-hint{display:block;font-weight:400;font-size:12.5px;line-height:1.35;color:var(--t-mute);margin-top:1px}
+#tt input,#tt select,#tt textarea{width:100%;font-size:14px;line-height:1.4;font-family:inherit;padding:7px 9px;border:1px solid var(--t-line);background:var(--t-bg);color:var(--t-ink)}
+#tt textarea{min-height:58px;resize:vertical}
+#tt input:focus,#tt select:focus,#tt textarea:focus{outline:2px solid var(--t-sig);outline-offset:-1px;border-color:var(--t-sig)}
+#tt .tt-top{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:10px;margin-bottom:12px}
+#tt .tt-secs{list-style:none;margin:0;padding:0;counter-reset:ts}
+#tt .tt-sec{border:1px solid var(--t-line);border-left:4px solid var(--t-line);background:var(--t-bg);padding:10px;margin:0 0 10px;counter-increment:ts;transition:border-color .25s}
+#tt .tt-sec[data-kind=problem]{border-left-color:var(--t-sig)}
+#tt .tt-sec[data-kind=claim]{border-left-color:var(--t-ink)}
+#tt .tt-sec[data-kind=ask]{border-left-color:var(--t-ok)}
+#tt .tt-row{display:grid;grid-template-columns:30px minmax(0,1fr) 72px;gap:8px;align-items:end;margin-bottom:8px}
+#tt .tt-row::before{content:counter(ts,decimal-leading-zero);font:500 12px var(--t-mono);color:var(--t-sig);padding-bottom:9px}
+#tt .tt-row2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;margin-bottom:8px}
+#tt .tt-sl{font:500 11.5px var(--t-mono);color:var(--t-mute);display:block;margin-bottom:3px}
+#tt .tt-mv{display:flex;gap:4px}
+#tt .tt-mv button{min-height:36px;min-width:36px;padding:4px 8px;font:500 13px var(--t-mono)}
+#tt .tt-proof{margin-top:8px}
+#tt .tt-sec:not([data-kind=claim]):not([data-kind=demo]) .tt-proof{display:none}
+#tt .tt-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#tt button{font:600 14px var(--t-cond);padding:8px 14px;min-height:40px;border:1px solid var(--t-ink);background:var(--t-bg);color:var(--t-ink);cursor:pointer;transition:transform .2s}
+#tt button.tt-pri{background:var(--t-sig);border-color:var(--t-sig);color:#fff}
+#tt button:hover{transform:translateY(-2px)}
+#tt .tt-out{padding:18px 20px 22px;min-width:0}
+#tt .tt-tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;border-bottom:2px solid var(--t-ink);padding-bottom:10px;margin-bottom:14px}
+#tt .tt-tb small{display:block;font:500 12px var(--t-mono);color:var(--t-sig);letter-spacing:.04em;margin-bottom:4px}
+#tt .tt-tb h3{margin:0;font:600 22px/1.15 var(--t-cond)}
+#tt .tt-score{align-self:start;text-align:right;font:500 12.5px var(--t-mono);color:var(--t-mute)}
+#tt .tt-score b{display:block;font:600 34px/1 var(--t-cond);color:var(--t-ink)}
+#tt .tt-score.tt-lo b{color:var(--t-bad)}
+#tt .tt-score.tt-hi b{color:var(--t-ok)}
+#tt .tt-res{grid-column:1/-1;margin:2px 0 0;font-size:14px}
+#tt h4{margin:16px 0 8px;font:600 13px var(--t-cond);text-transform:uppercase;letter-spacing:.03em}
+#tt h4 span{font:500 11.5px var(--t-mono);color:var(--t-sig);margin-right:8px;letter-spacing:0}
+#tt .tt-bar{position:relative;display:flex;height:34px;border:1px solid var(--t-ink);background:var(--t-plate);overflow:hidden}
+#tt .tt-seg{height:100%;border-right:1px solid var(--t-bg);display:flex;align-items:center;justify-content:center;font:500 11.5px var(--t-mono);color:#fff;overflow:hidden;white-space:nowrap;transform-origin:left;animation:ttgrow .6s ease both}
+#tt .tt-seg.k-intro{background:var(--t-mute)}
+#tt .tt-seg.k-problem{background:var(--t-sig)}
+#tt .tt-seg.k-claim{background:var(--t-ink)}
+#tt .tt-seg.k-demo{background:color-mix(in srgb,var(--t-sig) 55%,var(--t-ink))}
+#tt .tt-seg.k-ask{background:var(--t-ok)}
+#tt .tt-seg.k-qa{background:color-mix(in srgb,var(--t-sig) 40%,#fff);color:var(--t-ink)}
+#tt .tt-seg.k-over{background:repeating-linear-gradient(135deg,var(--t-bad) 0 6px,#d9534f 6px 12px)}
+#tt .tt-mark{position:absolute;top:-1px;bottom:-1px;width:0;border-left:2px dashed var(--t-bad)}
+@keyframes ttgrow{from{transform:scaleX(0)}to{transform:none}}
+#tt .tt-axis{display:flex;justify-content:space-between;font:500 11.5px var(--t-mono);color:var(--t-mute);margin-top:4px}
+#tt .tt-key{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12.5px;color:var(--t-mute)}
+#tt .tt-key i{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:-1px}
+#tt .tt-checks{list-style:none;margin:0;padding:0}
+#tt .tt-checks li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--t-line);font-size:14px}
+#tt .tt-checks li>span{font:500 11.5px var(--t-mono);padding:2px 0;text-align:center;border:1px solid var(--t-ok);color:var(--t-ok);align-self:start}
+#tt .tt-checks li.tt-fail>span{border-color:var(--t-bad);color:var(--t-bad)}
+#tt .tt-checks b{display:block;font:600 14.5px/1.25 var(--t-cond)}
+#tt .tt-checks p{margin:2px 0 0;color:var(--t-mute);font-size:13.5px}
+#tt .tt-checks li.tt-fail p{color:var(--t-ink)}
+#tt .tt-flash{animation:ttflash 1s ease}
+@keyframes ttflash{0%{background:var(--t-soft)}100%{background:transparent}}
+@media(max-width:880px){#tt{grid-template-columns:minmax(0,1fr)}#tt .tt-in{border-right:0;border-bottom:1px solid var(--t-line)}}
+@media(max-width:420px){#tt .tt-top{grid-template-columns:minmax(0,1fr)}#tt .tt-row{grid-template-columns:26px minmax(0,1fr) 62px}#tt .tt-row2{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){#tt .tt-seg,#tt .tt-flash{animation:none}#tt button:hover{transform:none}}
+.ttp-tb h1{margin:6px 0 10px}
+.ttp-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px 28px;margin:6px 0 26px}
+.ttp-cols p{margin:0;font-size:15.5px;border-left:3px solid var(--sig,#2446b5);padding-left:12px}
+.ttp-cols b{font-family:var(--cond,"IBM Plex Sans Condensed",sans-serif)}
+.ttp-svg{max-width:760px;margin:10px 0 0}
+.ttp-svg text{font:500 12.5px var(--mono,"IBM Plex Mono",monospace);fill:var(--ink,#14181a)}
+.ttp-prompt{border:1px solid var(--ink,#14181a);margin:10px 0 28px}
+.ttp-ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;border-bottom:1px solid var(--line,#b4bbbd);background:var(--plate,#eef1f4);font:500 12.5px var(--mono,"IBM Plex Mono",monospace);color:var(--mute,#566065)}
+.ttp-ph button{font:600 13.5px var(--cond,sans-serif);padding:6px 12px;min-height:36px;border:1px solid var(--ink,#14181a);background:var(--bg,#fff);color:var(--ink,#14181a);cursor:pointer}
+.ttp-prompt pre{margin:0;padding:14px;white-space:pre-wrap;font:13.5px/1.5 var(--sans,"IBM Plex Sans",sans-serif);background:var(--bg,#fff);color:var(--ink,#14181a)}
+</style>
+<div class="sh ttp-tb" data-reveal><span class="code">TL-22</span><h1>Talk track check</h1>
+<p>A demo or a first sales call goes wrong in the same few ways. The rep opens with the company story and makes claims with nothing behind them. Then the demo eats the clock, and the call ends on a vague question with no next step. This tool reads a talk track or a deck outline section by section and checks it before a rep takes it into a call.</p></div>
+
+<div class="flowbox" data-reveal><div class="fh"><span>TL-22 · HOW A TALK TRACK GETS CHECKED</span><b>the flow pauses where I decide</b></div>
+<div class="flow" data-flow>
+<div class="st" data-step><b>Outline comes in</b><small>A rep's demo flow, a deck outline or my own draft</small></div>
+<div class="st" data-step><b>Sections tagged</b><small>Intro, buyer problem, claim, demo, ask, questions</small></div>
+<div class="st" data-step><b>Nine checks run</b><small>Order, proof, the ask, time and plain words</small></div>
+<div class="st human" data-step="approve"><b>I review the fixes</b><small>I decide which flags matter for this buyer</small><span class="wait">waits for my yes</span></div>
+<div class="st" data-step><b>AI tightens wording</b><small>Optional, in Claude, ChatGPT, Gemini or Grok</small></div>
+<div class="st human" data-step="approve"><b>Rep rehearses with me</b><small>The final track goes into enablement</small><span class="wait">waits for my yes</span></div>
+</div>
+<p class="flowcap">The checks find the gaps. The rep and I decide what to say.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-22.1</span><h2>What it does for a PMM</h2></div>
+<div class="ttp-cols" data-reveal>
+<p><b>It checks the order.</b> The buyer's problem has to come before any claim or demo. A short intro is fine. Ten minutes of company history before the first question is not.</p>
+<p><b>It holds every claim to one proof.</b> Each claim needs a number, a customer story or a test result behind it. Proof like customers love it gets flagged as too soft to repeat.</p>
+<p><b>It checks the ask and the clock.</b> The call has to end with a named next step, and the sections have to fit the meeting with time left for the buyer to talk.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-22.2</span><h2>Try it</h2><p>The example is a 30-minute first demo for a made-up accounts payable product. It breaks most of the rules on purpose. Move the buyer problem to the top, add proof to the claims and rewrite the ask, and watch the score climb.</p></div>
+
+<div id="tt" data-reveal>
+<div class="tt-cap"><span>TL-22 · TALK TRACK CHECK</span><b>sample demo, made-up company</b></div>
+<form class="tt-in" onsubmit="return false" aria-label="Talk track inputs">
+<div class="tt-top">
+<div><label class="tt-lab" for="tt-name">Call or deck</label><input id="tt-name"></div>
+<div><label class="tt-lab" for="tt-len">Minutes booked</label><input id="tt-len" type="number" min="5" max="120" step="5"></div>
+</div>
+<div style="margin-bottom:12px"><label class="tt-lab" for="tt-buyer">Who is in the room<span class="tt-hint">Role, company type and what they care about.</span></label><input id="tt-buyer"></div>
+<span class="tt-lab">Sections, in order</span>
+<ol class="tt-secs" id="tt-secs"></ol>
+<div class="tt-btns"><button type="button" id="tt-add">Add a section</button><button type="button" id="tt-reset">Load the example</button><button type="button" id="tt-fix">Show a fixed version</button></div>
+</form>
+<div class="tt-out" aria-live="polite">
+<div class="tt-tb"><div><small>TALK TRACK CHECK</small><h3 id="tt-title"></h3></div><div class="tt-score" id="tt-score"></div><p class="tt-res" id="tt-res"></p></div>
+<h4><span>01</span>Time by section</h4>
+<div class="tt-bar" id="tt-bar"></div>
+<div class="tt-axis" id="tt-axis"></div>
+<div class="tt-key"><span><i style="background:var(--t-mute)"></i>Intro</span><span><i style="background:var(--t-sig)"></i>Buyer problem</span><span><i style="background:var(--t-ink)"></i>Claim</span><span><i style="background:color-mix(in srgb,var(--t-sig) 55%,var(--t-ink))"></i>Demo</span><span><i style="background:var(--t-ok)"></i>Ask</span><span><i style="background:color-mix(in srgb,var(--t-sig) 40%,#fff)"></i>Questions</span></div>
+<h4><span>02</span>Checks</h4>
+<ul class="tt-checks" id="tt-checks"></ul>
+<div class="tt-btns"><button type="button" class="tt-pri" id="tt-copy">Copy the check</button><button type="button" id="tt-copyai">Copy it with the AI prompt</button></div>
+</div>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-22.3</span><h2>The shape of a call that works</h2><p>The tool compares each track with this shape. The buyer talks first and most. Claims show up only after the problem is on the table, and each one carries its proof. The demo answers the problems the buyer named, and the last minutes go to a next step with a time on it.</p></div>
+<div class="fig" data-reveal>
+<svg class="draw diag ttp-svg" data-draw viewBox="0 0 760 170" role="img" aria-label="A 30-minute call drawn as a bar: 2 minutes of intro, 8 of buyer problem, 4 of claims with proof, 9 of demo, 3 for the ask and 4 for questions, ending at the 30-minute line.">
+<text class="fade" x="0" y="18" style="font-weight:600">A 30-minute first demo</text>
+<rect x="0" y="40" width="50" height="40" style="fill:none;stroke:var(--mute,#566065)"/>
+<rect x="50" y="40" width="200" height="40" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:3"/>
+<rect x="250" y="40" width="100" height="40" style="fill:none;stroke:var(--ink,#14181a);stroke-width:2"/>
+<rect x="350" y="40" width="225" height="40" style="fill:none;stroke:var(--sig,#2446b5);stroke-width:2"/>
+<rect x="575" y="40" width="75" height="40" style="fill:none;stroke:#1f6b4a;stroke-width:3"/>
+<rect x="650" y="40" width="100" height="40" style="fill:none;stroke:var(--mute,#566065);stroke-dasharray:4 3"/>
+<line x1="750" y1="28" x2="750" y2="94" style="stroke:#b3261e;stroke-width:2"/>
+<text class="fade" x="6" y="65">2</text>
+<text class="fade" x="60" y="65">Buyer problem, 8</text>
+<text class="fade" x="258" y="65">Claims, 4</text>
+<text class="fade" x="360" y="65">Demo on their problem, 9</text>
+<text class="fade" x="583" y="65">Ask, 3</text>
+<text class="fade" x="658" y="65">Q&amp;A, 4</text>
+<text class="fade" x="0" y="116" style="fill:var(--mute,#566065)">Intro</text>
+<text class="fade" x="690" y="110" style="fill:#b3261e">30 min</text>
+<text class="fade" x="0" y="150" style="fill:var(--mute,#566065)">Buyer talk time: problem plus questions, 12 of 30 minutes.</text>
+</svg>
+<p class="flowcap">One shape of a first demo, drawn to scale. Longer calls stretch the demo and the questions, not the intro.</p></div>
+
+<div class="sh" data-reveal><span class="code">TL-22.4</span><h2>Where I approve</h2></div>
+<div class="ttp-cols" data-reveal>
+<p><b>The flags are a starting point.</b> A late-stage call with a champion who already named the problem can skip discovery. I decide when a failed check is fine for that buyer.</p>
+<p><b>Proof gets checked at the source.</b> The tool knows a claim has proof attached. Only I can check that the number is current, approved and allowed in front of a customer.</p>
+<p><b>The rep rehearses with me.</b> A clean outline still falls apart if the rep reads it. The final track goes into enablement after a run-through.</p>
+</div>
+
+<div class="sh" data-reveal><span class="code">TL-22.5</span><h2>Where AI helps</h2><p>This step is optional. When the checks are done, I copy them with the prompt below into Claude, ChatGPT, Gemini or Grok. The prompt asks for a reordered outline, three discovery questions, plainer wording for each claim and a specific ask. It tells the AI to keep the proof I gave it and invent none. I read every line before a rep sees it.</p></div>
+<div class="ttp-prompt" data-reveal><div class="ttp-ph"><span>THE PROMPT</span><button type="button" id="ttp-copyprompt">Copy the prompt</button></div><pre id="tt-prompt"></pre></div>
+
+<div class="sh" data-reveal><span class="code">TL-22.6</span><h2>Where it breaks</h2></div>
+<div class="ttp-cols" data-reveal>
+<p><b>It trusts the tags.</b> If a rep tags a feature pitch as the buyer problem, the order check passes. I read the problem section to make sure it names the buyer's pain, not the product.</p>
+<p><b>Strong proof can still be wrong.</b> The proof check looks for a number, a named customer or a test. It cannot tell an outdated case study from a current one.</p>
+<p><b>Time on paper is not time in the room.</b> Buyers interrupt, and good calls leave the plan. The time check keeps the plan honest. It does not run the call.</p>
+</div>
+
+<script>
+/* Talk track check: the rules. */
+var TT = (function () {
+  var KINDS = { intro: "Intro", problem: "Buyer problem", claim: "Claim", demo: "Demo", ask: "Ask", qa: "Questions" };
+  var HYPE = ["best-in-class", "world-class", "revolutionary", "game-changing", "game changer", "cutting-edge", "seamless", "seamlessly", "industry-leading", "next-generation", "unparalleled", "robust", "synergy", "disruptive", "magic", "effortless"];
+  var STEPS = /\b(pilot|trial|meeting|call|workshop|review|proposal|intro(duce|duction)?|sign|contract|kickoff|security review|test|book|schedule|send|session|walkthrough)\b/i;
+  var VAGUE = /\b(any questions|questions\?|thoughts|let us know|let me know|follow up later|touch base|circle back)\b/i;
+  var PROOF = /(\d|case study|customer|review|test|benchmark|report|quote|audit|study|survey|pilot result|named)/i;
+  var SOFT = /\b(love|loves|happy|great|amazing|everyone|lots of|many customers|trust us)\b/i;
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+  function mins(s) { var n = parseFloat(s.min); return isFinite(n) && n > 0 ? n : 0; }
+
+  function check(d) {
+    var secs = d.sections || [], len = parseFloat(d.length) || 30, out = [];
+    var total = secs.reduce(function (a, s) { return a + mins(s); }, 0);
+    var firstReal = secs.filter(function (s) { return s.kind !== "intro"; })[0];
+    var firstProblem = -1, firstPitch = -1;
+    secs.forEach(function (s, i) {
+      if (s.kind === "problem" && firstProblem < 0) firstProblem = i;
+      if ((s.kind === "claim" || s.kind === "demo") && firstPitch < 0) firstPitch = i;
+    });
+    var okOrder = firstProblem >= 0 && (firstPitch < 0 || firstProblem < firstPitch) && firstReal && firstReal.kind === "problem";
+    out.push({ key: "order", name: "Buyer problem first", ok: okOrder,
+      fix: firstProblem < 0 ? "No section names the buyer's problem. Add one near the top with two or three discovery questions." :
+        okOrder ? "The call opens on the buyer's problem." :
+        "A " + KINDS[firstReal.kind].toLowerCase() + " comes before the buyer's problem: " + (clean(firstReal.title) || "untitled") + ". Move the problem section, " + (clean(secs[firstProblem].title) || "untitled") + ", to the top so the claims have something to answer." });
+
+    var intro = secs.filter(function (s) { return s.kind === "intro"; }).reduce(function (a, s) { return a + mins(s); }, 0);
+    var introMax = Math.max(2, Math.round(len * 0.1));
+    out.push({ key: "intro", name: "Short intro", ok: intro <= introMax,
+      fix: intro <= introMax ? "The intro takes " + intro + " of " + len + " minutes." : "The intro takes " + intro + " minutes. Keep it to " + introMax + " and move the company story into a leave-behind." });
+
+    var claims = secs.filter(function (s) { return s.kind === "claim"; });
+    var noProof = claims.filter(function (s) { return !clean(s.proof); });
+    out.push({ key: "proof", name: "One proof per claim", ok: claims.length > 0 && noProof.length === 0,
+      fix: !claims.length ? "No claims are tagged. If the track makes a promise, tag it as a claim and attach its proof." :
+        noProof.length ? noProof.length + " of " + claims.length + " claims have no proof: " + noProof.map(function (s) { return clean(s.title) || "untitled"; }).join(", ") + ". Attach a number, a customer story or a test, or cut the claim." :
+        "All " + claims.length + " claims carry proof." });
+
+    var weak = claims.filter(function (s) { var p = clean(s.proof); return p && (!PROOF.test(p) || SOFT.test(p)); });
+    out.push({ key: "strong", name: "Proof a buyer can check", ok: claims.length > 0 && weak.length === 0 && noProof.length < claims.length,
+      fix: weak.length ? "Too soft to repeat: " + weak.map(function (s) { return clean(s.title) + " (" + clean(s.proof) + ")"; }).join("; ") + ". Use a number, a named customer or a test result." :
+        noProof.length === claims.length ? "No proof to judge yet." : "Each proof has a number, a customer or a test behind it." });
+
+    var asks = secs.map(function (s, i) { return { s: s, i: i }; }).filter(function (x) { return x.s.kind === "ask"; });
+    var ask = asks[asks.length - 1], askOk = false, askFix = "";
+    if (!ask) askFix = "No ask. End with a named next step, such as a pilot with their own invoices, and a time for it.";
+    else {
+      var after = secs.slice(ask.i + 1).filter(function (s) { return s.kind !== "qa"; });
+      var t = clean(ask.s.say);
+      if (after.length) askFix = "The ask sits in the middle. Move it to the end, after the demo.";
+      else if (!t || VAGUE.test(t) && !STEPS.test(t)) askFix = "The ask is vague" + (t ? ": " + t.replace(/[.!?\s]+$/, "") : "") + ". Name one next step, who joins and when.";
+      else if (!STEPS.test(t)) askFix = "The ask does not name a next step. Say what happens next, such as a pilot, a review or a second call.";
+      else { askOk = true; askFix = "The call ends on a named next step."; }
+    }
+    out.push({ key: "ask", name: "A clear ask at the end", ok: askOk, fix: askFix });
+
+    var fits = total <= len;
+    out.push({ key: "fit", name: "Fits the time booked", ok: fits,
+      fix: fits ? "Sections add up to " + total + " of " + len + " minutes." : "Sections add up to " + total + " minutes in a " + len + "-minute call. Cut " + (total - len) + "." });
+
+    var buyerTime = secs.filter(function (s) { return s.kind === "problem" || s.kind === "qa"; }).reduce(function (a, s) { return a + mins(s); }, 0);
+    var need = Math.ceil(len * 0.25);
+    out.push({ key: "talk", name: "Room for the buyer to talk", ok: buyerTime >= need,
+      fix: buyerTime >= need ? "Buyer problem and questions take " + buyerTime + " minutes." : "Buyer problem and questions take " + buyerTime + " minutes. Give them at least " + need + ", a quarter of the call." });
+
+    var longest = secs.reduce(function (a, s) { return mins(s) > mins(a || {}) ? s : a; }, null);
+    var capMin = Math.round(len * 0.4);
+    var longOk = !longest || mins(longest) <= capMin;
+    out.push({ key: "long", name: "No section eats the call", ok: longOk,
+      fix: longOk ? "The longest section is " + (longest ? mins(longest) : 0) + " minutes." : clean(longest.title) + " runs " + mins(longest) + " minutes, more than " + capMin + ". Split it into parts, one per problem the buyer named." });
+
+    var found = [];
+    secs.forEach(function (s) {
+      var t = (clean(s.title) + " " + clean(s.say)).toLowerCase();
+      HYPE.forEach(function (w) { if (new RegExp("(^|[^a-z])" + w.replace(/[-\s]/g, "[-\\s]") + "($|[^a-z])").test(t) && found.indexOf(w) < 0) found.push(w); });
+    });
+    out.push({ key: "plain", name: "Plain words", ok: !found.length,
+      fix: found.length ? "Hype a buyer will discount: " + found.join(", ") + ". Say what it does and show the proof instead." : "No hype words found." });
+
+    var passed = out.filter(function (c) { return c.ok; }).length;
+    var np = noProof.length;
+    var result = passed + " of " + out.length + " checks passed" + (np ? ", " + np + (np === 1 ? " claim" : " claims") + " with no proof" : "") + (fits ? "" : ", " + (total - len) + " minutes over");
+    return { checks: out, passed: passed, total: total, len: len, result: result };
+  }
+
+  function toText(d, r) {
+    var o = [];
+    o.push("TALK TRACK CHECK: " + (clean(d.name) || "Untitled call"));
+    o.push("Buyer: " + (clean(d.buyer) || "[missing]") + " | " + r.len + " minutes booked | " + r.result);
+    o.push(""); o.push("SECTIONS");
+    d.sections.forEach(function (s, i) {
+      o.push((i + 1) + ". [" + KINDS[s.kind] + ", " + mins(s) + " min] " + (clean(s.title) || "Untitled"));
+      if (clean(s.say)) o.push("   Say: " + clean(s.say));
+      if (s.kind === "claim" || s.kind === "demo") o.push("   Proof: " + (clean(s.proof) || "[none]"));
+    });
+    o.push(""); o.push("CHECKS");
+    r.checks.forEach(function (c) { o.push("[" + (c.ok ? "Pass" : "Fix") + "] " + c.name + ": " + c.fix); });
+    return o.join("\n");
+  }
+
+  var PROMPT = [
+    "You are helping a product marketing manager tighten a sales talk track.",
+    "Below is the outline and the result of a check. Use only the facts and proof in it. Do not invent numbers, customer names or features.",
+    "",
+    "Return:",
+    "1. The outline reordered so the buyer's problem comes first, with minutes per section that fit the time booked.",
+    "2. Three discovery questions for the buyer named, each tied to a problem the product solves.",
+    "3. Each claim rewritten in plain words, next to the proof given for it. If a claim has no proof, say Cut or Find proof.",
+    "4. A closing ask that names one next step, who joins and when.",
+    "5. Any line a buyer would hear as hype, with a plainer version.",
+    "",
+    "Keep sentences short. No hype.",
+    "",
+    "TALK TRACK:"
+  ].join("\n");
+
+  return { check: check, toText: toText, KINDS: KINDS, PROMPT: PROMPT };
+})();
+if (typeof module !== "undefined") module.exports = TT;
+
+(function () {
+  var root = document.getElementById("tt");
+  if (!root) return;
+  var EXAMPLE = {
+    name: "Plinthwise first demo (a made-up company)",
+    length: 30,
+    buyer: "Controller at a mid-size food distributor who keys supplier invoices by hand and closes the books late",
+    sections: [
+      { title: "Who we are", min: 6, kind: "intro", say: "Plinthwise was founded by finance people. Walk through our offices, our team and our seamless platform.", proof: "" },
+      { title: "Fastest invoice capture there is", min: 4, kind: "claim", say: "Our AI reads any invoice in seconds with best-in-class accuracy.", proof: "" },
+      { title: "Month-end close runs late", min: 4, kind: "problem", say: "Ask how many invoices they key by hand each week and where approvals stall.", proof: "" },
+      { title: "Invoice to approval on one screen", min: 12, kind: "demo", say: "Upload three sample invoices, match them to purchase orders and route an exception to the approver.", proof: "Their own sample invoices" },
+      { title: "Closes the books faster", min: 3, kind: "claim", say: "Teams like theirs close faster with Plinthwise.", proof: "Customers love it" },
+      { title: "Wrap up", min: 4, kind: "ask", say: "Any questions? Let us know your thoughts.", proof: "" }
+    ]
+  };
+  var FIXED = {
+    name: "Plinthwise first demo, fixed (a made-up company)",
+    length: 30,
+    buyer: EXAMPLE.buyer,
+    sections: [
+      { title: "Why we asked for the call", min: 2, kind: "intro", say: "One line on Plinthwise and the goal for today: see if the close can move up three days.", proof: "" },
+      { title: "Month-end close runs late", min: 8, kind: "problem", say: "Ask how many invoices they key by hand each week, where approvals stall and what a late close costs them.", proof: "" },
+      { title: "Invoices read without keying", min: 3, kind: "claim", say: "Plinthwise reads the invoice and fills the fields. Your team checks the exceptions.", proof: "Accuracy test on 500 sample invoices from distributors, with the results sheet" },
+      { title: "Invoice to approval on one screen", min: 9, kind: "demo", say: "Upload three of their invoices, match them to purchase orders and route one exception to the approver they named.", proof: "Their own sample invoices" },
+      { title: "Closes the books sooner", min: 2, kind: "claim", say: "A distributor of the same size moved its close from day 9 to day 5.", proof: "Case study from a made-up distributor, Harlowfield Foods, with their sign-off" },
+      { title: "Pilot on their invoices", min: 3, kind: "ask", say: "Propose a two-week pilot on one supplier's invoices, with their AP lead, starting the week after next.", proof: "" },
+      { title: "Their questions", min: 3, kind: "qa", say: "Leave room for what they want to ask.", proof: "" }
+    ]
+  };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var $ = function (s) { return root.querySelector(s); };
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var data, lastOk = {};
+
+  function secHtml(s, i, n) {
+    var opts = Object.keys(TT.KINDS).map(function (k) { return '<option value="' + k + '"' + (s.kind === k ? " selected" : "") + ">" + TT.KINDS[k] + "</option>"; }).join("");
+    return '<li class="tt-sec" data-kind="' + s.kind + '" data-i="' + i + '">' +
+      '<div class="tt-row"><div><label class="tt-sl" for="tt-t' + i + '">Section title</label><input id="tt-t' + i + '" data-f="title" value="' + esc(s.title) + '"></div>' +
+      '<div><label class="tt-sl" for="tt-m' + i + '">Minutes</label><input id="tt-m' + i + '" data-f="min" type="number" min="0" max="120" value="' + esc(s.min) + '"></div></div>' +
+      '<div class="tt-row2"><div><label class="tt-sl" for="tt-k' + i + '">Type</label><select id="tt-k' + i + '" data-f="kind">' + opts + "</select></div>" +
+      '<div class="tt-mv"><button type="button" data-mv="-1" aria-label="Move section ' + (i + 1) + ' up"' + (i === 0 ? " disabled" : "") + ">Up</button>" +
+      '<button type="button" data-mv="1" aria-label="Move section ' + (i + 1) + ' down"' + (i === n - 1 ? " disabled" : "") + ">Down</button>" +
+      '<button type="button" data-rm aria-label="Remove section ' + (i + 1) + '">Remove</button></div></div>' +
+      '<label class="tt-sl" for="tt-s' + i + '">What the rep says or shows</label><textarea id="tt-s' + i + '" data-f="say">' + esc(s.say) + "</textarea>" +
+      '<div class="tt-proof"><label class="tt-sl" for="tt-p' + i + '">Proof for this section</label><input id="tt-p' + i + '" data-f="proof" value="' + esc(s.proof) + '"></div></li>';
+  }
+  function drawSecs() {
+    $("#tt-secs").innerHTML = data.sections.map(function (s, i) { return secHtml(s, i, data.sections.length); }).join("");
+  }
+  function load(d) {
+    data = JSON.parse(JSON.stringify(d));
+    $("#tt-name").value = data.name; $("#tt-len").value = data.length; $("#tt-buyer").value = data.buyer;
+    lastOk = {}; drawSecs(); render();
+  }
+  function render() {
+    data.name = $("#tt-name").value; data.length = $("#tt-len").value; data.buyer = $("#tt-buyer").value;
+    var r = TT.check(data);
+    $("#tt-title").textContent = data.name || "Untitled call";
+    var sc = $("#tt-score");
+    sc.innerHTML = "<b>" + r.passed + "/" + r.checks.length + "</b>checks passed";
+    sc.className = "tt-score " + (r.passed >= r.checks.length - 1 ? "tt-hi" : r.passed < r.checks.length / 2 ? "tt-lo" : "");
+    $("#tt-res").textContent = r.result + ".";
+    var scale = Math.max(r.total, r.len) || 1, html = "";
+    data.sections.forEach(function (s) {
+      var m = parseFloat(s.min) || 0; if (!m) return;
+      html += '<div class="tt-seg k-' + s.kind + '" style="width:' + (m / scale * 100) + '%" title="' + esc(s.title) + ", " + m + ' min">' + (m / scale > 0.06 ? m : "") + "</div>";
+    });
+    if (r.total > r.len) html += '<div class="tt-mark" style="left:' + (r.len / scale * 100) + '%" aria-hidden="true"></div>';
+    $("#tt-bar").innerHTML = html;
+    $("#tt-bar").setAttribute("aria-label", r.total + " minutes planned in a " + r.len + "-minute call");
+    $("#tt-axis").innerHTML = "<span>0 min</span><span>" + (r.total > r.len ? r.len + " booked, " + r.total + " planned" : r.total + " planned of " + r.len + " booked") + "</span>";
+    $("#tt-checks").innerHTML = r.checks.map(function (c) {
+      var fl = lastOk[c.key] !== undefined && lastOk[c.key] !== c.ok && !reduce;
+      return '<li class="' + (c.ok ? "tt-pass" : "tt-fail") + (fl ? " tt-flash" : "") + '"><span>' + (c.ok ? "Pass" : "Fix") + "</span><div><b>" + esc(c.name) + "</b><p>" + esc(c.fix) + "</p></div></li>";
+    }).join("");
+    r.checks.forEach(function (c) { lastOk[c.key] = c.ok; });
+    root._r = r;
+  }
+  function copyText(txt, btn) {
+    var done = function () { var o = btn.textContent; btn.textContent = "Copied"; setTimeout(function () { btn.textContent = o; }, 1600); };
+    var fb = function () { var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy by hand"; } document.body.removeChild(ta); };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fb); else fb();
+  }
+  root._copy = copyText;
+  $("#tt-secs").addEventListener("input", function (e) {
+    var li = e.target.closest(".tt-sec"), f = e.target.getAttribute("data-f"); if (!li || !f) return;
+    var s = data.sections[+li.getAttribute("data-i")]; s[f] = e.target.value;
+    if (f === "kind") li.setAttribute("data-kind", s.kind);
+    render();
+  });
+  $("#tt-secs").addEventListener("change", function (e) { if (e.target.getAttribute("data-f") === "kind") { var li = e.target.closest(".tt-sec"); data.sections[+li.getAttribute("data-i")].kind = e.target.value; li.setAttribute("data-kind", e.target.value); render(); } });
+  $("#tt-secs").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    var i = +b.closest(".tt-sec").getAttribute("data-i");
+    if (b.hasAttribute("data-rm")) data.sections.splice(i, 1);
+    else { var j = i + (+b.getAttribute("data-mv")); if (j < 0 || j >= data.sections.length) return; var t = data.sections[i]; data.sections[i] = data.sections[j]; data.sections[j] = t; }
+    drawSecs(); render();
+    var target = root.querySelector('.tt-sec[data-i="' + Math.min(i, data.sections.length - 1) + '"] button'); if (target) target.focus();
+  });
+  ["#tt-name", "#tt-len", "#tt-buyer"].forEach(function (s) { $(s).addEventListener("input", render); });
+  $("#tt-add").addEventListener("click", function () { data.sections.push({ title: "", min: 3, kind: "claim", say: "", proof: "" }); drawSecs(); render(); var l = root.querySelectorAll(".tt-sec input"); if (l.length) root.querySelector("#tt-t" + (data.sections.length - 1)).focus(); });
+  $("#tt-reset").addEventListener("click", function () { load(EXAMPLE); });
+  $("#tt-fix").addEventListener("click", function () { load(FIXED); });
+  $("#tt-copy").addEventListener("click", function () { copyText(TT.toText(data, root._r), this); });
+  $("#tt-copyai").addEventListener("click", function () { copyText(TT.PROMPT + "\n\n" + TT.toText(data, root._r), this); });
+  var pr = document.getElementById("tt-prompt"); if (pr) pr.textContent = TT.PROMPT + "\n\n[the talk track and its check go here]";
+  var pb = document.getElementById("ttp-copyprompt"); if (pb) pb.addEventListener("click", function () { copyText(TT.PROMPT, this); });
+  load(EXAMPLE);
+})();
+</script></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="pager"><a href="tool-objection-handler.html"><span>TL-21 previous</span>Objection handler</a><a href="tool-positioning-map.html" style="text-align:right"><span>TL-23 next</span>Positioning map</a></div></div></section>
+</main>
+<footer class="band foot"><div class="in"><p>Mei Loo, product marketing. Results are as my resume and campaign files state them. Diagrams are drawn for this site to show my approach and are not company documents. Tools and interactive examples use made-up companies and data.</p><p><a href="../index.html#contents">Contents</a></p></div></footer>
+
+</body>
+</html>
