@@ -54,7 +54,7 @@ u0005,2,opened_mobile_app
 u0005,2,session
 u0005,4,session
 u0005,5,commented
-u0005,5,connected_slack
+u0005,5,connected_chat
 u0005,5,session
 u0005,6,created_board
 u0005,6,session
@@ -79,7 +79,7 @@ u0007,0,created_board
 u0007,0,session
 u0007,0,signed_up
 u0007,0,viewed_pricing
-u0008,0,connected_slack
+u0008,0,connected_chat
 u0008,0,opened_mobile_app
 u0008,0,session
 u0008,0,signed_up
@@ -109,7 +109,7 @@ u0009,2,commented
 u0009,2,invited_teammate
 u0009,2,session
 u0009,3,session
-u0009,4,connected_slack
+u0009,4,connected_chat
 u0009,4,session
 u0009,5,session
 u0009,6,commented
@@ -146,7 +146,7 @@ u0011,2,session
 u0011,2,used_template
 u0011,3,commented
 u0011,3,session
-u0011,4,connected_slack
+u0011,4,connected_chat
 u0011,4,opened_mobile_app
 u0011,4,session
 u0011,5,commented
@@ -339,7 +339,7 @@ u0028,2,session
 u0028,5,commented
 u0028,5,session
 u0028,9,session
-u0029,0,connected_slack
+u0029,0,connected_chat
 u0029,0,session
 u0029,0,signed_up
 u0029,1,session
@@ -375,7 +375,7 @@ u0031,0,used_template
 u0031,1,session
 u0031,2,commented
 u0031,2,commented
-u0031,2,connected_slack
+u0031,2,connected_chat
 u0031,2,session
 u0031,3,commented
 u0031,3,created_board
@@ -473,7 +473,7 @@ u0038,9,session
 u0038,13,session
 u0039,0,session
 u0039,0,signed_up
-u0039,3,connected_slack
+u0039,3,connected_chat
 u0039,3,session
 u0039,4,session
 u0039,5,session
@@ -598,7 +598,7 @@ u0048,0,signed_up
 u0048,1,commented
 u0048,1,commented
 u0048,1,commented
-u0048,1,connected_slack
+u0048,1,connected_chat
 u0048,1,session
 u0048,2,commented
 u0048,2,commented
@@ -642,7 +642,7 @@ u0051,0,session
 u0051,0,signed_up
 u0051,0,used_template
 u0051,1,commented
-u0051,1,connected_slack
+u0051,1,connected_chat
 u0051,1,session
 u0051,2,session
 u0051,3,commented
@@ -685,7 +685,7 @@ u0054,1,session
 u0054,1,used_template
 u0054,2,commented
 u0054,2,session
-u0054,3,connected_slack
+u0054,3,connected_chat
 u0054,3,opened_mobile_app
 u0054,3,session
 u0054,4,session
@@ -732,7 +732,7 @@ u0056,13,session
 u0056,16,session
 u0056,24,session
 u0057,0,commented
-u0057,0,connected_slack
+u0057,0,connected_chat
 u0057,0,invited_teammate
 u0057,0,session
 u0057,0,signed_up
@@ -851,7 +851,7 @@ u0064,3,commented
 u0064,3,session
 u0064,4,created_board
 u0064,4,session
-u0064,6,connected_slack
+u0064,6,connected_chat
 u0064,6,session
 u0065,0,created_board
 u0065,0,session
@@ -1011,7 +1011,7 @@ u0075,6,session
 u0075,17,session
 u0075,21,session
 u0075,27,session
-u0076,0,connected_slack
+u0076,0,connected_chat
 u0076,0,session
 u0076,0,signed_up
 u0076,6,commented
@@ -1343,7 +1343,7 @@ u0101,0,signed_up
 u0101,2,commented
 u0101,2,session
 u0101,6,commented
-u0101,6,connected_slack
+u0101,6,connected_chat
 u0101,6,session
 u0101,7,session
 u0101,8,session
@@ -1358,7 +1358,7 @@ u0102,0,signed_up
 u0102,0,used_template
 u0102,4,invited_teammate
 u0102,4,session
-u0102,5,connected_slack
+u0102,5,connected_chat
 u0102,5,session
 u0102,19,session
 u0102,25,session
@@ -1380,7 +1380,7 @@ u0104,20,session
 u0104,27,session
 u0105,0,commented
 u0105,0,commented
-u0105,0,connected_slack
+u0105,0,connected_chat
 u0105,0,opened_mobile_app
 u0105,0,session
 u0105,0,signed_up
@@ -1449,7 +1449,7 @@ u0110,0,signed_up
 u0110,1,session
 u0110,3,session
 u0110,8,session
-u0111,0,connected_slack
+u0111,0,connected_chat
 u0111,0,session
 u0111,0,signed_up
 u0111,0,used_template
@@ -1477,7 +1477,7 @@ u0112,1,session
 u0112,3,commented
 u0112,3,commented
 u0112,3,session
-u0112,4,connected_slack
+u0112,4,connected_chat
 u0112,4,session
 u0112,10,session
 u0112,21,session
@@ -1507,7 +1507,7 @@ u0114,7,session
 u0114,17,session
 u0114,21,session
 u0114,29,session
-u0115,0,connected_slack
+u0115,0,connected_chat
 u0115,0,session
 u0115,0,signed_up
 u0115,1,commented
@@ -1718,7 +1718,7 @@ u0130,0,session
 u0130,0,signed_up
 u0130,0,viewed_pricing
 u0130,2,commented
-u0130,2,connected_slack
+u0130,2,connected_chat
 u0130,2,opened_mobile_app
 u0130,2,session
 u0130,2,used_template
@@ -1766,7 +1766,7 @@ u0134,5,commented
 u0134,5,commented
 u0134,5,session
 u0134,6,commented
-u0134,6,connected_slack
+u0134,6,connected_chat
 u0134,6,session
 u0134,7,session
 u0134,8,session
@@ -1777,7 +1777,7 @@ u0134,24,session
 u0134,30,session
 u0135,0,commented
 u0135,0,commented
-u0135,0,connected_slack
+u0135,0,connected_chat
 u0135,0,created_board
 u0135,0,session
 u0135,0,signed_up
@@ -1852,7 +1852,7 @@ u0139,3,commented
 u0139,3,session
 u0139,3,used_template
 u0139,4,commented
-u0139,4,connected_slack
+u0139,4,connected_chat
 u0139,4,session
 u0139,5,session
 u0139,6,session
@@ -2056,7 +2056,7 @@ u0154,0,session
 u0154,0,signed_up
 u0154,1,session
 u0154,2,commented
-u0154,2,connected_slack
+u0154,2,connected_chat
 u0154,2,session
 u0154,3,commented
 u0154,3,commented
@@ -2222,7 +2222,7 @@ u0165,6,session
 u0166,0,commented
 u0166,0,commented
 u0166,0,commented
-u0166,0,connected_slack
+u0166,0,connected_chat
 u0166,0,created_board
 u0166,0,opened_mobile_app
 u0166,0,session
@@ -2238,7 +2238,7 @@ u0167,0,signed_up
 u0167,1,commented
 u0167,1,created_board
 u0167,1,session
-u0167,2,connected_slack
+u0167,2,connected_chat
 u0167,2,session
 u0167,3,session
 u0167,4,session
@@ -2327,7 +2327,7 @@ u0173,0,session
 u0173,0,signed_up
 u0173,1,commented
 u0173,1,commented
-u0173,1,connected_slack
+u0173,1,connected_chat
 u0173,1,invited_teammate
 u0173,1,session
 u0173,5,commented
@@ -2353,7 +2353,7 @@ u0174,33,session
 u0175,0,commented
 u0175,0,session
 u0175,0,signed_up
-u0175,5,connected_slack
+u0175,5,connected_chat
 u0175,5,created_board
 u0175,5,session
 u0175,13,session
@@ -2384,7 +2384,7 @@ u0179,3,session
 u0179,4,commented
 u0179,4,commented
 u0179,4,commented
-u0179,4,connected_slack
+u0179,4,connected_chat
 u0179,4,session
 u0179,5,commented
 u0179,5,session
@@ -2407,7 +2407,7 @@ u0180,17,session
 u0180,18,session
 u0180,23,session
 u0180,30,session
-u0181,0,connected_slack
+u0181,0,connected_chat
 u0181,0,session
 u0181,0,signed_up
 u0181,1,opened_mobile_app
@@ -2495,7 +2495,7 @@ u0186,2,created_board
 u0186,2,session
 u0186,3,commented
 u0186,3,session
-u0186,4,connected_slack
+u0186,4,connected_chat
 u0186,4,session
 u0186,6,invited_teammate
 u0186,6,session
@@ -2539,7 +2539,7 @@ u0190,1,session
 u0190,3,session
 u0190,5,commented
 u0190,5,session
-u0190,6,connected_slack
+u0190,6,connected_chat
 u0190,6,session
 u0190,9,session
 u0190,10,session
@@ -2590,7 +2590,7 @@ u0194,0,session
 u0194,0,signed_up
 u0194,0,used_template
 u0194,1,session
-u0194,6,connected_slack
+u0194,6,connected_chat
 u0194,6,session
 u0194,12,session
 u0194,19,session
@@ -2601,7 +2601,7 @@ u0195,0,signed_up
 u0195,1,commented
 u0195,1,created_board
 u0195,1,session
-u0195,4,connected_slack
+u0195,4,connected_chat
 u0195,4,session
 u0195,5,session
 u0195,6,commented
@@ -2651,7 +2651,7 @@ u0198,6,used_template
 u0198,9,session
 u0198,11,session
 u0198,17,session
-u0199,0,connected_slack
+u0199,0,connected_chat
 u0199,0,session
 u0199,0,signed_up
 u0199,0,used_template
@@ -2824,7 +2824,7 @@ u0211,0,session
 u0211,0,signed_up
 u0211,6,commented
 u0211,6,commented
-u0211,6,connected_slack
+u0211,6,connected_chat
 u0211,6,session
 u0211,10,session
 u0211,11,session
@@ -2919,7 +2919,7 @@ u0219,0,commented
 u0219,0,commented
 u0219,0,commented
 u0219,0,commented
-u0219,0,connected_slack
+u0219,0,connected_chat
 u0219,0,session
 u0219,0,signed_up
 u0219,8,session
@@ -2931,7 +2931,7 @@ u0220,1,session
 u0220,2,session
 u0220,3,session
 u0220,4,commented
-u0220,4,connected_slack
+u0220,4,connected_chat
 u0220,4,session
 u0220,5,commented
 u0220,5,session
@@ -2948,7 +2948,7 @@ u0221,2,commented
 u0221,2,session
 u0221,3,commented
 u0221,3,session
-u0221,4,connected_slack
+u0221,4,connected_chat
 u0221,4,session
 u0221,5,commented
 u0221,5,created_board
@@ -3234,7 +3234,7 @@ u0243,0,commented
 u0243,0,session
 u0243,0,signed_up
 u0243,1,session
-u0243,2,connected_slack
+u0243,2,connected_chat
 u0243,2,session
 u0243,3,commented
 u0243,3,session
@@ -3286,7 +3286,7 @@ u0247,2,invited_teammate
 u0247,2,session
 u0247,3,session
 u0247,4,commented
-u0247,4,connected_slack
+u0247,4,connected_chat
 u0247,4,session
 u0247,5,session
 u0247,6,commented
@@ -3436,7 +3436,7 @@ u0259,6,session
 u0260,0,session
 u0260,0,signed_up
 u0260,4,commented
-u0260,4,connected_slack
+u0260,4,connected_chat
 u0260,4,session
 u0260,4,viewed_pricing
 u0260,9,session
@@ -3495,7 +3495,7 @@ u0265,2,session
 u0265,3,session
 u0265,4,session
 u0265,5,commented
-u0265,5,connected_slack
+u0265,5,connected_chat
 u0265,5,session
 u0265,6,opened_mobile_app
 u0265,6,session
@@ -3575,7 +3575,7 @@ u0271,16,session
 u0271,25,session
 u0271,31,session
 u0272,0,commented
-u0272,0,connected_slack
+u0272,0,connected_chat
 u0272,0,session
 u0272,0,signed_up
 u0272,1,commented
@@ -3675,7 +3675,7 @@ u0278,4,commented
 u0278,4,session
 u0278,5,commented
 u0278,5,commented
-u0278,5,connected_slack
+u0278,5,connected_chat
 u0278,5,session
 u0278,21,session
 u0279,0,commented
@@ -3689,7 +3689,7 @@ u0279,3,session
 u0279,4,session
 u0279,6,session
 u0280,0,commented
-u0280,0,connected_slack
+u0280,0,connected_chat
 u0280,0,created_board
 u0280,0,session
 u0280,0,signed_up
@@ -3716,7 +3716,7 @@ u0282,0,session
 u0282,0,signed_up
 u0282,2,created_board
 u0282,2,session
-u0282,3,connected_slack
+u0282,3,connected_chat
 u0282,3,session
 u0282,3,used_template
 u0282,3,viewed_pricing
@@ -3726,7 +3726,7 @@ u0283,0,created_board
 u0283,0,session
 u0283,0,signed_up
 u0283,1,commented
-u0283,1,connected_slack
+u0283,1,connected_chat
 u0283,1,session
 u0283,4,session
 u0283,4,used_template
@@ -3905,7 +3905,7 @@ u0297,1,session
 u0297,1,used_template
 u0297,2,commented
 u0297,2,commented
-u0297,2,connected_slack
+u0297,2,connected_chat
 u0297,2,created_board
 u0297,2,session
 u0297,9,session
@@ -4002,7 +4002,7 @@ u0306,0,commented
 u0306,0,session
 u0306,0,signed_up
 u0306,2,commented
-u0306,2,connected_slack
+u0306,2,connected_chat
 u0306,2,session
 u0306,4,created_board
 u0306,4,session
@@ -4036,7 +4036,7 @@ u0308,0,created_board
 u0308,0,session
 u0308,0,signed_up
 u0308,1,commented
-u0308,1,connected_slack
+u0308,1,connected_chat
 u0308,1,session
 u0308,2,commented
 u0308,2,session
@@ -4053,7 +4053,7 @@ u0309,1,invited_teammate
 u0309,1,session
 u0309,2,commented
 u0309,2,commented
-u0309,2,connected_slack
+u0309,2,connected_chat
 u0309,2,opened_mobile_app
 u0309,2,session
 u0309,3,commented
@@ -4072,7 +4072,7 @@ u0309,30,session
 u0310,0,commented
 u0310,0,commented
 u0310,0,commented
-u0310,0,connected_slack
+u0310,0,connected_chat
 u0310,0,session
 u0310,0,signed_up
 u0310,9,session
@@ -4322,7 +4322,7 @@ u0331,9,session
 u0332,0,commented
 u0332,0,commented
 u0332,0,commented
-u0332,0,connected_slack
+u0332,0,connected_chat
 u0332,0,created_board
 u0332,0,session
 u0332,0,signed_up
@@ -4411,7 +4411,7 @@ u0341,3,session
 u0341,5,commented
 u0341,5,commented
 u0341,5,commented
-u0341,5,connected_slack
+u0341,5,connected_chat
 u0341,5,opened_mobile_app
 u0341,5,session
 u0341,6,commented
@@ -4513,7 +4513,7 @@ u0348,3,commented
 u0348,3,session
 u0348,4,session
 u0348,4,viewed_pricing
-u0348,5,connected_slack
+u0348,5,connected_chat
 u0348,5,created_board
 u0348,5,session
 u0348,6,session
@@ -4531,7 +4531,7 @@ u0349,2,commented
 u0349,2,session
 u0349,3,session
 u0349,4,commented
-u0349,4,connected_slack
+u0349,4,connected_chat
 u0349,4,session
 u0349,6,created_board
 u0349,6,session
@@ -4579,7 +4579,7 @@ u0352,0,commented
 u0352,0,commented
 u0352,0,commented
 u0352,0,commented
-u0352,0,connected_slack
+u0352,0,connected_chat
 u0352,0,created_board
 u0352,0,session
 u0352,0,signed_up
@@ -4593,7 +4593,7 @@ u0353,0,signed_up
 u0353,1,session
 u0353,4,session
 u0353,4,used_template
-u0353,5,connected_slack
+u0353,5,connected_chat
 u0353,5,session
 u0353,5,viewed_pricing
 u0353,6,commented
@@ -4623,7 +4623,7 @@ u0354,19,session
 u0354,21,session
 u0354,26,session
 u0354,31,session
-u0355,0,connected_slack
+u0355,0,connected_chat
 u0355,0,created_board
 u0355,0,session
 u0355,0,signed_up
@@ -4726,7 +4726,7 @@ u0363,24,session
 u0363,30,session
 u0364,0,commented
 u0364,0,commented
-u0364,0,connected_slack
+u0364,0,connected_chat
 u0364,0,session
 u0364,0,signed_up
 u0364,2,session
@@ -4791,7 +4791,7 @@ u0369,6,opened_mobile_app
 u0369,6,session
 u0369,12,session
 u0369,25,session
-u0370,0,connected_slack
+u0370,0,connected_chat
 u0370,0,created_board
 u0370,0,session
 u0370,0,signed_up
@@ -4887,7 +4887,7 @@ u0376,13,session
 u0376,15,session
 u0376,19,session
 u0377,0,commented
-u0377,0,connected_slack
+u0377,0,connected_chat
 u0377,0,invited_teammate
 u0377,0,session
 u0377,0,signed_up
@@ -4986,7 +4986,7 @@ u0384,0,viewed_pricing
 u0384,1,commented
 u0384,1,session
 u0384,2,commented
-u0384,2,connected_slack
+u0384,2,connected_chat
 u0384,2,invited_teammate
 u0384,2,session
 u0384,3,session
@@ -5025,7 +5025,7 @@ u0386,15,session
 u0386,19,session
 u0386,27,session
 u0387,0,commented
-u0387,0,connected_slack
+u0387,0,connected_chat
 u0387,0,session
 u0387,0,signed_up
 u0387,1,commented
@@ -5097,7 +5097,7 @@ u0391,13,session
 u0392,0,session
 u0392,0,signed_up
 u0392,1,session
-u0392,2,connected_slack
+u0392,2,connected_chat
 u0392,2,session
 u0392,6,commented
 u0392,6,session
@@ -5193,7 +5193,7 @@ u0399,0,commented
 u0399,0,session
 u0399,0,signed_up
 u0399,4,commented
-u0399,4,connected_slack
+u0399,4,connected_chat
 u0399,4,created_board
 u0399,4,session
 u0399,5,session
@@ -5243,7 +5243,7 @@ u0403,1,session
 u0403,1,viewed_pricing
 u0403,2,commented
 u0403,2,commented
-u0403,2,connected_slack
+u0403,2,connected_chat
 u0403,2,session
 u0403,5,commented
 u0403,5,commented
@@ -5382,7 +5382,7 @@ u0413,2,commented
 u0413,2,commented
 u0413,2,session
 u0413,2,viewed_pricing
-u0414,0,connected_slack
+u0414,0,connected_chat
 u0414,0,created_board
 u0414,0,session
 u0414,0,signed_up
@@ -5410,7 +5410,7 @@ u0416,0,signed_up
 u0416,1,session
 u0416,2,commented
 u0416,2,commented
-u0416,2,connected_slack
+u0416,2,connected_chat
 u0416,2,session
 u0416,4,commented
 u0416,4,commented
@@ -5510,7 +5510,7 @@ u0422,23,session
 u0422,26,session
 u0422,29,session
 u0423,0,commented
-u0423,0,connected_slack
+u0423,0,connected_chat
 u0423,0,created_board
 u0423,0,session
 u0423,0,signed_up
@@ -5531,7 +5531,7 @@ u0424,0,signed_up
 u0424,1,session
 u0424,2,commented
 u0424,2,session
-u0424,3,connected_slack
+u0424,3,connected_chat
 u0424,3,session
 u0424,6,commented
 u0424,6,created_board
@@ -5705,7 +5705,7 @@ u0437,5,session
 u0437,6,commented
 u0437,6,session
 u0437,18,session
-u0438,0,connected_slack
+u0438,0,connected_chat
 u0438,0,session
 u0438,0,signed_up
 u0438,2,commented
@@ -5723,7 +5723,7 @@ u0438,18,session
 u0438,30,session
 u0439,0,commented
 u0439,0,commented
-u0439,0,connected_slack
+u0439,0,connected_chat
 u0439,0,session
 u0439,0,signed_up
 u0439,1,commented
@@ -5836,7 +5836,7 @@ u0448,3,session
 u0448,4,commented
 u0448,4,session
 u0448,5,session
-u0448,6,connected_slack
+u0448,6,connected_chat
 u0448,6,invited_teammate
 u0448,6,session
 u0449,0,commented
@@ -5885,7 +5885,7 @@ u0453,0,signed_up
 u0453,1,session
 u0453,3,created_board
 u0453,3,session
-u0453,4,connected_slack
+u0453,4,connected_chat
 u0453,4,session
 u0453,5,commented
 u0453,5,session
@@ -5940,7 +5940,7 @@ u0457,0,commented
 u0457,0,commented
 u0457,0,session
 u0457,0,signed_up
-u0458,0,connected_slack
+u0458,0,connected_chat
 u0458,0,session
 u0458,0,signed_up
 u0458,1,commented
@@ -6121,7 +6121,7 @@ u0471,22,session
 u0472,0,commented
 u0472,0,commented
 u0472,0,commented
-u0472,0,connected_slack
+u0472,0,connected_chat
 u0472,0,created_board
 u0472,0,invited_teammate
 u0472,0,session
@@ -6145,7 +6145,7 @@ u0473,2,session
 u0473,3,commented
 u0473,3,session
 u0473,4,commented
-u0473,4,connected_slack
+u0473,4,connected_chat
 u0473,4,session
 u0473,5,session
 u0473,19,session
@@ -6184,7 +6184,7 @@ u0476,0,used_template
 u0476,0,viewed_pricing
 u0476,20,session
 u0476,27,session
-u0477,0,connected_slack
+u0477,0,connected_chat
 u0477,0,created_board
 u0477,0,session
 u0477,0,signed_up
@@ -6245,7 +6245,7 @@ u0481,0,commented
 u0481,0,session
 u0481,0,signed_up
 u0481,1,commented
-u0481,1,connected_slack
+u0481,1,connected_chat
 u0481,1,session
 u0481,2,session
 u0481,3,created_board
@@ -6333,7 +6333,7 @@ u0488,1,session
 u0488,2,created_board
 u0488,2,session
 u0488,3,commented
-u0488,3,connected_slack
+u0488,3,connected_chat
 u0488,3,session
 u0488,4,commented
 u0488,4,commented
@@ -6351,7 +6351,7 @@ u0489,2,session
 u0489,2,used_template
 u0489,4,commented
 u0489,4,commented
-u0489,4,connected_slack
+u0489,4,connected_chat
 u0489,4,session
 u0489,7,session
 u0489,16,session
@@ -6404,7 +6404,7 @@ u0493,2,commented
 u0493,2,session
 u0493,2,used_template
 u0493,3,commented
-u0493,3,connected_slack
+u0493,3,connected_chat
 u0493,3,session
 u0493,5,session
 u0493,6,commented
@@ -6508,7 +6508,7 @@ u0502,0,session
 u0502,0,signed_up
 u0502,1,session
 u0502,6,commented
-u0502,6,connected_slack
+u0502,6,connected_chat
 u0502,6,session
 u0502,8,session
 u0502,18,session
@@ -6657,7 +6657,7 @@ u0513,11,session
 u0514,0,commented
 u0514,0,session
 u0514,0,signed_up
-u0514,1,connected_slack
+u0514,1,connected_chat
 u0514,1,session
 u0514,2,commented
 u0514,2,commented
@@ -6693,7 +6693,7 @@ u0516,0,signed_up
 u0516,1,created_board
 u0516,1,session
 u0516,4,commented
-u0516,4,connected_slack
+u0516,4,connected_chat
 u0516,4,session
 u0516,4,viewed_pricing
 u0516,5,commented
@@ -6763,7 +6763,7 @@ u0522,0,signed_up
 u0522,1,commented
 u0522,1,session
 u0522,3,commented
-u0522,3,connected_slack
+u0522,3,connected_chat
 u0522,3,session
 u0522,3,used_template
 u0522,4,session
@@ -6880,7 +6880,7 @@ u0530,6,commented
 u0530,6,session
 u0530,20,session
 u0530,23,session
-u0531,0,connected_slack
+u0531,0,connected_chat
 u0531,0,invited_teammate
 u0531,0,session
 u0531,0,signed_up
@@ -6908,7 +6908,7 @@ u0532,3,commented
 u0532,3,commented
 u0532,3,session
 u0532,4,session
-u0532,5,connected_slack
+u0532,5,connected_chat
 u0532,5,opened_mobile_app
 u0532,5,session
 u0532,6,commented
@@ -7084,7 +7084,7 @@ u0546,0,session
 u0546,0,signed_up
 u0546,3,commented
 u0546,3,commented
-u0546,3,connected_slack
+u0546,3,connected_chat
 u0546,3,session
 u0546,5,commented
 u0546,5,created_board
@@ -7343,7 +7343,7 @@ u0567,24,session
 u0567,33,session
 u0568,0,session
 u0568,0,signed_up
-u0568,4,connected_slack
+u0568,4,connected_chat
 u0568,4,session
 u0568,5,session
 u0568,6,commented
@@ -7549,7 +7549,7 @@ u0585,2,invited_teammate
 u0585,2,session
 u0585,3,commented
 u0585,3,commented
-u0585,3,connected_slack
+u0585,3,connected_chat
 u0585,3,session
 u0585,4,commented
 u0585,4,session
@@ -7576,7 +7576,7 @@ u0586,24,session
 u0586,26,session
 u0586,27,session
 u0586,28,session
-u0587,0,connected_slack
+u0587,0,connected_chat
 u0587,0,session
 u0587,0,signed_up
 u0587,1,invited_teammate
@@ -7654,7 +7654,7 @@ u0591,1,session
 u0591,2,commented
 u0591,2,commented
 u0591,2,session
-u0591,3,connected_slack
+u0591,3,connected_chat
 u0591,3,session
 u0591,6,commented
 u0591,6,commented
@@ -7843,14 +7843,14 @@ u0606,21,session
 u0606,22,session
 u0606,27,session
 u0606,32,session
-u0607,0,connected_slack
+u0607,0,connected_chat
 u0607,0,session
 u0607,0,signed_up
 u0607,1,commented
 u0607,1,created_board
 u0607,1,opened_mobile_app
 u0607,1,session
-u0608,0,connected_slack
+u0608,0,connected_chat
 u0608,0,session
 u0608,0,signed_up
 u0608,2,commented
@@ -7873,7 +7873,7 @@ u0609,0,commented
 u0609,0,commented
 u0609,0,commented
 u0609,0,commented
-u0609,0,connected_slack
+u0609,0,connected_chat
 u0609,0,session
 u0609,0,signed_up
 u0609,3,commented
@@ -7896,7 +7896,7 @@ u0610,3,used_template
 u0610,5,invited_teammate
 u0610,5,session
 u0610,25,session
-u0611,0,connected_slack
+u0611,0,connected_chat
 u0611,0,session
 u0611,0,signed_up
 u0611,0,used_template
@@ -8039,7 +8039,7 @@ u0621,0,signed_up
 u0621,0,viewed_pricing
 u0621,1,commented
 u0621,1,session
-u0621,2,connected_slack
+u0621,2,connected_chat
 u0621,2,created_board
 u0621,2,session
 u0621,3,commented
@@ -8097,7 +8097,7 @@ u0624,1,session
 u0624,2,commented
 u0624,2,commented
 u0624,2,session
-u0624,3,connected_slack
+u0624,3,connected_chat
 u0624,3,invited_teammate
 u0624,3,opened_mobile_app
 u0624,3,session
@@ -8172,7 +8172,7 @@ u0629,3,viewed_pricing
 u0629,4,commented
 u0629,4,created_board
 u0629,4,session
-u0629,6,connected_slack
+u0629,6,connected_chat
 u0629,6,session
 u0629,22,session
 u0629,25,session
@@ -8325,7 +8325,7 @@ u0642,0,session
 u0642,0,signed_up
 u0642,1,commented
 u0642,1,commented
-u0642,1,connected_slack
+u0642,1,connected_chat
 u0642,1,session
 u0642,2,commented
 u0642,2,session
@@ -8517,7 +8517,7 @@ u0655,0,signed_up
 u0655,0,viewed_pricing
 u0655,1,commented
 u0655,1,commented
-u0655,1,connected_slack
+u0655,1,connected_chat
 u0655,1,created_board
 u0655,1,invited_teammate
 u0655,1,session
@@ -8528,7 +8528,7 @@ u0656,0,session
 u0656,0,signed_up
 u0656,1,session
 u0656,2,commented
-u0656,2,connected_slack
+u0656,2,connected_chat
 u0656,2,session
 u0656,4,session
 u0656,20,session
@@ -8545,7 +8545,7 @@ u0657,6,used_template
 u0657,9,session
 u0657,10,session
 u0657,13,session
-u0658,0,connected_slack
+u0658,0,connected_chat
 u0658,0,session
 u0658,0,signed_up
 u0658,4,session
@@ -8594,7 +8594,7 @@ u0662,0,opened_mobile_app
 u0662,0,session
 u0662,0,signed_up
 u0662,3,commented
-u0662,3,connected_slack
+u0662,3,connected_chat
 u0662,3,session
 u0662,6,session
 u0662,7,session
@@ -8656,7 +8656,7 @@ u0667,3,commented
 u0667,3,commented
 u0667,3,created_board
 u0667,3,session
-u0667,5,connected_slack
+u0667,5,connected_chat
 u0667,5,session
 u0667,5,used_template
 u0667,6,session
@@ -8773,7 +8773,7 @@ u0676,14,session
 u0676,15,session
 u0676,20,session
 u0676,29,session
-u0677,0,connected_slack
+u0677,0,connected_chat
 u0677,0,session
 u0677,0,signed_up
 u0677,1,commented
@@ -8816,7 +8816,7 @@ u0680,0,created_board
 u0680,0,session
 u0680,0,signed_up
 u0680,0,used_template
-u0680,6,connected_slack
+u0680,6,connected_chat
 u0680,6,exported_pdf
 u0680,6,session
 u0681,0,commented
@@ -8931,7 +8931,7 @@ u0688,25,session
 u0688,29,session
 u0689,0,commented
 u0689,0,commented
-u0689,0,connected_slack
+u0689,0,connected_chat
 u0689,0,session
 u0689,0,signed_up
 u0689,4,commented
@@ -8943,7 +8943,7 @@ u0690,0,session
 u0690,0,signed_up
 u0690,0,viewed_pricing
 u0690,3,commented
-u0690,3,connected_slack
+u0690,3,connected_chat
 u0690,3,session
 u0690,5,session
 u0690,6,session
@@ -9041,7 +9041,7 @@ u0697,0,signed_up
 u0697,1,commented
 u0697,1,session
 u0697,2,commented
-u0697,2,connected_slack
+u0697,2,connected_chat
 u0697,2,session
 u0697,3,commented
 u0697,3,session
@@ -9059,7 +9059,7 @@ u0698,0,commented
 u0698,0,invited_teammate
 u0698,0,session
 u0698,0,signed_up
-u0698,1,connected_slack
+u0698,1,connected_chat
 u0698,1,session
 u0698,2,commented
 u0698,2,created_board
@@ -9158,7 +9158,7 @@ u0704,4,commented
 u0704,4,created_board
 u0704,4,session
 u0704,5,commented
-u0704,5,connected_slack
+u0704,5,connected_chat
 u0704,5,session
 u0704,6,session
 u0704,8,session
@@ -9260,7 +9260,7 @@ u0713,0,commented
 u0713,0,created_board
 u0713,0,session
 u0713,0,signed_up
-u0713,6,connected_slack
+u0713,6,connected_chat
 u0713,6,invited_teammate
 u0713,6,session
 u0714,0,commented
@@ -9286,7 +9286,7 @@ u0715,3,session
 u0715,4,session
 u0715,5,session
 u0715,6,commented
-u0715,6,connected_slack
+u0715,6,connected_chat
 u0715,6,session
 u0715,7,session
 u0715,13,session
@@ -9379,7 +9379,7 @@ u0723,0,signed_up
 u0723,1,opened_mobile_app
 u0723,1,session
 u0723,2,session
-u0723,3,connected_slack
+u0723,3,connected_chat
 u0723,3,session
 u0723,3,used_template
 u0723,4,commented
@@ -9435,7 +9435,7 @@ u0726,0,session
 u0726,0,signed_up
 u0726,1,session
 u0726,3,commented
-u0726,3,connected_slack
+u0726,3,connected_chat
 u0726,3,session
 u0726,5,commented
 u0726,5,session
@@ -9535,7 +9535,7 @@ u0734,0,signed_up
 u0734,0,viewed_pricing
 u0735,0,commented
 u0735,0,commented
-u0735,0,connected_slack
+u0735,0,connected_chat
 u0735,0,opened_mobile_app
 u0735,0,session
 u0735,0,signed_up
@@ -9760,7 +9760,7 @@ u0750,27,session
 u0750,33,session
 u0751,0,commented
 u0751,0,commented
-u0751,0,connected_slack
+u0751,0,connected_chat
 u0751,0,session
 u0751,0,signed_up
 u0751,1,session
@@ -9795,7 +9795,7 @@ u0752,19,session
 u0753,0,session
 u0753,0,signed_up
 u0753,2,commented
-u0753,2,connected_slack
+u0753,2,connected_chat
 u0753,2,session
 u0753,3,session
 u0753,4,commented
@@ -10057,7 +10057,7 @@ u0774,3,commented
 u0774,3,commented
 u0774,3,session
 u0774,6,session
-u0775,0,connected_slack
+u0775,0,connected_chat
 u0775,0,session
 u0775,0,signed_up
 u0775,1,session
@@ -10192,7 +10192,7 @@ u0783,6,session
 u0783,20,session
 u0783,25,session
 u0783,33,session
-u0784,0,connected_slack
+u0784,0,connected_chat
 u0784,0,session
 u0784,0,signed_up
 u0784,0,used_template
@@ -10406,7 +10406,7 @@ u0802,0,commented
 u0802,0,session
 u0802,0,signed_up
 u0802,1,commented
-u0802,1,connected_slack
+u0802,1,connected_chat
 u0802,1,session
 u0802,2,commented
 u0802,2,commented
@@ -10655,7 +10655,7 @@ u0821,0,signed_up
 u0821,1,commented
 u0821,1,created_board
 u0821,1,session
-u0821,2,connected_slack
+u0821,2,connected_chat
 u0821,2,session
 u0821,3,commented
 u0821,3,session
@@ -10803,7 +10803,7 @@ u0834,0,signed_up
 u0834,1,commented
 u0834,1,invited_teammate
 u0834,1,session
-u0834,2,connected_slack
+u0834,2,connected_chat
 u0834,2,session
 u0834,3,commented
 u0834,3,session
@@ -10975,7 +10975,7 @@ u0847,0,commented
 u0847,0,session
 u0847,0,signed_up
 u0847,0,used_template
-u0848,0,connected_slack
+u0848,0,connected_chat
 u0848,0,created_board
 u0848,0,session
 u0848,0,signed_up
@@ -11003,7 +11003,7 @@ u0849,3,session
 u0849,4,commented
 u0849,4,commented
 u0849,4,session
-u0849,5,connected_slack
+u0849,5,connected_chat
 u0849,5,session
 u0849,16,session
 u0850,0,commented
@@ -11100,7 +11100,7 @@ u0857,0,signed_up
 u0857,1,session
 u0857,2,commented
 u0857,2,commented
-u0857,2,connected_slack
+u0857,2,connected_chat
 u0857,2,session
 u0857,4,created_board
 u0857,4,session
@@ -11349,7 +11349,7 @@ u0878,0,commented
 u0878,0,session
 u0878,0,signed_up
 u0878,1,commented
-u0878,1,connected_slack
+u0878,1,connected_chat
 u0878,1,session
 u0878,2,created_board
 u0878,2,session
@@ -11379,7 +11379,7 @@ u0880,0,session
 u0880,0,signed_up
 u0880,5,session
 u0880,6,session
-u0881,0,connected_slack
+u0881,0,connected_chat
 u0881,0,session
 u0881,0,signed_up
 u0881,1,commented
@@ -11519,7 +11519,7 @@ u0891,24,session
 u0892,0,session
 u0892,0,signed_up
 u0892,1,session
-u0892,2,connected_slack
+u0892,2,connected_chat
 u0892,2,session
 u0892,5,session
 u0893,0,commented
@@ -11626,7 +11626,7 @@ u0901,3,commented
 u0901,3,commented
 u0901,3,session
 u0901,3,viewed_pricing
-u0901,5,connected_slack
+u0901,5,connected_chat
 u0901,5,session
 u0901,6,commented
 u0901,6,session
@@ -11698,7 +11698,7 @@ u0907,2,session
 u0907,2,used_template
 u0907,3,session
 u0907,5,commented
-u0907,5,connected_slack
+u0907,5,connected_chat
 u0907,5,session
 u0907,6,commented
 u0907,6,commented
@@ -11969,7 +11969,7 @@ u0930,1,viewed_pricing
 u0930,2,session
 u0930,3,session
 u0930,4,commented
-u0930,4,connected_slack
+u0930,4,connected_chat
 u0930,4,session
 u0930,5,commented
 u0930,5,invited_teammate
@@ -12040,7 +12040,7 @@ u0935,5,session
 u0935,12,session
 u0935,22,session
 u0936,0,commented
-u0936,0,connected_slack
+u0936,0,connected_chat
 u0936,0,opened_mobile_app
 u0936,0,session
 u0936,0,signed_up
@@ -12316,7 +12316,7 @@ u0957,3,session
 u0957,4,commented
 u0957,4,session
 u0957,5,commented
-u0957,5,connected_slack
+u0957,5,connected_chat
 u0957,5,session
 u0957,6,session
 u0957,21,session
@@ -12441,7 +12441,7 @@ u0966,6,commented
 u0966,6,session
 u0966,11,session
 u0966,27,session
-u0967,0,connected_slack
+u0967,0,connected_chat
 u0967,0,created_board
 u0967,0,invited_teammate
 u0967,0,session
@@ -12472,7 +12472,7 @@ u0970,0,session
 u0970,0,signed_up
 u0970,1,session
 u0970,2,commented
-u0970,2,connected_slack
+u0970,2,connected_chat
 u0970,2,created_board
 u0970,2,session
 u0970,4,commented
@@ -12486,7 +12486,7 @@ u0971,1,session
 u0971,5,commented
 u0971,5,commented
 u0971,5,commented
-u0971,5,connected_slack
+u0971,5,connected_chat
 u0971,5,created_board
 u0971,5,session
 u0971,6,session
@@ -12580,7 +12580,7 @@ u0978,0,viewed_pricing
 u0978,1,commented
 u0978,1,session
 u0978,3,commented
-u0978,3,connected_slack
+u0978,3,connected_chat
 u0978,3,created_board
 u0978,3,session
 u0978,7,session
@@ -12619,7 +12619,7 @@ u0982,0,commented
 u0982,0,session
 u0982,0,signed_up
 u0982,1,session
-u0982,2,connected_slack
+u0982,2,connected_chat
 u0982,2,session
 u0982,3,commented
 u0982,3,commented
@@ -12674,7 +12674,7 @@ u0987,2,session
 u0987,2,used_template
 u0987,4,session
 u0987,5,commented
-u0987,5,connected_slack
+u0987,5,connected_chat
 u0987,5,session
 u0987,6,commented
 u0987,6,commented
@@ -12948,7 +12948,7 @@ u1008,2,session
 u1008,4,session
 u1008,5,commented
 u1008,5,commented
-u1008,5,connected_slack
+u1008,5,connected_chat
 u1008,5,session
 u1008,6,session
 u1008,6,viewed_pricing
@@ -12969,7 +12969,7 @@ u1010,0,session
 u1010,0,signed_up
 u1010,1,commented
 u1010,1,session
-u1010,2,connected_slack
+u1010,2,connected_chat
 u1010,2,session
 u1010,3,created_board
 u1010,3,session
@@ -13040,7 +13040,7 @@ u1016,0,commented
 u1016,0,commented
 u1016,0,session
 u1016,0,signed_up
-u1016,2,connected_slack
+u1016,2,connected_chat
 u1016,2,session
 u1016,2,used_template
 u1016,2,viewed_pricing
@@ -13097,7 +13097,7 @@ u1020,2,session
 u1020,2,used_template
 u1020,4,commented
 u1020,4,session
-u1020,6,connected_slack
+u1020,6,connected_chat
 u1020,6,session
 u1020,8,session
 u1020,26,session
@@ -13117,7 +13117,7 @@ u1022,1,commented
 u1022,1,session
 u1022,1,used_template
 u1022,2,session
-u1022,3,connected_slack
+u1022,3,connected_chat
 u1022,3,opened_mobile_app
 u1022,3,session
 u1022,4,created_board
@@ -13180,7 +13180,7 @@ u1026,2,commented
 u1026,2,session
 u1026,6,commented
 u1026,6,commented
-u1026,6,connected_slack
+u1026,6,connected_chat
 u1026,6,session
 u1026,6,used_template
 u1026,17,session
@@ -13284,7 +13284,7 @@ u1033,0,signed_up
 u1033,1,commented
 u1033,1,created_board
 u1033,1,session
-u1033,3,connected_slack
+u1033,3,connected_chat
 u1033,3,session
 u1033,5,commented
 u1033,5,commented
@@ -13309,7 +13309,7 @@ u1035,0,created_board
 u1035,0,invited_teammate
 u1035,0,session
 u1035,0,signed_up
-u1035,1,connected_slack
+u1035,1,connected_chat
 u1035,1,session
 u1036,0,commented
 u1036,0,commented
@@ -13379,7 +13379,7 @@ u1041,0,commented
 u1041,0,session
 u1041,0,signed_up
 u1041,1,commented
-u1041,1,connected_slack
+u1041,1,connected_chat
 u1041,1,created_board
 u1041,1,session
 u1041,2,commented
@@ -13517,7 +13517,7 @@ u1051,4,commented
 u1051,4,session
 u1051,5,session
 u1051,5,used_template
-u1052,0,connected_slack
+u1052,0,connected_chat
 u1052,0,session
 u1052,0,signed_up
 u1052,2,commented
@@ -13532,7 +13532,7 @@ u1052,26,session
 u1053,0,commented
 u1053,0,commented
 u1053,0,commented
-u1053,0,connected_slack
+u1053,0,connected_chat
 u1053,0,session
 u1053,0,signed_up
 u1053,0,viewed_pricing
@@ -13568,7 +13568,7 @@ u1055,14,session
 u1056,0,session
 u1056,0,signed_up
 u1056,2,commented
-u1056,2,connected_slack
+u1056,2,connected_chat
 u1056,2,session
 u1056,2,used_template
 u1056,3,commented
@@ -13736,7 +13736,7 @@ u1068,0,opened_mobile_app
 u1068,0,session
 u1068,0,signed_up
 u1068,1,session
-u1068,2,connected_slack
+u1068,2,connected_chat
 u1068,2,session
 u1068,3,commented
 u1068,3,session
@@ -14071,7 +14071,7 @@ u1094,3,commented
 u1094,3,session
 u1094,4,commented
 u1094,4,commented
-u1094,4,connected_slack
+u1094,4,connected_chat
 u1094,4,opened_mobile_app
 u1094,4,session
 u1094,5,commented
@@ -14212,7 +14212,7 @@ u1105,0,signed_up
 u1105,1,commented
 u1105,1,commented
 u1105,1,session
-u1105,2,connected_slack
+u1105,2,connected_chat
 u1105,2,session
 u1105,3,session
 u1105,4,commented
@@ -14285,7 +14285,7 @@ u1110,0,commented
 u1110,0,session
 u1110,0,signed_up
 u1110,2,commented
-u1110,2,connected_slack
+u1110,2,connected_chat
 u1110,2,session
 u1110,2,used_template
 u1110,3,created_board
@@ -14341,7 +14341,7 @@ u1113,33,session
 u1114,0,opened_mobile_app
 u1114,0,session
 u1114,0,signed_up
-u1114,1,connected_slack
+u1114,1,connected_chat
 u1114,1,session
 u1114,2,session
 u1114,3,commented
@@ -14486,7 +14486,7 @@ u1124,3,commented
 u1124,3,session
 u1124,4,invited_teammate
 u1124,4,session
-u1124,5,connected_slack
+u1124,5,connected_chat
 u1124,5,created_board
 u1124,5,session
 u1124,24,session
@@ -14532,7 +14532,7 @@ u1127,3,commented
 u1127,3,session
 u1127,4,created_board
 u1127,4,session
-u1127,5,connected_slack
+u1127,5,connected_chat
 u1127,5,invited_teammate
 u1127,5,session
 u1127,10,session
@@ -14710,7 +14710,7 @@ u1144,6,commented
 u1144,6,commented
 u1144,6,session
 u1145,0,commented
-u1145,0,connected_slack
+u1145,0,connected_chat
 u1145,0,session
 u1145,0,signed_up
 u1145,1,invited_teammate
@@ -14820,7 +14820,7 @@ u1152,3,created_board
 u1152,3,session
 u1152,4,commented
 u1152,4,session
-u1152,5,connected_slack
+u1152,5,connected_chat
 u1152,5,session
 u1152,12,session
 u1152,14,session
@@ -14832,7 +14832,7 @@ u1153,0,signed_up
 u1153,1,commented
 u1153,1,session
 u1153,2,commented
-u1153,2,connected_slack
+u1153,2,connected_chat
 u1153,2,session
 u1153,3,created_board
 u1153,3,session
@@ -14930,7 +14930,7 @@ u1158,25,session
 u1158,32,session
 u1159,0,commented
 u1159,0,commented
-u1159,0,connected_slack
+u1159,0,connected_chat
 u1159,0,session
 u1159,0,signed_up
 u1159,24,session
@@ -14973,7 +14973,7 @@ u1162,0,commented
 u1162,0,commented
 u1162,0,session
 u1162,0,signed_up
-u1162,1,connected_slack
+u1162,1,connected_chat
 u1162,1,session
 u1162,3,session
 u1162,4,commented
@@ -14997,7 +14997,7 @@ u1164,1,commented
 u1164,1,commented
 u1164,1,commented
 u1164,1,commented
-u1164,1,connected_slack
+u1164,1,connected_chat
 u1164,1,session
 u1164,1,viewed_pricing
 u1164,5,commented
@@ -15045,7 +15045,7 @@ u1168,0,signed_up
 u1168,0,used_template
 u1168,3,commented
 u1168,3,commented
-u1168,3,connected_slack
+u1168,3,connected_chat
 u1168,3,created_board
 u1168,3,session
 u1168,14,session
@@ -15119,7 +15119,7 @@ u1173,0,commented
 u1173,0,session
 u1173,0,signed_up
 u1173,1,commented
-u1173,1,connected_slack
+u1173,1,connected_chat
 u1173,1,created_board
 u1173,1,session
 u1173,1,used_template
@@ -15164,7 +15164,7 @@ u1176,0,session
 u1176,0,signed_up
 u1176,1,session
 u1176,2,commented
-u1176,2,connected_slack
+u1176,2,connected_chat
 u1176,2,created_board
 u1176,2,session
 u1176,3,commented
@@ -15201,7 +15201,7 @@ u1179,2,commented
 u1179,2,opened_mobile_app
 u1179,2,session
 u1179,3,commented
-u1179,3,connected_slack
+u1179,3,connected_chat
 u1179,3,session
 u1179,4,commented
 u1179,4,session
@@ -15318,7 +15318,7 @@ u1189,5,session
 u1189,16,session
 u1189,17,session
 u1189,22,session
-u1190,0,connected_slack
+u1190,0,connected_chat
 u1190,0,created_board
 u1190,0,invited_teammate
 u1190,0,session
@@ -15402,7 +15402,7 @@ u1197,0,session
 u1197,0,signed_up
 u1197,1,session
 u1197,2,session
-u1197,4,connected_slack
+u1197,4,connected_chat
 u1197,4,opened_mobile_app
 u1197,4,session
 u1197,5,commented
@@ -15473,7 +15473,7 @@ u1202,0,opened_mobile_app
 u1202,0,session
 u1202,0,signed_up
 u1202,0,viewed_pricing
-u1202,1,connected_slack
+u1202,1,connected_chat
 u1202,1,session
 u1202,3,session
 u1202,4,commented
@@ -15513,7 +15513,7 @@ u1205,0,session
 u1205,0,signed_up
 u1205,5,commented
 u1205,5,commented
-u1205,5,connected_slack
+u1205,5,connected_chat
 u1205,5,session
 u1205,11,session
 u1206,0,session
@@ -15596,7 +15596,7 @@ u1213,1,commented
 u1213,1,session
 u1213,4,created_board
 u1213,4,session
-u1213,6,connected_slack
+u1213,6,connected_chat
 u1213,6,session
 u1213,21,session
 u1214,0,commented
@@ -15622,7 +15622,7 @@ u1215,20,session
 u1216,0,invited_teammate
 u1216,0,session
 u1216,0,signed_up
-u1216,1,connected_slack
+u1216,1,connected_chat
 u1216,1,session
 u1216,3,session
 u1216,4,created_board
@@ -15701,7 +15701,7 @@ u1222,2,commented
 u1222,2,session
 u1222,3,commented
 u1222,3,commented
-u1222,3,connected_slack
+u1222,3,connected_chat
 u1222,3,session
 u1222,4,session
 u1222,5,session
@@ -15769,7 +15769,7 @@ u1226,0,commented
 u1226,0,commented
 u1226,0,session
 u1226,0,signed_up
-u1226,2,connected_slack
+u1226,2,connected_chat
 u1226,2,opened_mobile_app
 u1226,2,session
 u1226,4,commented
@@ -15861,7 +15861,7 @@ u1233,2,session
 u1233,4,session
 u1233,19,session
 u1233,22,session
-u1234,0,connected_slack
+u1234,0,connected_chat
 u1234,0,session
 u1234,0,signed_up
 u1234,1,commented
@@ -15990,7 +15990,7 @@ u1243,4,opened_mobile_app
 u1243,4,session
 u1243,5,created_board
 u1243,5,session
-u1243,6,connected_slack
+u1243,6,connected_chat
 u1243,6,session
 u1243,7,session
 u1243,26,session
@@ -16007,7 +16007,7 @@ u1245,0,commented
 u1245,0,session
 u1245,0,signed_up
 u1245,1,commented
-u1245,1,connected_slack
+u1245,1,connected_chat
 u1245,1,session
 u1245,3,session
 u1245,3,used_template
@@ -16062,7 +16062,7 @@ u1248,27,session
 u1249,0,commented
 u1249,0,session
 u1249,0,signed_up
-u1249,4,connected_slack
+u1249,4,connected_chat
 u1249,4,session
 u1249,5,session
 u1249,5,used_template
@@ -16087,7 +16087,7 @@ u1251,1,session
 u1251,2,commented
 u1251,2,commented
 u1251,2,session
-u1251,3,connected_slack
+u1251,3,connected_chat
 u1251,3,session
 u1251,4,session
 u1251,5,created_board
@@ -16167,7 +16167,7 @@ u1255,2,opened_mobile_app
 u1255,2,session
 u1255,3,session
 u1255,4,commented
-u1255,4,connected_slack
+u1255,4,connected_chat
 u1255,4,invited_teammate
 u1255,4,session
 u1255,5,session
@@ -16205,7 +16205,7 @@ u1257,1,viewed_pricing
 u1257,3,commented
 u1257,3,created_board
 u1257,3,session
-u1257,6,connected_slack
+u1257,6,connected_chat
 u1257,6,opened_mobile_app
 u1257,6,session
 u1257,6,used_template
@@ -16432,7 +16432,7 @@ u1273,0,session
 u1273,0,signed_up
 u1273,0,used_template
 u1273,4,commented
-u1273,4,connected_slack
+u1273,4,connected_chat
 u1273,4,session
 u1273,8,session
 u1273,11,session
@@ -16440,7 +16440,7 @@ u1274,0,commented
 u1274,0,commented
 u1274,0,session
 u1274,0,signed_up
-u1274,4,connected_slack
+u1274,4,connected_chat
 u1274,4,session
 u1274,4,viewed_pricing
 u1274,5,commented
@@ -16510,7 +16510,7 @@ u1280,5,opened_mobile_app
 u1280,5,session
 u1280,6,commented
 u1280,6,commented
-u1280,6,connected_slack
+u1280,6,connected_chat
 u1280,6,created_board
 u1280,6,session
 u1280,14,session
@@ -16529,7 +16529,7 @@ u1281,1,session
 u1281,2,exported_pdf
 u1281,2,session
 u1281,5,session
-u1281,6,connected_slack
+u1281,6,connected_chat
 u1281,6,session
 u1281,9,session
 u1281,23,session
@@ -16590,7 +16590,7 @@ u1285,2,commented
 u1285,2,session
 u1285,3,commented
 u1285,3,session
-u1285,4,connected_slack
+u1285,4,connected_chat
 u1285,4,session
 u1285,5,commented
 u1285,5,session
@@ -16659,7 +16659,7 @@ u1290,0,exported_pdf
 u1290,0,session
 u1290,0,signed_up
 u1290,3,session
-u1290,4,connected_slack
+u1290,4,connected_chat
 u1290,4,session
 u1290,5,commented
 u1290,5,created_board
@@ -16736,14 +16736,14 @@ u1295,0,session
 u1295,0,signed_up
 u1295,1,commented
 u1295,1,commented
-u1295,1,connected_slack
+u1295,1,connected_chat
 u1295,1,session
 u1295,2,session
 u1295,2,used_template
 u1295,21,session
 u1296,0,commented
 u1296,0,commented
-u1296,0,connected_slack
+u1296,0,connected_chat
 u1296,0,created_board
 u1296,0,session
 u1296,0,signed_up
@@ -16833,7 +16833,7 @@ u1302,1,invited_teammate
 u1302,1,session
 u1302,4,session
 u1302,5,commented
-u1302,5,connected_slack
+u1302,5,connected_chat
 u1302,5,session
 u1302,6,opened_mobile_app
 u1302,6,session
@@ -16845,7 +16845,7 @@ u1303,0,signed_up
 u1303,1,created_board
 u1303,1,session
 u1303,2,commented
-u1303,2,connected_slack
+u1303,2,connected_chat
 u1303,2,opened_mobile_app
 u1303,2,session
 u1303,3,session
@@ -17037,7 +17037,7 @@ u1317,2,session
 u1317,3,commented
 u1317,3,created_board
 u1317,3,session
-u1317,5,connected_slack
+u1317,5,connected_chat
 u1317,5,session
 u1317,6,session
 u1317,12,session
@@ -17108,7 +17108,7 @@ u1323,0,session
 u1323,0,signed_up
 u1323,1,commented
 u1323,1,session
-u1323,2,connected_slack
+u1323,2,connected_chat
 u1323,2,session
 u1323,4,commented
 u1323,4,session
@@ -17205,7 +17205,7 @@ u1329,4,session
 u1329,5,session
 u1329,6,commented
 u1329,6,commented
-u1329,6,connected_slack
+u1329,6,connected_chat
 u1329,6,session
 u1330,0,session
 u1330,0,signed_up
@@ -17213,7 +17213,7 @@ u1330,1,session
 u1330,2,created_board
 u1330,2,session
 u1330,3,commented
-u1330,3,connected_slack
+u1330,3,connected_chat
 u1330,3,session
 u1330,3,used_template
 u1330,4,session
@@ -17241,7 +17241,7 @@ u1332,0,commented
 u1332,0,exported_pdf
 u1332,0,session
 u1332,0,signed_up
-u1332,4,connected_slack
+u1332,4,connected_chat
 u1332,4,created_board
 u1332,4,session
 u1332,4,used_template
@@ -17323,7 +17323,7 @@ u1337,5,session
 u1337,6,session
 u1338,0,commented
 u1338,0,commented
-u1338,0,connected_slack
+u1338,0,connected_chat
 u1338,0,session
 u1338,0,signed_up
 u1339,0,commented
@@ -17380,7 +17380,7 @@ u1343,2,created_board
 u1343,2,session
 u1343,4,commented
 u1343,4,session
-u1343,5,connected_slack
+u1343,5,connected_chat
 u1343,5,session
 u1343,6,commented
 u1343,6,commented
@@ -17444,7 +17444,7 @@ u1348,0,commented
 u1348,0,session
 u1348,0,signed_up
 u1348,0,used_template
-u1348,1,connected_slack
+u1348,1,connected_chat
 u1348,1,session
 u1348,2,commented
 u1348,2,commented
@@ -17549,7 +17549,7 @@ u1356,3,commented
 u1356,3,session
 u1356,4,opened_mobile_app
 u1356,4,session
-u1356,5,connected_slack
+u1356,5,connected_chat
 u1356,5,created_board
 u1356,5,session
 u1357,0,commented
@@ -17557,7 +17557,7 @@ u1357,0,session
 u1357,0,signed_up
 u1357,0,used_template
 u1357,1,session
-u1357,2,connected_slack
+u1357,2,connected_chat
 u1357,2,session
 u1357,3,invited_teammate
 u1357,3,session
@@ -17685,7 +17685,7 @@ u1367,8,session
 u1367,19,session
 u1368,0,commented
 u1368,0,commented
-u1368,0,connected_slack
+u1368,0,connected_chat
 u1368,0,session
 u1368,0,signed_up
 u1368,1,commented
@@ -17983,7 +17983,7 @@ u1393,0,session
 u1393,0,signed_up
 u1393,1,commented
 u1393,1,commented
-u1393,1,connected_slack
+u1393,1,connected_chat
 u1393,1,session
 u1393,2,session
 u1393,3,commented
@@ -18032,7 +18032,7 @@ u1396,1,used_template
 u1396,7,session
 u1396,15,session
 u1397,0,commented
-u1397,0,connected_slack
+u1397,0,connected_chat
 u1397,0,session
 u1397,0,signed_up
 u1397,5,commented
@@ -18056,7 +18056,7 @@ u1398,3,commented
 u1398,3,session
 u1398,4,commented
 u1398,4,session
-u1398,5,connected_slack
+u1398,5,connected_chat
 u1398,5,created_board
 u1398,5,session
 u1398,5,used_template
@@ -18101,7 +18101,7 @@ u1400,34,session
 u1401,0,commented
 u1401,0,session
 u1401,0,signed_up
-u1401,1,connected_slack
+u1401,1,connected_chat
 u1401,1,invited_teammate
 u1401,1,session
 u1401,4,commented
@@ -18254,7 +18254,7 @@ u1413,0,session
 u1413,0,signed_up
 u1413,1,commented
 u1413,1,commented
-u1413,1,connected_slack
+u1413,1,connected_chat
 u1413,1,session
 u1413,2,commented
 u1413,2,commented
@@ -18340,7 +18340,7 @@ u1419,2,session
 u1419,3,session
 u1419,4,session
 u1419,5,commented
-u1419,5,connected_slack
+u1419,5,connected_chat
 u1419,5,session
 u1419,6,commented
 u1419,6,commented
@@ -18357,7 +18357,7 @@ u1420,0,signed_up
 u1420,3,created_board
 u1420,3,invited_teammate
 u1420,3,session
-u1420,4,connected_slack
+u1420,4,connected_chat
 u1420,4,opened_mobile_app
 u1420,4,session
 u1420,4,used_template
@@ -18378,7 +18378,7 @@ u1421,1,session
 u1421,3,session
 u1421,4,session
 u1421,5,session
-u1421,6,connected_slack
+u1421,6,connected_chat
 u1421,6,session
 u1422,0,session
 u1422,0,signed_up
@@ -18408,7 +18408,7 @@ u1423,3,session
 u1423,4,session
 u1423,4,used_template
 u1423,5,commented
-u1423,5,connected_slack
+u1423,5,connected_chat
 u1423,5,invited_teammate
 u1423,5,session
 u1423,6,commented
@@ -18533,7 +18533,7 @@ u1432,0,commented
 u1432,0,session
 u1432,0,signed_up
 u1432,1,commented
-u1432,1,connected_slack
+u1432,1,connected_chat
 u1432,1,session
 u1432,3,commented
 u1432,3,session
@@ -18601,7 +18601,7 @@ u1437,2,invited_teammate
 u1437,2,session
 u1437,2,used_template
 u1437,14,session
-u1438,0,connected_slack
+u1438,0,connected_chat
 u1438,0,session
 u1438,0,signed_up
 u1438,1,commented
@@ -18651,7 +18651,7 @@ u1441,0,signed_up
 u1441,0,used_template
 u1441,3,commented
 u1441,3,commented
-u1441,3,connected_slack
+u1441,3,connected_chat
 u1441,3,session
 u1441,9,session
 u1441,10,session
@@ -18781,7 +18781,7 @@ u1451,5,created_board
 u1451,5,session
 u1451,11,session
 u1451,22,session
-u1452,0,connected_slack
+u1452,0,connected_chat
 u1452,0,session
 u1452,0,signed_up
 u1452,3,commented
@@ -18807,7 +18807,7 @@ u1453,8,session
 u1453,9,session
 u1453,15,session
 u1454,0,commented
-u1454,0,connected_slack
+u1454,0,connected_chat
 u1454,0,invited_teammate
 u1454,0,session
 u1454,0,signed_up
@@ -18851,7 +18851,7 @@ u1457,0,created_board
 u1457,0,session
 u1457,0,signed_up
 u1457,4,commented
-u1457,4,connected_slack
+u1457,4,connected_chat
 u1457,4,session
 u1457,5,commented
 u1457,5,session
@@ -18947,7 +18947,7 @@ u1466,3,session
 u1466,5,session
 u1466,7,session
 u1467,0,commented
-u1467,0,connected_slack
+u1467,0,connected_chat
 u1467,0,created_board
 u1467,0,session
 u1467,0,signed_up
@@ -19090,7 +19090,7 @@ u1477,12,session
 u1477,19,session
 u1478,0,commented
 u1478,0,commented
-u1478,0,connected_slack
+u1478,0,connected_chat
 u1478,0,session
 u1478,0,signed_up
 u1478,1,commented
@@ -19365,7 +19365,7 @@ u1502,0,commented
 u1502,0,opened_mobile_app
 u1502,0,session
 u1502,0,signed_up
-u1502,1,connected_slack
+u1502,1,connected_chat
 u1502,1,session
 u1502,4,commented
 u1502,4,session
@@ -19421,7 +19421,7 @@ u1505,7,session
 u1505,14,session
 u1505,16,session
 u1505,34,session
-u1506,0,connected_slack
+u1506,0,connected_chat
 u1506,0,session
 u1506,0,signed_up
 u1506,1,session
@@ -19447,7 +19447,7 @@ u1507,1,session
 u1507,2,commented
 u1507,2,session
 u1507,3,commented
-u1507,3,connected_slack
+u1507,3,connected_chat
 u1507,3,session
 u1507,4,commented
 u1507,4,commented
@@ -19528,7 +19528,7 @@ u1513,0,signed_up
 u1513,1,commented
 u1513,1,session
 u1513,2,session
-u1513,3,connected_slack
+u1513,3,connected_chat
 u1513,3,session
 u1513,6,session
 u1513,16,session
@@ -19744,7 +19744,7 @@ u1530,6,commented
 u1530,6,session
 u1530,18,session
 u1531,0,commented
-u1531,0,connected_slack
+u1531,0,connected_chat
 u1531,0,created_board
 u1531,0,session
 u1531,0,signed_up
@@ -19839,7 +19839,7 @@ u1538,1,commented
 u1538,1,session
 u1538,1,viewed_pricing
 u1538,2,session
-u1538,3,connected_slack
+u1538,3,connected_chat
 u1538,3,session
 u1538,3,used_template
 u1538,4,commented
@@ -19947,7 +19947,7 @@ u1546,5,commented
 u1546,5,commented
 u1546,5,commented
 u1546,5,commented
-u1546,5,connected_slack
+u1546,5,connected_chat
 u1546,5,created_board
 u1546,5,session
 u1546,9,session
@@ -20122,7 +20122,7 @@ u1560,0,commented
 u1560,0,session
 u1560,0,signed_up
 u1560,1,session
-u1560,2,connected_slack
+u1560,2,connected_chat
 u1560,2,session
 u1560,3,created_board
 u1560,3,session
@@ -20312,7 +20312,7 @@ u1576,0,signed_up
 u1576,1,session
 u1576,2,commented
 u1576,2,session
-u1576,4,connected_slack
+u1576,4,connected_chat
 u1576,4,created_board
 u1576,4,session
 u1576,5,session
@@ -20359,7 +20359,7 @@ u1580,3,commented
 u1580,3,commented
 u1580,3,session
 u1580,5,commented
-u1580,5,connected_slack
+u1580,5,connected_chat
 u1580,5,session
 u1580,7,session
 u1580,18,session
@@ -20460,7 +20460,7 @@ u1587,0,used_template
 u1587,3,commented
 u1587,3,created_board
 u1587,3,session
-u1587,5,connected_slack
+u1587,5,connected_chat
 u1587,5,session
 u1587,8,session
 u1587,10,session
@@ -20470,7 +20470,7 @@ u1587,21,session
 u1587,27,session
 u1587,31,session
 u1588,0,commented
-u1588,0,connected_slack
+u1588,0,connected_chat
 u1588,0,session
 u1588,0,signed_up
 u1588,3,session
@@ -20543,7 +20543,7 @@ u1592,22,session
 u1592,26,session
 u1592,30,session
 u1593,0,commented
-u1593,0,connected_slack
+u1593,0,connected_chat
 u1593,0,session
 u1593,0,signed_up
 u1593,1,commented
@@ -20572,7 +20572,7 @@ u1594,1,commented
 u1594,1,commented
 u1594,1,session
 u1594,2,commented
-u1594,2,connected_slack
+u1594,2,connected_chat
 u1594,2,session
 u1594,4,invited_teammate
 u1594,4,session
@@ -20652,7 +20652,7 @@ u1599,6,commented
 u1599,6,created_board
 u1599,6,session
 u1599,13,session
-u1600,0,connected_slack
+u1600,0,connected_chat
 u1600,0,session
 u1600,0,signed_up
 u1600,3,commented
@@ -20687,7 +20687,7 @@ u1602,3,commented
 u1602,3,commented
 u1602,3,session
 u1602,5,commented
-u1602,5,connected_slack
+u1602,5,connected_chat
 u1602,5,session
 u1602,6,session
 u1602,9,session
@@ -20709,7 +20709,7 @@ u1604,0,session
 u1604,0,signed_up
 u1604,5,commented
 u1604,5,session
-u1605,0,connected_slack
+u1605,0,connected_chat
 u1605,0,invited_teammate
 u1605,0,session
 u1605,0,signed_up
@@ -20807,7 +20807,7 @@ u1612,4,session
 u1612,5,created_board
 u1612,5,session
 u1612,24,session
-u1613,0,connected_slack
+u1613,0,connected_chat
 u1613,0,session
 u1613,0,signed_up
 u1613,1,session
@@ -20826,7 +20826,7 @@ u1613,30,session
 u1614,0,created_board
 u1614,0,session
 u1614,0,signed_up
-u1614,3,connected_slack
+u1614,3,connected_chat
 u1614,3,session
 u1614,3,viewed_pricing
 u1614,4,commented
@@ -20959,7 +20959,7 @@ u1626,0,signed_up
 u1626,12,session
 u1626,14,session
 u1626,17,session
-u1627,0,connected_slack
+u1627,0,connected_chat
 u1627,0,invited_teammate
 u1627,0,session
 u1627,0,signed_up
@@ -21014,7 +21014,7 @@ u1631,0,commented
 u1631,0,created_board
 u1631,0,session
 u1631,0,signed_up
-u1631,1,connected_slack
+u1631,1,connected_chat
 u1631,1,session
 u1631,2,session
 u1631,3,commented
@@ -21042,7 +21042,7 @@ u1632,27,session
 u1633,0,session
 u1633,0,signed_up
 u1633,1,commented
-u1633,1,connected_slack
+u1633,1,connected_chat
 u1633,1,session
 u1633,4,created_board
 u1633,4,session
@@ -21075,7 +21075,7 @@ u1635,6,session
 u1635,6,used_template
 u1635,17,session
 u1635,24,session
-u1636,0,connected_slack
+u1636,0,connected_chat
 u1636,0,session
 u1636,0,signed_up
 u1636,1,commented
@@ -21113,7 +21113,7 @@ u1637,5,commented
 u1637,5,session
 u1637,5,viewed_pricing
 u1638,0,commented
-u1638,0,connected_slack
+u1638,0,connected_chat
 u1638,0,session
 u1638,0,signed_up
 u1638,1,commented
@@ -21135,7 +21135,7 @@ u1639,0,signed_up
 u1639,4,created_board
 u1639,4,session
 u1639,5,commented
-u1639,5,connected_slack
+u1639,5,connected_chat
 u1639,5,session
 u1639,6,commented
 u1639,6,commented
@@ -21148,7 +21148,7 @@ u1640,0,commented
 u1640,0,created_board
 u1640,0,session
 u1640,0,signed_up
-u1640,3,connected_slack
+u1640,3,connected_chat
 u1640,3,session
 u1640,4,session
 u1640,4,viewed_pricing
@@ -21264,7 +21264,7 @@ u1647,5,session
 u1647,5,used_template
 u1647,6,commented
 u1647,6,commented
-u1647,6,connected_slack
+u1647,6,connected_chat
 u1647,6,session
 u1648,0,session
 u1648,0,signed_up
@@ -21437,7 +21437,7 @@ u1661,24,session
 u1661,34,session
 u1662,0,commented
 u1662,0,commented
-u1662,0,connected_slack
+u1662,0,connected_chat
 u1662,0,session
 u1662,0,signed_up
 u1662,1,session
@@ -21659,7 +21659,7 @@ u1680,1,invited_teammate
 u1680,1,session
 u1680,2,commented
 u1680,2,session
-u1680,5,connected_slack
+u1680,5,connected_chat
 u1680,5,session
 u1680,18,session
 u1681,0,session
@@ -21726,7 +21726,7 @@ u1685,0,session
 u1685,0,signed_up
 u1685,2,commented
 u1685,2,commented
-u1685,2,connected_slack
+u1685,2,connected_chat
 u1685,2,session
 u1685,3,commented
 u1685,3,session
@@ -21827,7 +21827,7 @@ u1692,4,commented
 u1692,4,commented
 u1692,4,commented
 u1692,4,commented
-u1692,4,connected_slack
+u1692,4,connected_chat
 u1692,4,invited_teammate
 u1692,4,session
 u1692,6,session
@@ -21859,7 +21859,7 @@ u1694,0,used_template
 u1694,10,session
 u1694,12,session
 u1695,0,commented
-u1695,0,connected_slack
+u1695,0,connected_chat
 u1695,0,session
 u1695,0,signed_up
 u1695,1,session
@@ -21927,7 +21927,7 @@ u1700,1,opened_mobile_app
 u1700,1,session
 u1700,2,commented
 u1700,2,session
-u1700,4,connected_slack
+u1700,4,connected_chat
 u1700,4,session
 u1701,0,session
 u1701,0,signed_up
@@ -21939,7 +21939,7 @@ u1701,3,created_board
 u1701,3,invited_teammate
 u1701,3,session
 u1701,4,commented
-u1701,4,connected_slack
+u1701,4,connected_chat
 u1701,4,opened_mobile_app
 u1701,4,session
 u1701,5,commented
@@ -21995,7 +21995,7 @@ u1704,0,signed_up
 u1704,0,viewed_pricing
 u1704,13,session
 u1705,0,commented
-u1705,0,connected_slack
+u1705,0,connected_chat
 u1705,0,session
 u1705,0,signed_up
 u1705,0,used_template
@@ -22089,7 +22089,7 @@ u1713,1,created_board
 u1713,1,session
 u1713,3,commented
 u1713,3,commented
-u1713,3,connected_slack
+u1713,3,connected_chat
 u1713,3,invited_teammate
 u1713,3,opened_mobile_app
 u1713,3,session
@@ -22194,7 +22194,7 @@ u1720,4,session
 u1720,18,session
 u1721,0,commented
 u1721,0,commented
-u1721,0,connected_slack
+u1721,0,connected_chat
 u1721,0,session
 u1721,0,signed_up
 u1721,1,created_board
@@ -22228,7 +22228,7 @@ u1724,0,signed_up
 u1724,1,session
 u1724,7,session
 u1725,0,commented
-u1725,0,connected_slack
+u1725,0,connected_chat
 u1725,0,session
 u1725,0,signed_up
 u1725,1,session
@@ -22297,7 +22297,7 @@ u1730,25,session
 u1731,0,session
 u1731,0,signed_up
 u1731,2,commented
-u1731,2,connected_slack
+u1731,2,connected_chat
 u1731,2,session
 u1731,3,session
 u1731,4,commented
@@ -22344,7 +22344,7 @@ u1734,5,session
 u1734,6,session
 u1735,0,commented
 u1735,0,commented
-u1735,0,connected_slack
+u1735,0,connected_chat
 u1735,0,session
 u1735,0,signed_up
 u1735,2,commented
@@ -22403,7 +22403,7 @@ u1738,25,session
 u1739,0,commented
 u1739,0,commented
 u1739,0,commented
-u1739,0,connected_slack
+u1739,0,connected_chat
 u1739,0,session
 u1739,0,signed_up
 u1739,4,session
@@ -22430,7 +22430,7 @@ u1741,0,commented
 u1741,0,session
 u1741,0,signed_up
 u1741,1,commented
-u1741,1,connected_slack
+u1741,1,connected_chat
 u1741,1,created_board
 u1741,1,session
 u1741,1,used_template
@@ -22477,7 +22477,7 @@ u1744,0,signed_up
 u1744,1,commented
 u1744,1,session
 u1744,2,session
-u1744,3,connected_slack
+u1744,3,connected_chat
 u1744,3,session
 u1744,5,commented
 u1744,5,session
@@ -22526,7 +22526,7 @@ u1748,4,created_board
 u1748,4,session
 u1748,6,commented
 u1748,6,commented
-u1748,6,connected_slack
+u1748,6,connected_chat
 u1748,6,session
 u1748,6,used_template
 u1748,13,session
@@ -22553,7 +22553,7 @@ u1750,0,commented
 u1750,0,session
 u1750,0,signed_up
 u1750,1,commented
-u1750,1,connected_slack
+u1750,1,connected_chat
 u1750,1,session
 u1750,1,viewed_pricing
 u1750,4,commented
@@ -22595,7 +22595,7 @@ u1754,2,commented
 u1754,2,commented
 u1754,2,session
 u1754,3,commented
-u1754,3,connected_slack
+u1754,3,connected_chat
 u1754,3,session
 u1754,4,commented
 u1754,4,commented
@@ -22617,7 +22617,7 @@ u1756,0,opened_mobile_app
 u1756,0,session
 u1756,0,signed_up
 u1756,1,commented
-u1756,1,connected_slack
+u1756,1,connected_chat
 u1756,1,created_board
 u1756,1,session
 u1756,1,used_template
@@ -22683,7 +22683,7 @@ u1759,19,session
 u1759,31,session
 u1760,0,session
 u1760,0,signed_up
-u1760,1,connected_slack
+u1760,1,connected_chat
 u1760,1,session
 u1760,2,opened_mobile_app
 u1760,2,session
@@ -22876,10 +22876,10 @@ u1774,0,created_board
 u1774,0,session
 u1774,0,signed_up
 u1774,6,commented
-u1774,6,connected_slack
+u1774,6,connected_chat
 u1774,6,session
 u1775,0,commented
-u1775,0,connected_slack
+u1775,0,connected_chat
 u1775,0,session
 u1775,0,signed_up
 u1775,23,session
@@ -23057,7 +23057,7 @@ u1788,17,session
 u1788,21,session
 u1788,28,session
 u1789,0,commented
-u1789,0,connected_slack
+u1789,0,connected_chat
 u1789,0,session
 u1789,0,signed_up
 u1789,8,session
@@ -23091,7 +23091,7 @@ u1792,3,session
 u1792,10,session
 u1792,17,session
 u1793,0,commented
-u1793,0,connected_slack
+u1793,0,connected_chat
 u1793,0,session
 u1793,0,signed_up
 u1793,1,commented
@@ -23108,7 +23108,7 @@ u1794,0,created_board
 u1794,0,opened_mobile_app
 u1794,0,session
 u1794,0,signed_up
-u1794,2,connected_slack
+u1794,2,connected_chat
 u1794,2,session
 u1794,3,commented
 u1794,3,session
@@ -23201,7 +23201,7 @@ u1799,4,commented
 u1799,4,created_board
 u1799,4,session
 u1799,14,session
-u1800,0,connected_slack
+u1800,0,connected_chat
 u1800,0,session
 u1800,0,signed_up
 u1800,0,viewed_pricing
@@ -23222,7 +23222,7 @@ u1800,16,session
 u1800,17,session
 u1800,34,session
 u1801,0,commented
-u1801,0,connected_slack
+u1801,0,connected_chat
 u1801,0,session
 u1801,0,signed_up
 u1801,1,session
@@ -23253,7 +23253,7 @@ u1803,0,signed_up
 u1803,1,session
 u1803,2,commented
 u1803,2,session
-u1803,4,connected_slack
+u1803,4,connected_chat
 u1803,4,created_board
 u1803,4,session
 u1803,6,opened_mobile_app
@@ -23283,7 +23283,7 @@ u1806,1,commented
 u1806,1,commented
 u1806,1,session
 u1806,2,commented
-u1806,2,connected_slack
+u1806,2,connected_chat
 u1806,2,opened_mobile_app
 u1806,2,session
 u1806,3,session
@@ -23309,7 +23309,7 @@ u1807,15,session
 u1807,22,session
 u1807,23,session
 u1807,29,session
-u1808,0,connected_slack
+u1808,0,connected_chat
 u1808,0,session
 u1808,0,signed_up
 u1808,1,session
@@ -23383,7 +23383,7 @@ u1812,5,session
 u1812,16,session
 u1812,26,session
 u1812,27,session
-u1813,0,connected_slack
+u1813,0,connected_chat
 u1813,0,created_board
 u1813,0,session
 u1813,0,signed_up
@@ -23419,7 +23419,7 @@ u1816,4,session
 u1816,5,commented
 u1816,5,commented
 u1816,5,session
-u1816,6,connected_slack
+u1816,6,connected_chat
 u1816,6,session
 u1816,7,session
 u1816,12,session
@@ -23529,7 +23529,7 @@ u1826,3,session
 u1826,3,used_template
 u1826,16,session
 u1826,26,session
-u1827,0,connected_slack
+u1827,0,connected_chat
 u1827,0,created_board
 u1827,0,session
 u1827,0,signed_up
@@ -23592,7 +23592,7 @@ u1833,0,session
 u1833,0,signed_up
 u1833,0,used_template
 u1833,6,commented
-u1833,6,connected_slack
+u1833,6,connected_chat
 u1833,6,session
 u1834,0,created_board
 u1834,0,session
@@ -23630,7 +23630,7 @@ u1835,6,session
 u1835,15,session
 u1835,24,session
 u1836,0,commented
-u1836,0,connected_slack
+u1836,0,connected_chat
 u1836,0,session
 u1836,0,signed_up
 u1836,27,session
@@ -23682,7 +23682,7 @@ u1840,0,signed_up
 u1840,0,used_template
 u1840,5,commented
 u1840,5,commented
-u1840,5,connected_slack
+u1840,5,connected_chat
 u1840,5,session
 u1841,0,commented
 u1841,0,session
@@ -23877,7 +23877,7 @@ u1857,4,session
 u1857,4,used_template
 u1857,5,commented
 u1857,5,commented
-u1857,5,connected_slack
+u1857,5,connected_chat
 u1857,5,session
 u1857,6,session
 u1857,10,session
@@ -23907,7 +23907,7 @@ u1858,21,session
 u1858,27,session
 u1858,31,session
 u1859,0,commented
-u1859,0,connected_slack
+u1859,0,connected_chat
 u1859,0,session
 u1859,0,signed_up
 u1859,1,commented
@@ -24114,7 +24114,7 @@ u1874,0,signed_up
 u1874,1,commented
 u1874,1,session
 u1874,2,commented
-u1874,2,connected_slack
+u1874,2,connected_chat
 u1874,2,session
 u1874,3,session
 u1874,3,used_template
@@ -24149,7 +24149,7 @@ u1875,24,session
 u1875,27,session
 u1875,28,session
 u1876,0,commented
-u1876,0,connected_slack
+u1876,0,connected_chat
 u1876,0,session
 u1876,0,signed_up
 u1876,2,created_board
@@ -24169,7 +24169,7 @@ u1877,1,commented
 u1877,1,opened_mobile_app
 u1877,1,session
 u1877,2,session
-u1877,3,connected_slack
+u1877,3,connected_chat
 u1877,3,invited_teammate
 u1877,3,session
 u1877,4,commented
@@ -24211,7 +24211,7 @@ u1880,2,commented
 u1880,2,session
 u1880,3,commented
 u1880,3,commented
-u1880,3,connected_slack
+u1880,3,connected_chat
 u1880,3,session
 u1880,5,commented
 u1880,5,session
@@ -24233,7 +24233,7 @@ u1881,4,session
 u1881,5,commented
 u1881,5,session
 u1881,5,used_template
-u1881,6,connected_slack
+u1881,6,connected_chat
 u1881,6,session
 u1881,7,session
 u1881,10,session
@@ -24252,7 +24252,7 @@ u1882,3,commented
 u1882,3,opened_mobile_app
 u1882,3,session
 u1882,4,session
-u1882,5,connected_slack
+u1882,5,connected_chat
 u1882,5,session
 u1882,6,commented
 u1882,6,commented
@@ -24344,7 +24344,7 @@ u1889,2,session
 u1889,4,commented
 u1889,4,commented
 u1889,4,commented
-u1889,4,connected_slack
+u1889,4,connected_chat
 u1889,4,session
 u1889,7,session
 u1889,16,session
@@ -24402,7 +24402,7 @@ u1891,23,session
 u1891,28,session
 u1892,0,session
 u1892,0,signed_up
-u1892,1,connected_slack
+u1892,1,connected_chat
 u1892,1,opened_mobile_app
 u1892,1,session
 u1892,4,session
@@ -24434,7 +24434,7 @@ u1893,6,session
 u1893,6,used_template
 u1893,16,session
 u1894,0,commented
-u1894,0,connected_slack
+u1894,0,connected_chat
 u1894,0,created_board
 u1894,0,session
 u1894,0,signed_up
@@ -24508,7 +24508,7 @@ u1898,3,session
 u1898,4,session
 u1898,5,session
 u1898,6,commented
-u1898,6,connected_slack
+u1898,6,connected_chat
 u1898,6,session
 u1898,19,session
 u1898,20,session
@@ -24853,7 +24853,7 @@ u1925,2,session
 u1925,3,invited_teammate
 u1925,3,opened_mobile_app
 u1925,3,session
-u1925,4,connected_slack
+u1925,4,connected_chat
 u1925,4,session
 u1925,5,session
 u1925,6,created_board
@@ -24902,7 +24902,7 @@ u1929,2,session
 u1929,2,viewed_pricing
 u1929,3,created_board
 u1929,3,session
-u1929,4,connected_slack
+u1929,4,connected_chat
 u1929,4,session
 u1929,5,commented
 u1929,5,session
@@ -24913,7 +24913,7 @@ u1930,0,session
 u1930,0,signed_up
 u1930,1,commented
 u1930,1,commented
-u1930,1,connected_slack
+u1930,1,connected_chat
 u1930,1,session
 u1930,3,commented
 u1930,3,session
@@ -24945,7 +24945,7 @@ u1932,0,signed_up
 u1932,1,created_board
 u1932,1,session
 u1932,2,commented
-u1932,2,connected_slack
+u1932,2,connected_chat
 u1932,2,opened_mobile_app
 u1932,2,session
 u1932,3,commented
@@ -25080,7 +25080,7 @@ u1941,21,session
 u1941,24,session
 u1941,31,session
 u1942,0,commented
-u1942,0,connected_slack
+u1942,0,connected_chat
 u1942,0,session
 u1942,0,signed_up
 u1942,1,session
@@ -25273,7 +25273,7 @@ u1959,0,used_template
 u1959,7,session
 u1959,14,session
 u1959,22,session
-u1960,0,connected_slack
+u1960,0,connected_chat
 u1960,0,opened_mobile_app
 u1960,0,session
 u1960,0,signed_up
@@ -25360,7 +25360,7 @@ u1967,0,signed_up
 u1967,1,commented
 u1967,1,commented
 u1967,1,commented
-u1967,1,connected_slack
+u1967,1,connected_chat
 u1967,1,session
 u1967,2,commented
 u1967,2,session
@@ -25496,7 +25496,7 @@ u1977,23,session
 u1977,30,session
 u1978,0,commented
 u1978,0,commented
-u1978,0,connected_slack
+u1978,0,connected_chat
 u1978,0,created_board
 u1978,0,invited_teammate
 u1978,0,session
@@ -25528,7 +25528,7 @@ u1980,2,created_board
 u1980,2,invited_teammate
 u1980,2,session
 u1980,3,commented
-u1980,3,connected_slack
+u1980,3,connected_chat
 u1980,3,session
 u1980,8,session
 u1980,23,session
@@ -25539,7 +25539,7 @@ u1981,2,session
 u1981,3,commented
 u1981,3,commented
 u1981,3,session
-u1981,4,connected_slack
+u1981,4,connected_chat
 u1981,4,session
 u1981,12,session
 u1981,19,session
@@ -25575,7 +25575,7 @@ u1984,2,session
 u1984,7,session
 u1984,12,session
 u1985,0,commented
-u1985,0,connected_slack
+u1985,0,connected_chat
 u1985,0,session
 u1985,0,signed_up
 u1985,3,commented
@@ -25592,7 +25592,7 @@ u1985,26,session
 u1985,30,session
 u1986,0,commented
 u1986,0,commented
-u1986,0,connected_slack
+u1986,0,connected_chat
 u1986,0,exported_pdf
 u1986,0,session
 u1986,0,signed_up
@@ -25759,7 +25759,7 @@ u1999,0,commented
 u1999,0,invited_teammate
 u1999,0,session
 u1999,0,signed_up
-u1999,3,connected_slack
+u1999,3,connected_chat
 u1999,3,session
 u1999,3,used_template
 u1999,4,commented
@@ -25820,7 +25820,7 @@ u2004,1,invited_teammate
 u2004,1,session
 u2004,3,commented
 u2004,3,commented
-u2004,3,connected_slack
+u2004,3,connected_chat
 u2004,3,opened_mobile_app
 u2004,3,session
 u2004,4,session
@@ -25946,7 +25946,7 @@ u2013,4,commented
 u2013,4,session
 u2014,0,commented
 u2014,0,commented
-u2014,0,connected_slack
+u2014,0,connected_chat
 u2014,0,created_board
 u2014,0,session
 u2014,0,signed_up
@@ -26052,7 +26052,7 @@ u2022,2,commented
 u2022,2,session
 u2022,3,created_board
 u2022,3,session
-u2022,4,connected_slack
+u2022,4,connected_chat
 u2022,4,session
 u2022,6,session
 u2022,16,session
@@ -26105,7 +26105,7 @@ u2027,0,signed_up
 u2027,0,used_template
 u2027,1,commented
 u2027,1,commented
-u2027,1,connected_slack
+u2027,1,connected_chat
 u2027,1,created_board
 u2027,1,session
 u2027,3,commented
@@ -26203,7 +26203,7 @@ u2033,0,session
 u2033,0,signed_up
 u2033,0,viewed_pricing
 u2033,1,session
-u2034,0,connected_slack
+u2034,0,connected_chat
 u2034,0,opened_mobile_app
 u2034,0,session
 u2034,0,signed_up
@@ -26353,7 +26353,7 @@ u2048,0,signed_up
 u2048,1,commented
 u2048,1,session
 u2048,2,session
-u2048,3,connected_slack
+u2048,3,connected_chat
 u2048,3,created_board
 u2048,3,session
 u2048,4,commented
@@ -26451,7 +26451,7 @@ u2054,11,session
 u2054,17,session
 u2054,24,session
 u2054,29,session
-u2055,0,connected_slack
+u2055,0,connected_chat
 u2055,0,session
 u2055,0,signed_up
 u2055,5,commented
@@ -26480,7 +26480,7 @@ u2057,1,session
 u2057,2,commented
 u2057,2,session
 u2057,4,session
-u2057,5,connected_slack
+u2057,5,connected_chat
 u2057,5,session
 u2057,10,session
 u2057,15,session
@@ -26508,7 +26508,7 @@ u2060,0,commented
 u2060,0,opened_mobile_app
 u2060,0,session
 u2060,0,signed_up
-u2060,3,connected_slack
+u2060,3,connected_chat
 u2060,3,invited_teammate
 u2060,3,session
 u2060,13,session
@@ -26581,7 +26581,7 @@ u2064,19,session
 u2064,22,session
 u2064,23,session
 u2064,33,session
-u2065,0,connected_slack
+u2065,0,connected_chat
 u2065,0,session
 u2065,0,signed_up
 u2065,1,created_board
@@ -26700,11 +26700,11 @@ u2074,4,commented
 u2074,4,session
 u2074,5,commented
 u2074,5,commented
-u2074,5,connected_slack
+u2074,5,connected_chat
 u2074,5,session
 u2074,6,session
 u2075,0,commented
-u2075,0,connected_slack
+u2075,0,connected_chat
 u2075,0,session
 u2075,0,signed_up
 u2075,0,used_template
@@ -26716,7 +26716,7 @@ u2076,0,commented
 u2076,0,session
 u2076,0,signed_up
 u2076,5,commented
-u2076,5,connected_slack
+u2076,5,connected_chat
 u2076,5,session
 u2076,6,commented
 u2076,6,created_board
@@ -26906,7 +26906,7 @@ u2093,0,invited_teammate
 u2093,0,session
 u2093,0,signed_up
 u2093,1,commented
-u2093,1,connected_slack
+u2093,1,connected_chat
 u2093,1,session
 u2093,10,session
 u2093,11,session
@@ -26945,7 +26945,7 @@ u2096,3,used_template
 u2096,3,viewed_pricing
 u2096,4,commented
 u2096,4,commented
-u2096,4,connected_slack
+u2096,4,connected_chat
 u2096,4,session
 u2096,5,session
 u2096,6,commented
@@ -27001,7 +27001,7 @@ u2100,3,commented
 u2100,3,commented
 u2100,3,session
 u2100,4,session
-u2100,5,connected_slack
+u2100,5,connected_chat
 u2100,5,session
 u2100,6,commented
 u2100,6,session
@@ -27096,7 +27096,7 @@ u2107,6,created_board
 u2107,6,session
 u2108,0,session
 u2108,0,signed_up
-u2108,1,connected_slack
+u2108,1,connected_chat
 u2108,1,session
 u2108,4,commented
 u2108,4,session
@@ -27190,7 +27190,7 @@ u2115,4,session
 u2115,6,session
 u2115,26,session
 u2116,0,commented
-u2116,0,connected_slack
+u2116,0,connected_chat
 u2116,0,session
 u2116,0,signed_up
 u2116,2,created_board
@@ -27204,7 +27204,7 @@ u2116,13,session
 u2116,25,session
 u2117,0,commented
 u2117,0,commented
-u2117,0,connected_slack
+u2117,0,connected_chat
 u2117,0,created_board
 u2117,0,session
 u2117,0,signed_up
@@ -27365,7 +27365,7 @@ u2129,2,created_board
 u2129,2,session
 u2129,2,viewed_pricing
 u2129,3,commented
-u2129,3,connected_slack
+u2129,3,connected_chat
 u2129,3,session
 u2129,26,session
 u2129,27,session
@@ -27392,7 +27392,7 @@ u2131,0,commented
 u2131,0,commented
 u2131,0,session
 u2131,0,signed_up
-u2132,0,connected_slack
+u2132,0,connected_chat
 u2132,0,session
 u2132,0,signed_up
 u2132,1,session
@@ -27495,7 +27495,7 @@ u2140,0,commented
 u2140,0,session
 u2140,0,signed_up
 u2140,0,used_template
-u2140,2,connected_slack
+u2140,2,connected_chat
 u2140,2,session
 u2140,8,session
 u2140,27,session
@@ -27546,7 +27546,7 @@ u2145,0,signed_up
 u2145,1,commented
 u2145,1,commented
 u2145,1,commented
-u2145,1,connected_slack
+u2145,1,connected_chat
 u2145,1,opened_mobile_app
 u2145,1,session
 u2145,2,created_board
@@ -27656,7 +27656,7 @@ u2152,6,session
 u2153,0,commented
 u2153,0,commented
 u2153,0,commented
-u2153,0,connected_slack
+u2153,0,connected_chat
 u2153,0,created_board
 u2153,0,session
 u2153,0,signed_up
@@ -27746,7 +27746,7 @@ u2161,14,session
 u2161,18,session
 u2162,0,commented
 u2162,0,commented
-u2162,0,connected_slack
+u2162,0,connected_chat
 u2162,0,created_board
 u2162,0,invited_teammate
 u2162,0,session
@@ -27870,7 +27870,7 @@ u2172,20,session
 u2172,24,session
 u2172,34,session
 u2173,0,commented
-u2173,0,connected_slack
+u2173,0,connected_chat
 u2173,0,session
 u2173,0,signed_up
 u2173,1,commented
@@ -27939,7 +27939,7 @@ u2180,0,session
 u2180,0,signed_up
 u2180,1,session
 u2180,2,commented
-u2180,2,connected_slack
+u2180,2,connected_chat
 u2180,2,invited_teammate
 u2180,2,opened_mobile_app
 u2180,2,session
@@ -28100,7 +28100,7 @@ u2191,2,commented
 u2191,2,created_board
 u2191,2,session
 u2191,5,commented
-u2191,5,connected_slack
+u2191,5,connected_chat
 u2191,5,session
 u2191,5,viewed_pricing
 u2191,14,session
@@ -28109,7 +28109,7 @@ u2191,32,session
 u2192,0,session
 u2192,0,signed_up
 u2192,0,used_template
-u2192,2,connected_slack
+u2192,2,connected_chat
 u2192,2,session
 u2192,2,viewed_pricing
 u2192,4,commented
@@ -28209,7 +28209,7 @@ u2198,1,session
 u2198,2,created_board
 u2198,2,opened_mobile_app
 u2198,2,session
-u2198,3,connected_slack
+u2198,3,connected_chat
 u2198,3,session
 u2198,4,session
 u2198,5,session
@@ -28350,7 +28350,7 @@ u2207,22,session
 u2208,0,commented
 u2208,0,session
 u2208,0,signed_up
-u2208,2,connected_slack
+u2208,2,connected_chat
 u2208,2,session
 u2208,3,commented
 u2208,3,session
@@ -28385,7 +28385,7 @@ u2210,1,session
 u2210,2,created_board
 u2210,2,invited_teammate
 u2210,2,session
-u2210,4,connected_slack
+u2210,4,connected_chat
 u2210,4,session
 u2210,5,session
 u2210,6,commented
@@ -28406,7 +28406,7 @@ u2212,0,created_board
 u2212,0,session
 u2212,0,signed_up
 u2213,0,commented
-u2213,0,connected_slack
+u2213,0,connected_chat
 u2213,0,session
 u2213,0,signed_up
 u2213,21,session
@@ -28538,7 +28538,7 @@ u2224,1,commented
 u2224,1,created_board
 u2224,1,session
 u2224,5,commented
-u2224,5,connected_slack
+u2224,5,connected_chat
 u2224,5,invited_teammate
 u2224,5,session
 u2224,14,session
@@ -28557,7 +28557,7 @@ u2225,4,used_template
 u2225,14,session
 u2225,18,session
 u2226,0,commented
-u2226,0,connected_slack
+u2226,0,connected_chat
 u2226,0,created_board
 u2226,0,session
 u2226,0,signed_up
@@ -28567,7 +28567,7 @@ u2226,13,session
 u2226,19,session
 u2226,33,session
 u2227,0,commented
-u2227,0,connected_slack
+u2227,0,connected_chat
 u2227,0,session
 u2227,0,signed_up
 u2227,2,commented
@@ -28702,7 +28702,7 @@ u2239,0,signed_up
 u2239,5,created_board
 u2239,5,session
 u2239,6,commented
-u2239,6,connected_slack
+u2239,6,connected_chat
 u2239,6,session
 u2239,6,viewed_pricing
 u2239,7,session
@@ -28738,7 +28738,7 @@ u2241,0,commented
 u2241,0,session
 u2241,0,signed_up
 u2241,2,commented
-u2241,2,connected_slack
+u2241,2,connected_chat
 u2241,2,session
 u2241,16,session
 u2241,17,session
@@ -28860,7 +28860,7 @@ u2251,24,session
 u2251,25,session
 u2251,28,session
 u2252,0,commented
-u2252,0,connected_slack
+u2252,0,connected_chat
 u2252,0,session
 u2252,0,signed_up
 u2252,1,created_board
@@ -28975,7 +28975,7 @@ u2260,6,opened_mobile_app
 u2260,6,session
 u2260,15,session
 u2260,24,session
-u2261,0,connected_slack
+u2261,0,connected_chat
 u2261,0,session
 u2261,0,signed_up
 u2261,3,commented
@@ -29080,7 +29080,7 @@ u2269,0,commented
 u2269,0,session
 u2269,0,signed_up
 u2269,1,commented
-u2269,1,connected_slack
+u2269,1,connected_chat
 u2269,1,opened_mobile_app
 u2269,1,session
 u2269,1,used_template
@@ -29125,7 +29125,7 @@ u2272,1,created_board
 u2272,1,session
 u2272,5,session
 u2272,6,commented
-u2272,6,connected_slack
+u2272,6,connected_chat
 u2272,6,session
 u2272,6,viewed_pricing
 u2273,0,session
@@ -29173,7 +29173,7 @@ u2275,23,session
 u2276,0,commented
 u2276,0,commented
 u2276,0,commented
-u2276,0,connected_slack
+u2276,0,connected_chat
 u2276,0,created_board
 u2276,0,session
 u2276,0,signed_up
@@ -29183,7 +29183,7 @@ u2277,0,session
 u2277,0,signed_up
 u2277,2,commented
 u2277,2,commented
-u2277,2,connected_slack
+u2277,2,connected_chat
 u2277,2,session
 u2277,3,commented
 u2277,3,session
@@ -29355,7 +29355,7 @@ u2290,25,session
 u2291,0,session
 u2291,0,signed_up
 u2291,1,commented
-u2291,1,connected_slack
+u2291,1,connected_chat
 u2291,1,created_board
 u2291,1,session
 u2291,5,commented
@@ -29381,7 +29381,7 @@ u2293,2,session
 u2293,3,session
 u2293,4,session
 u2293,6,commented
-u2293,6,connected_slack
+u2293,6,connected_chat
 u2293,6,session
 u2293,11,session
 u2294,0,created_board
@@ -29398,7 +29398,7 @@ u2295,0,signed_up
 u2295,0,used_template
 u2295,6,commented
 u2295,6,commented
-u2295,6,connected_slack
+u2295,6,connected_chat
 u2295,6,created_board
 u2295,6,session
 u2295,15,session
@@ -29422,7 +29422,7 @@ u2297,0,session
 u2297,0,signed_up
 u2297,2,commented
 u2297,2,session
-u2297,3,connected_slack
+u2297,3,connected_chat
 u2297,3,session
 u2297,4,commented
 u2297,4,commented
@@ -29490,7 +29490,7 @@ u2302,0,session
 u2302,0,signed_up
 u2302,1,commented
 u2302,1,commented
-u2302,1,connected_slack
+u2302,1,connected_chat
 u2302,1,session
 u2302,2,created_board
 u2302,2,session
@@ -29862,7 +29862,7 @@ u2332,0,used_template
 u2332,1,commented
 u2332,1,commented
 u2332,1,session
-u2332,3,connected_slack
+u2332,3,connected_chat
 u2332,3,created_board
 u2332,3,session
 u2332,9,session
@@ -29873,7 +29873,7 @@ u2333,0,session
 u2333,0,signed_up
 u2333,0,used_template
 u2333,23,session
-u2334,0,connected_slack
+u2334,0,connected_chat
 u2334,0,invited_teammate
 u2334,0,session
 u2334,0,signed_up
@@ -29925,7 +29925,7 @@ u2337,4,created_board
 u2337,4,session
 u2337,5,session
 u2337,6,commented
-u2337,6,connected_slack
+u2337,6,connected_chat
 u2337,6,session
 u2337,18,session
 u2337,20,session
@@ -30101,7 +30101,7 @@ u2350,0,signed_up
 u2350,1,session
 u2350,2,commented
 u2350,2,session
-u2350,3,connected_slack
+u2350,3,connected_chat
 u2350,3,invited_teammate
 u2350,3,opened_mobile_app
 u2350,3,session
@@ -30160,7 +30160,7 @@ u2353,0,opened_mobile_app
 u2353,0,session
 u2353,0,signed_up
 u2353,0,viewed_pricing
-u2353,1,connected_slack
+u2353,1,connected_chat
 u2353,1,session
 u2353,2,commented
 u2353,2,session
@@ -30189,7 +30189,7 @@ u2355,0,signed_up
 u2355,0,used_template
 u2355,3,commented
 u2355,3,commented
-u2355,3,connected_slack
+u2355,3,connected_chat
 u2355,3,created_board
 u2355,3,invited_teammate
 u2355,3,session
@@ -30274,7 +30274,7 @@ u2361,3,commented
 u2361,3,created_board
 u2361,3,session
 u2361,4,commented
-u2361,4,connected_slack
+u2361,4,connected_chat
 u2361,4,opened_mobile_app
 u2361,4,session
 u2361,5,session
@@ -30320,7 +30320,7 @@ u2364,5,session
 u2364,5,viewed_pricing
 u2364,6,commented
 u2364,6,commented
-u2364,6,connected_slack
+u2364,6,connected_chat
 u2364,6,invited_teammate
 u2364,6,session
 u2364,9,session
@@ -30444,7 +30444,7 @@ u2375,0,commented
 u2375,0,created_board
 u2375,0,session
 u2375,0,signed_up
-u2375,1,connected_slack
+u2375,1,connected_chat
 u2375,1,opened_mobile_app
 u2375,1,session
 u2375,2,commented
@@ -30533,7 +30533,7 @@ u2381,2,session
 u2381,3,session
 u2381,3,used_template
 u2381,4,commented
-u2381,4,connected_slack
+u2381,4,connected_chat
 u2381,4,session
 u2381,6,commented
 u2381,6,commented
@@ -30785,7 +30785,7 @@ u2401,1,session
 u2401,2,session
 u2401,3,commented
 u2401,3,session
-u2401,4,connected_slack
+u2401,4,connected_chat
 u2401,4,session
 u2401,5,session
 u2401,6,commented
@@ -30820,7 +30820,7 @@ u2404,5,commented
 u2404,5,commented
 u2404,5,session
 u2404,6,session
-u2405,0,connected_slack
+u2405,0,connected_chat
 u2405,0,exported_pdf
 u2405,0,invited_teammate
 u2405,0,session
@@ -30889,7 +30889,7 @@ u2408,29,session
 u2409,0,session
 u2409,0,signed_up
 u2409,0,used_template
-u2409,3,connected_slack
+u2409,3,connected_chat
 u2409,3,created_board
 u2409,3,session
 u2409,6,commented
@@ -31167,7 +31167,7 @@ u2430,0,session
 u2430,0,signed_up
 u2430,1,commented
 u2430,1,commented
-u2430,1,connected_slack
+u2430,1,connected_chat
 u2430,1,session
 u2430,2,commented
 u2430,2,invited_teammate
@@ -31232,7 +31232,7 @@ u2435,3,session
 u2435,4,commented
 u2435,4,opened_mobile_app
 u2435,4,session
-u2435,5,connected_slack
+u2435,5,connected_chat
 u2435,5,session
 u2435,6,commented
 u2435,6,commented
@@ -31388,7 +31388,7 @@ u2446,0,commented
 u2446,0,session
 u2446,0,signed_up
 u2446,1,session
-u2446,5,connected_slack
+u2446,5,connected_chat
 u2446,5,created_board
 u2446,5,session
 u2446,10,session
@@ -31436,7 +31436,7 @@ u2449,6,session
 u2449,22,session
 u2449,26,session
 u2450,0,commented
-u2450,0,connected_slack
+u2450,0,connected_chat
 u2450,0,created_board
 u2450,0,session
 u2450,0,signed_up
@@ -31655,7 +31655,7 @@ u2467,0,signed_up
 u2467,4,commented
 u2467,4,commented
 u2467,4,commented
-u2467,4,connected_slack
+u2467,4,connected_chat
 u2467,4,created_board
 u2467,4,session
 u2467,6,commented
@@ -31740,7 +31740,7 @@ u2472,0,signed_up
 u2472,0,used_template
 u2472,1,commented
 u2472,1,commented
-u2472,1,connected_slack
+u2472,1,connected_chat
 u2472,1,created_board
 u2472,1,invited_teammate
 u2472,1,session
@@ -31759,7 +31759,7 @@ u2473,3,session
 u2473,3,used_template
 u2473,4,session
 u2473,5,commented
-u2473,5,connected_slack
+u2473,5,connected_chat
 u2473,5,created_board
 u2473,5,session
 u2473,6,session
@@ -31823,7 +31823,7 @@ u2478,4,commented
 u2478,4,commented
 u2478,4,session
 u2478,5,commented
-u2478,5,connected_slack
+u2478,5,connected_chat
 u2478,5,created_board
 u2478,5,session
 u2478,6,opened_mobile_app
@@ -31889,7 +31889,7 @@ u2484,4,invited_teammate
 u2484,4,session
 u2484,6,commented
 u2484,6,commented
-u2484,6,connected_slack
+u2484,6,connected_chat
 u2484,6,session
 u2484,9,session
 u2484,10,session
@@ -31979,7 +31979,7 @@ u2491,0,signed_up
 u2491,1,commented
 u2491,1,session
 u2491,2,commented
-u2491,2,connected_slack
+u2491,2,connected_chat
 u2491,2,created_board
 u2491,2,session
 u2491,3,session
@@ -32016,7 +32016,7 @@ u2494,0,used_template
 u2494,1,session
 u2494,2,commented
 u2494,2,commented
-u2494,2,connected_slack
+u2494,2,connected_chat
 u2494,2,created_board
 u2494,2,session
 u2494,4,commented
@@ -32160,7 +32160,7 @@ u2502,6,commented
 u2502,6,session
 u2502,20,session
 u2502,21,session
-u2503,0,connected_slack
+u2503,0,connected_chat
 u2503,0,session
 u2503,0,signed_up
 u2503,1,session
@@ -32186,7 +32186,7 @@ u2504,3,commented
 u2504,3,commented
 u2504,3,session
 u2504,5,session
-u2504,6,connected_slack
+u2504,6,connected_chat
 u2504,6,session
 u2504,14,session
 u2504,25,session
@@ -32202,7 +32202,7 @@ u2505,25,session
 u2506,0,commented
 u2506,0,commented
 u2506,0,commented
-u2506,0,connected_slack
+u2506,0,connected_chat
 u2506,0,created_board
 u2506,0,session
 u2506,0,signed_up
@@ -32215,7 +32215,7 @@ u2507,5,used_template
 u2507,5,viewed_pricing
 u2507,16,session
 u2508,0,commented
-u2508,0,connected_slack
+u2508,0,connected_chat
 u2508,0,opened_mobile_app
 u2508,0,session
 u2508,0,signed_up
@@ -32262,7 +32262,7 @@ u2510,0,signed_up
 u2510,0,viewed_pricing
 u2510,8,session
 u2511,0,commented
-u2511,0,connected_slack
+u2511,0,connected_chat
 u2511,0,session
 u2511,0,signed_up
 u2511,11,session
@@ -32697,7 +32697,7 @@ u2542,1,used_template
 u2542,2,created_board
 u2542,2,session
 u2542,4,commented
-u2542,4,connected_slack
+u2542,4,connected_chat
 u2542,4,session
 u2542,5,commented
 u2542,5,commented
@@ -32837,7 +32837,7 @@ u2553,4,commented
 u2553,4,commented
 u2553,4,session
 u2553,5,commented
-u2553,5,connected_slack
+u2553,5,connected_chat
 u2553,5,invited_teammate
 u2553,5,session
 u2553,6,opened_mobile_app
@@ -32926,7 +32926,7 @@ u2560,1,session
 u2560,1,used_template
 u2560,3,commented
 u2560,3,session
-u2560,4,connected_slack
+u2560,4,connected_chat
 u2560,4,session
 u2560,18,session
 u2560,25,session
@@ -32981,7 +32981,7 @@ u2564,1,session
 u2564,4,session
 u2564,5,commented
 u2564,5,session
-u2564,6,connected_slack
+u2564,6,connected_chat
 u2564,6,created_board
 u2564,6,session
 u2564,10,session
@@ -33028,7 +33028,7 @@ u2567,0,created_board
 u2567,0,session
 u2567,0,signed_up
 u2567,0,used_template
-u2567,1,connected_slack
+u2567,1,connected_chat
 u2567,1,opened_mobile_app
 u2567,1,session
 u2567,9,session
@@ -33069,7 +33069,7 @@ u2570,4,session
 u2570,5,created_board
 u2570,5,session
 u2570,6,commented
-u2570,6,connected_slack
+u2570,6,connected_chat
 u2570,6,opened_mobile_app
 u2570,6,session
 u2570,16,session
@@ -33163,7 +33163,7 @@ u2578,1,commented
 u2578,1,opened_mobile_app
 u2578,1,session
 u2578,2,session
-u2578,4,connected_slack
+u2578,4,connected_chat
 u2578,4,session
 u2578,4,used_template
 u2578,5,commented
@@ -33184,7 +33184,7 @@ u2579,4,commented
 u2579,4,session
 u2579,5,commented
 u2579,5,session
-u2579,6,connected_slack
+u2579,6,connected_chat
 u2579,6,session
 u2579,9,session
 u2579,10,session
@@ -33454,7 +33454,7 @@ u2602,2,created_board
 u2602,2,session
 u2602,3,commented
 u2602,3,commented
-u2602,3,connected_slack
+u2602,3,connected_chat
 u2602,3,invited_teammate
 u2602,3,session
 u2602,4,session
@@ -33732,7 +33732,7 @@ u2625,0,session
 u2625,0,signed_up
 u2625,2,commented
 u2625,2,session
-u2625,3,connected_slack
+u2625,3,connected_chat
 u2625,3,session
 u2625,3,viewed_pricing
 u2626,0,commented
@@ -33744,7 +33744,7 @@ u2626,0,viewed_pricing
 u2626,3,session
 u2626,3,used_template
 u2626,6,commented
-u2626,6,connected_slack
+u2626,6,connected_chat
 u2626,6,session
 u2626,9,session
 u2626,10,session
@@ -33945,7 +33945,7 @@ u2640,6,session
 u2640,10,session
 u2640,24,session
 u2640,28,session
-u2641,0,connected_slack
+u2641,0,connected_chat
 u2641,0,created_board
 u2641,0,session
 u2641,0,signed_up
@@ -34041,7 +34041,7 @@ u2647,3,session
 u2647,4,session
 u2647,5,commented
 u2647,5,session
-u2647,6,connected_slack
+u2647,6,connected_chat
 u2647,6,opened_mobile_app
 u2647,6,session
 u2647,7,session
@@ -34192,7 +34192,7 @@ u2659,0,commented
 u2659,0,session
 u2659,0,signed_up
 u2659,1,session
-u2659,2,connected_slack
+u2659,2,connected_chat
 u2659,2,session
 u2659,3,commented
 u2659,3,created_board
@@ -34296,7 +34296,7 @@ u2668,6,session
 u2668,19,session
 u2669,0,commented
 u2669,0,commented
-u2669,0,connected_slack
+u2669,0,connected_chat
 u2669,0,session
 u2669,0,signed_up
 u2669,16,session
@@ -34305,7 +34305,7 @@ u2670,0,session
 u2670,0,signed_up
 u2670,1,session
 u2670,2,commented
-u2670,2,connected_slack
+u2670,2,connected_chat
 u2670,2,session
 u2670,3,commented
 u2670,3,session
@@ -34362,7 +34362,7 @@ u2673,31,session
 u2674,0,commented
 u2674,0,session
 u2674,0,signed_up
-u2674,3,connected_slack
+u2674,3,connected_chat
 u2674,3,session
 u2674,4,commented
 u2674,4,commented
@@ -34379,7 +34379,7 @@ u2675,0,session
 u2675,0,signed_up
 u2675,1,commented
 u2675,1,commented
-u2675,1,connected_slack
+u2675,1,connected_chat
 u2675,1,session
 u2675,1,viewed_pricing
 u2675,5,session
@@ -34446,7 +34446,7 @@ u2681,1,opened_mobile_app
 u2681,1,session
 u2681,2,commented
 u2681,2,commented
-u2681,2,connected_slack
+u2681,2,connected_chat
 u2681,2,session
 u2681,3,commented
 u2681,3,session
@@ -34466,7 +34466,7 @@ u2682,0,signed_up
 u2682,2,commented
 u2682,2,created_board
 u2682,2,session
-u2682,3,connected_slack
+u2682,3,connected_chat
 u2682,3,session
 u2682,4,session
 u2682,5,session
@@ -34529,7 +34529,7 @@ u2686,0,session
 u2686,0,signed_up
 u2686,2,session
 u2686,3,session
-u2686,4,connected_slack
+u2686,4,connected_chat
 u2686,4,session
 u2686,5,commented
 u2686,5,session
@@ -34544,7 +34544,7 @@ u2687,0,commented
 u2687,0,commented
 u2687,0,commented
 u2687,0,commented
-u2687,0,connected_slack
+u2687,0,connected_chat
 u2687,0,created_board
 u2687,0,session
 u2687,0,signed_up
@@ -34592,7 +34592,7 @@ u2691,2,commented
 u2691,2,session
 u2691,3,session
 u2691,4,commented
-u2691,4,connected_slack
+u2691,4,connected_chat
 u2691,4,created_board
 u2691,4,session
 u2691,6,invited_teammate
@@ -34676,7 +34676,7 @@ u2699,1,commented
 u2699,1,created_board
 u2699,1,opened_mobile_app
 u2699,1,session
-u2699,2,connected_slack
+u2699,2,connected_chat
 u2699,2,session
 u2699,3,commented
 u2699,3,session
@@ -34731,7 +34731,7 @@ u2704,0,commented
 u2704,0,session
 u2704,0,signed_up
 u2704,5,commented
-u2704,5,connected_slack
+u2704,5,connected_chat
 u2704,5,created_board
 u2704,5,session
 u2704,5,used_template
@@ -34838,7 +34838,7 @@ u2712,5,commented
 u2712,5,commented
 u2712,5,session
 u2713,0,commented
-u2713,0,connected_slack
+u2713,0,connected_chat
 u2713,0,session
 u2713,0,signed_up
 u2713,1,commented
@@ -34867,7 +34867,7 @@ u2714,2,commented
 u2714,2,session
 u2714,4,session
 u2714,5,session
-u2714,6,connected_slack
+u2714,6,connected_chat
 u2714,6,session
 u2714,9,session
 u2714,15,session
@@ -34941,7 +34941,7 @@ u2720,1,commented
 u2720,1,commented
 u2720,1,commented
 u2720,1,commented
-u2720,1,connected_slack
+u2720,1,connected_chat
 u2720,1,session
 u2720,6,created_board
 u2720,6,opened_mobile_app
@@ -34952,7 +34952,7 @@ u2721,0,session
 u2721,0,signed_up
 u2721,1,session
 u2721,2,commented
-u2721,2,connected_slack
+u2721,2,connected_chat
 u2721,2,session
 u2721,3,session
 u2721,5,commented
@@ -34997,7 +34997,7 @@ u2723,1,session
 u2723,2,commented
 u2723,2,session
 u2723,3,commented
-u2723,3,connected_slack
+u2723,3,connected_chat
 u2723,3,session
 u2723,4,commented
 u2723,4,created_board
@@ -35080,7 +35080,7 @@ u2729,19,session
 u2729,25,session
 u2730,0,commented
 u2730,0,commented
-u2730,0,connected_slack
+u2730,0,connected_chat
 u2730,0,session
 u2730,0,signed_up
 u2730,2,commented
@@ -35154,7 +35154,7 @@ u2735,0,signed_up
 u2735,1,created_board
 u2735,1,session
 u2735,3,commented
-u2735,3,connected_slack
+u2735,3,connected_chat
 u2735,3,session
 u2735,5,session
 u2735,7,session
@@ -35198,7 +35198,7 @@ u2738,2,created_board
 u2738,2,session
 u2738,3,session
 u2738,5,commented
-u2738,5,connected_slack
+u2738,5,connected_chat
 u2738,5,session
 u2738,6,commented
 u2738,6,commented
@@ -35235,7 +35235,7 @@ u2740,1,used_template
 u2740,2,invited_teammate
 u2740,2,session
 u2740,3,session
-u2740,4,connected_slack
+u2740,4,connected_chat
 u2740,4,session
 u2740,5,commented
 u2740,5,session
@@ -35246,7 +35246,7 @@ u2740,23,session
 u2740,25,session
 u2740,30,session
 u2741,0,commented
-u2741,0,connected_slack
+u2741,0,connected_chat
 u2741,0,session
 u2741,0,signed_up
 u2741,1,commented
@@ -35286,7 +35286,7 @@ u2743,0,signed_up
 u2743,0,used_template
 u2743,3,commented
 u2743,3,commented
-u2743,3,connected_slack
+u2743,3,connected_chat
 u2743,3,session
 u2743,4,commented
 u2743,4,commented
@@ -35481,7 +35481,7 @@ u2761,20,session
 u2761,22,session
 u2762,0,commented
 u2762,0,commented
-u2762,0,connected_slack
+u2762,0,connected_chat
 u2762,0,created_board
 u2762,0,session
 u2762,0,signed_up
@@ -35629,7 +35629,7 @@ u2774,0,signed_up
 u2774,2,session
 u2774,5,commented
 u2774,5,session
-u2774,6,connected_slack
+u2774,6,connected_chat
 u2774,6,created_board
 u2774,6,session
 u2775,0,session
@@ -35637,7 +35637,7 @@ u2775,0,signed_up
 u2775,17,session
 u2775,23,session
 u2775,27,session
-u2776,0,connected_slack
+u2776,0,connected_chat
 u2776,0,created_board
 u2776,0,session
 u2776,0,signed_up
@@ -35715,7 +35715,7 @@ u2782,0,used_template
 u2782,4,commented
 u2782,4,commented
 u2782,4,commented
-u2782,4,connected_slack
+u2782,4,connected_chat
 u2782,4,session
 u2782,6,commented
 u2782,6,commented
@@ -35763,7 +35763,7 @@ u2785,2,session
 u2785,3,commented
 u2785,3,session
 u2785,4,session
-u2785,5,connected_slack
+u2785,5,connected_chat
 u2785,5,created_board
 u2785,5,session
 u2785,8,session
@@ -35793,7 +35793,7 @@ u2788,0,signed_up
 u2788,3,commented
 u2788,3,commented
 u2788,3,commented
-u2788,3,connected_slack
+u2788,3,connected_chat
 u2788,3,session
 u2788,3,used_template
 u2789,0,session
@@ -35814,7 +35814,7 @@ u2789,22,session
 u2789,32,session
 u2790,0,commented
 u2790,0,commented
-u2790,0,connected_slack
+u2790,0,connected_chat
 u2790,0,session
 u2790,0,signed_up
 u2790,11,session
@@ -36030,7 +36030,7 @@ u2807,21,session
 u2808,0,session
 u2808,0,signed_up
 u2808,0,viewed_pricing
-u2808,2,connected_slack
+u2808,2,connected_chat
 u2808,2,session
 u2808,3,commented
 u2808,3,commented
@@ -36294,7 +36294,7 @@ u2828,0,session
 u2828,0,signed_up
 u2828,0,used_template
 u2828,0,viewed_pricing
-u2828,2,connected_slack
+u2828,2,connected_chat
 u2828,2,session
 u2828,24,session
 u2828,27,session
@@ -36501,7 +36501,7 @@ u2845,5,commented
 u2845,5,commented
 u2845,5,commented
 u2845,5,session
-u2845,6,connected_slack
+u2845,6,connected_chat
 u2845,6,created_board
 u2845,6,session
 u2845,15,session
@@ -36545,7 +36545,7 @@ u2848,2,commented
 u2848,2,session
 u2848,3,created_board
 u2848,3,session
-u2848,4,connected_slack
+u2848,4,connected_chat
 u2848,4,session
 u2848,4,viewed_pricing
 u2848,5,session
@@ -36608,7 +36608,7 @@ u2852,5,commented
 u2852,5,commented
 u2852,5,session
 u2853,0,commented
-u2853,0,connected_slack
+u2853,0,connected_chat
 u2853,0,created_board
 u2853,0,session
 u2853,0,signed_up
@@ -36684,7 +36684,7 @@ u2858,0,signed_up
 u2858,0,viewed_pricing
 u2858,1,commented
 u2858,1,commented
-u2858,1,connected_slack
+u2858,1,connected_chat
 u2858,1,session
 u2858,2,commented
 u2858,2,session
@@ -36715,7 +36715,7 @@ u2860,0,session
 u2860,0,signed_up
 u2860,1,session
 u2860,1,viewed_pricing
-u2860,3,connected_slack
+u2860,3,connected_chat
 u2860,3,created_board
 u2860,3,session
 u2860,4,session
@@ -36750,7 +36750,7 @@ u2862,0,commented
 u2862,0,session
 u2862,0,signed_up
 u2862,1,session
-u2862,2,connected_slack
+u2862,2,connected_chat
 u2862,2,opened_mobile_app
 u2862,2,session
 u2862,3,commented
@@ -36857,7 +36857,7 @@ u2870,10,session
 u2871,0,commented
 u2871,0,commented
 u2871,0,commented
-u2871,0,connected_slack
+u2871,0,connected_chat
 u2871,0,created_board
 u2871,0,session
 u2871,0,signed_up
@@ -36906,7 +36906,7 @@ u2875,0,session
 u2875,0,signed_up
 u2875,0,viewed_pricing
 u2876,0,commented
-u2876,0,connected_slack
+u2876,0,connected_chat
 u2876,0,session
 u2876,0,signed_up
 u2876,2,commented
@@ -36991,7 +36991,7 @@ u2883,26,session
 u2884,0,session
 u2884,0,signed_up
 u2884,1,commented
-u2884,1,connected_slack
+u2884,1,connected_chat
 u2884,1,session
 u2884,2,session
 u2884,3,commented
@@ -37012,7 +37012,7 @@ u2885,23,session
 u2885,27,session
 u2886,0,commented
 u2886,0,commented
-u2886,0,connected_slack
+u2886,0,connected_chat
 u2886,0,session
 u2886,0,signed_up
 u2886,1,created_board
@@ -37197,7 +37197,7 @@ u2900,6,commented
 u2900,6,session
 u2900,6,used_template
 u2901,0,commented
-u2901,0,connected_slack
+u2901,0,connected_chat
 u2901,0,session
 u2901,0,signed_up
 u2901,1,commented
@@ -37233,7 +37233,7 @@ u2903,0,signed_up
 u2903,1,commented
 u2903,1,commented
 u2903,1,commented
-u2903,1,connected_slack
+u2903,1,connected_chat
 u2903,1,session
 u2903,2,session
 u2903,4,commented
@@ -37382,7 +37382,7 @@ u2914,5,commented
 u2914,5,created_board
 u2914,5,session
 u2914,6,commented
-u2914,6,connected_slack
+u2914,6,connected_chat
 u2914,6,session
 u2914,13,session
 u2914,16,session
@@ -37490,7 +37490,7 @@ u2921,18,session
 u2922,0,session
 u2922,0,signed_up
 u2922,2,commented
-u2922,2,connected_slack
+u2922,2,connected_chat
 u2922,2,session
 u2922,2,viewed_pricing
 u2922,3,commented
@@ -37587,7 +37587,7 @@ u2929,2,session
 u2929,3,commented
 u2929,3,session
 u2929,3,viewed_pricing
-u2929,5,connected_slack
+u2929,5,connected_chat
 u2929,5,session
 u2929,6,commented
 u2929,6,session
@@ -37714,7 +37714,7 @@ u2938,14,session
 u2939,0,commented
 u2939,0,commented
 u2939,0,commented
-u2939,0,connected_slack
+u2939,0,connected_chat
 u2939,0,session
 u2939,0,signed_up
 u2939,1,commented
@@ -37846,7 +37846,7 @@ u2948,2,commented
 u2948,2,commented
 u2948,2,session
 u2948,3,commented
-u2948,3,connected_slack
+u2948,3,connected_chat
 u2948,3,created_board
 u2948,3,session
 u2948,4,commented
@@ -37862,7 +37862,7 @@ u2948,28,session
 u2949,0,session
 u2949,0,signed_up
 u2949,2,commented
-u2949,2,connected_slack
+u2949,2,connected_chat
 u2949,2,session
 u2949,6,created_board
 u2949,6,session
@@ -37950,7 +37950,7 @@ u2954,6,commented
 u2954,6,session
 u2954,6,viewed_pricing
 u2954,11,session
-u2955,0,connected_slack
+u2955,0,connected_chat
 u2955,0,session
 u2955,0,signed_up
 u2955,1,commented
@@ -37983,7 +37983,7 @@ u2957,0,commented
 u2957,0,created_board
 u2957,0,session
 u2957,0,signed_up
-u2957,5,connected_slack
+u2957,5,connected_chat
 u2957,5,opened_mobile_app
 u2957,5,session
 u2958,0,commented
@@ -38016,7 +38016,7 @@ u2959,6,commented
 u2959,6,session
 u2960,0,commented
 u2960,0,commented
-u2960,0,connected_slack
+u2960,0,connected_chat
 u2960,0,created_board
 u2960,0,session
 u2960,0,signed_up
@@ -38028,7 +38028,7 @@ u2960,2,used_template
 u2960,13,session
 u2960,21,session
 u2961,0,commented
-u2961,0,connected_slack
+u2961,0,connected_chat
 u2961,0,created_board
 u2961,0,session
 u2961,0,signed_up
@@ -38069,7 +38069,7 @@ u2963,0,invited_teammate
 u2963,0,session
 u2963,0,signed_up
 u2963,1,commented
-u2963,1,connected_slack
+u2963,1,connected_chat
 u2963,1,created_board
 u2963,1,session
 u2963,3,commented
@@ -38092,7 +38092,7 @@ u2964,4,commented
 u2964,4,session
 u2964,6,commented
 u2964,6,commented
-u2964,6,connected_slack
+u2964,6,connected_chat
 u2964,6,invited_teammate
 u2964,6,session
 u2964,9,session
@@ -38135,7 +38135,7 @@ u2968,0,signed_up
 u2968,0,used_template
 u2968,5,commented
 u2968,5,commented
-u2968,5,connected_slack
+u2968,5,connected_chat
 u2968,5,created_board
 u2968,5,session
 u2968,6,commented
@@ -38234,7 +38234,7 @@ u2975,2,session
 u2975,3,created_board
 u2975,3,session
 u2975,4,commented
-u2975,4,connected_slack
+u2975,4,connected_chat
 u2975,4,session
 u2975,15,session
 u2975,27,session
@@ -38479,7 +38479,7 @@ u2996,1,commented
 u2996,1,session
 u2996,2,commented
 u2996,2,session
-u2996,4,connected_slack
+u2996,4,connected_chat
 u2996,4,created_board
 u2996,4,session
 u2996,4,viewed_pricing

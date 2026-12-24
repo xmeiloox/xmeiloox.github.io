@@ -14,7 +14,7 @@
  "blackouts": [
   {"name": "Earnings quiet period", "start": "day 26", "end": "day 30", "tiers": [1, 2]},
   {"name": "Customer conference week, keep the stage for tier 1", "start": "day 47", "end": "day 51", "tiers": [2, 3]},
-  {"name": "Holiday freeze", "start": "day 61", "end": "day 61", "tiers": [1, 2, 3]}
+  {"name": "Code freeze", "start": "day 61", "end": "day 61", "tiers": [1, 2, 3]}
  ],
  "checklists": {
   "1": [

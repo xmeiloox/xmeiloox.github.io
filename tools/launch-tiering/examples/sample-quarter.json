@@ -10,7 +10,7 @@
   {"id": "L07", "name": "Analytics dashboard refresh", "area": "Analytics", "customer_impact": "most", "revenue_at_stake": 60000, "risk": "low", "pricing_change": false, "date": "day 49", "depends_on": []},
   {"id": "L08", "name": "EU data residency", "area": "Platform", "customer_impact": "some", "revenue_at_stake": 900000, "risk": "high", "pricing_change": false, "date": "day 63", "depends_on": ["L09"]},
   {"id": "L09", "name": "Storage migration tooling", "area": "Platform", "customer_impact": "few", "revenue_at_stake": 0, "risk": "high", "pricing_change": false, "date": "day 56", "depends_on": []},
-  {"id": "L10", "name": "Slack integration v2", "area": "Integrations", "customer_impact": "some", "revenue_at_stake": 40000, "risk": "medium", "pricing_change": false, "date": "day 70", "depends_on": []},
+  {"id": "L10", "name": "Team chat integration v2", "area": "Integrations", "customer_impact": "some", "revenue_at_stake": 40000, "risk": "medium", "pricing_change": false, "date": "day 70", "depends_on": []},
   {"id": "L11", "name": "Audit log export", "area": "Security", "customer_impact": "few", "revenue_at_stake": 150000, "risk": "low", "pricing_change": false, "date": "day 77", "depends_on": ["L14"]},
   {"id": "L12", "name": "Keyboard shortcuts", "area": "Core", "customer_impact": "few", "revenue_at_stake": 5000, "risk": "low", "pricing_change": false, "date": "day 61", "depends_on": []},
   {"id": "L13", "name": "Workflow builder beta", "area": "Core", "customer_impact": "some", "revenue_at_stake": 120000, "risk": "medium", "pricing_change": false, "date": "day 97", "depends_on": []}

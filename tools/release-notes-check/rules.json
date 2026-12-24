@@ -37,7 +37,7 @@
   "llm": {
     "env_key": "ANTHROPIC_API_KEY",
     "env_model": "RELEASE_NOTES_MODEL",
-    "default_model": "claude-sonnet-5-5",
+    "default_model": "claude-sonnet-5-6",
     "max_tokens": 1200
   }
 }

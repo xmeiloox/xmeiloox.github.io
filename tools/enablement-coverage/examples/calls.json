@@ -57,8 +57,8 @@
       {"speaker": "rep", "text": "What broke? We'd run a pilot on your own invoices first."}]},
     {"id": "C10", "rep": "Dana Ortiz", "account": "Garrowmont Freight", "turns": [
       {"speaker": "rep", "text": "Customers close four days faster on average."},
-      {"speaker": "buyer", "text": "It's our busy season, can we revisit in March?"},
-      {"speaker": "rep", "text": "Sure, I'll follow up in March."}]},
+      {"speaker": "buyer", "text": "It's our busy season, can we revisit next quarter?"},
+      {"speaker": "rep", "text": "Sure, I'll follow up next quarter."}]},
     {"id": "C11", "rep": "Sam Whitfield", "account": "Pellworth Schools", "turns": [
       {"speaker": "rep", "text": "Trackvale helps you catch errors before money goes out."},
       {"speaker": "buyer", "text": "Is there a mobile app for approvers?"},

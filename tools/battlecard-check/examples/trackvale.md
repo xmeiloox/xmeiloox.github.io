@@ -14,7 +14,7 @@ Sample data. Planmoor, Trackvale and every claim below are made up.
 - C6: Trackvale onboarding takes four to six weeks for teams over 50. | source: | date: 40 days ago
 - C7: Trackvale support only answers by email. | source: | date:
 - C8: Trackvale has no audit log below Enterprise. | source: trackvale.example/pricing | date: 5 days ago | check: feature Pro audit log = no
-- C9: Trackvale lost two agency customers to Planmoor on mobile. | source: win/loss interviews Q2 | date: 220 days ago
+- C9: Trackvale lost two agency customers to Planmoor on mobile. | source: win/loss interviews, earlier round | date: 220 days ago
 - C10: Trackvale has no time tracking on any plan. | source: analyst note | date: 262 days ago | check: feature time tracking = no
 - C11: Trackvale mobile app rates 3.1 stars. | source: app store page, saved copy | date: 112 days ago
 - C12: Trackvale offers data residency only on Enterprise. | source: trackvale.example/pricing | date: 5 days ago | check: feature Enterprise data residency = yes
