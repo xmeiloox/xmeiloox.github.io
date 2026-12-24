@@ -83,3 +83,13 @@
 /* A role opened from the strip is marked so the eye lands on it */
 .roles>div:target{outline:2px solid var(--sig);outline-offset:-2px;background:var(--sig-soft)}
 .roles>div{scroll-margin-top:70px}
+.ph{display:none}
+@media (max-width:640px){
+.fig svg.draw{display:none!important}
+.ph{display:block;list-style:none;margin:0;padding:0}
+.ph li{border:1px solid var(--ink);padding:12px 14px;margin:0 0 10px}
+.ph li:last-of-type{border-color:var(--sig);background:var(--sig-soft);margin-bottom:0}
+.ph span{display:block;font:400 13px var(--sans);color:var(--mute)}
+.ph b{display:block;font:600 18px/1.2 var(--cond)}
+.ph em{display:block;font:400 14px var(--sans);color:var(--mute);margin-top:2px}
+}
